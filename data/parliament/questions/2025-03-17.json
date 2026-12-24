@@ -14,6 +14,7 @@
       "answer_type": "oral",
       "number": "166",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "Prime Minister\"s Employment Generation Programme",
       "members": [
         "MS. INDU BALA GOSWAMI"
@@ -55,6 +56,7 @@
       "answer_type": "oral",
       "number": "167",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "SHORTAGE OF CHECK-IN COUNTERS AT MAJOR AIRPORTS",
       "members": [
         "SMT PRIYANKA CHATURVEDI"
@@ -95,6 +97,7 @@
       "answer_type": "oral",
       "number": "168",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "SLUMS IN THE SMART CITIES",
       "members": [
         "SHRI SANDEEP KUMAR PATHAK"
@@ -136,6 +139,7 @@
       "answer_type": "oral",
       "number": "169",
       "ministry": "PARLIAMENTARY AFFAIRS",
+      "ministry_index": "PARLIAMENTARY AFFAIRS",
       "subject": "Effectiveness of Online Assurance Monitoring System(OAMS)",
       "members": [
         "SANJAY SINGH"
@@ -180,6 +184,7 @@
       "answer_type": "written",
       "number": "170",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "FUNDS SPENT TOWARDS DAPSC",
       "members": [
         "SHRI CHANDRAKANT HANDORE"
@@ -216,6 +221,7 @@
       "answer_type": "written",
       "number": "171",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "STATUS OF COMMITTEE’S RECOMMENDATIONS ON STALLED REAL ESTATE\nPROJECTS",
       "members": [
         "DR. LAXMIKANT BAJPAYEE"
@@ -251,6 +257,7 @@
       "answer_type": "written",
       "number": "172",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "AFFORDABLE RENTAL HOUSING COMPLEXES",
       "members": [
         "SHRI ASHOKRAO SHANKARRAO CHAVAN"
@@ -287,6 +294,7 @@
       "answer_type": "written",
       "number": "173",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "NEED FOR INFRASTRUCTURE DEVELOPMENT AT BELAGAVI\nAIRPORT",
       "members": [
         "SHRI IRANNA KADADI"
@@ -322,6 +330,7 @@
       "answer_type": "written",
       "number": "174",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "INAUGURATION OF THE 2ND ALL INDIA STATE WATER MINISTERS\" CONFERENCE",
       "members": [
         "SHRI MITHLESH KUMAR"
@@ -357,6 +366,7 @@
       "answer_type": "written",
       "number": "175",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Launch of National Coal Mines Safety Report Portal",
       "members": [
         "Shri Mission Ranjan Das"
@@ -393,6 +403,7 @@
       "answer_type": "written",
       "number": "176",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "OBJECTIONS BY AIRLINES ON PILOT REST RULES",
       "members": [
         "SHRI A. D. SINGH"
@@ -428,6 +439,7 @@
       "answer_type": "written",
       "number": "177",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "INTERNATIONAL CONFERENCE ON GREEN METRO SYSTEMS",
       "members": [
         "SHRI MAYANKBHAI JAYDEVBHAI NAYAK"
@@ -463,6 +475,7 @@
       "answer_type": "written",
       "number": "178",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "STATUS OF URBAN AREAS UNDER SWACHH BHARAT MISSION-URBAN 2.0",
       "members": [
         "SHRI NEERAJ DANGI"
@@ -498,6 +511,7 @@
       "answer_type": "written",
       "number": "179",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Contractual employees engaged by NLC India Ltd.",
       "members": [
         "Shri R. Girirajan"
@@ -538,6 +552,7 @@
       "answer_type": "written",
       "number": "180",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "12th REGIONAL 3R AND CIRCULAR ECONOMY FORUM",
       "members": [
         "SHRI BRIJ LAL"
@@ -573,6 +588,7 @@
       "answer_type": "written",
       "number": "1761",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "HIGH COST OF AIR TICKETS",
       "members": [
         "SHRI PRAKASH CHIK BARAIK"
@@ -608,6 +624,7 @@
       "answer_type": "written",
       "number": "1762",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "AIR CONNECTIVITY FROM MAYURBHANJ TO BHUBANESWAR AND\nKOLKATA",
       "members": [
         "DR. SASMIT PATRA"
@@ -643,6 +660,7 @@
       "answer_type": "written",
       "number": "1763",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "UDAN SCHEME",
       "members": [
         "SHRI K.R.N. RAJESHKUMAR"
@@ -678,6 +696,7 @@
       "answer_type": "written",
       "number": "1764",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "ELECTRONIC PERSONNEL LICENSE FOR PILOTS",
       "members": [
         "SHRI BABURAM NISHAD",
@@ -721,6 +740,7 @@
       "answer_type": "written",
       "number": "1765",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "SUSTAINABILITY AND GREEN AVIATION",
       "members": [
         "SHRI RAJEEV SHUKLA"
@@ -756,6 +776,7 @@
       "answer_type": "written",
       "number": "1766",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "PROJECTED LOSS OF   2,000 CRORE",
       "members": [
         "DR. ASHOK KUMAR MITTAL"
@@ -791,6 +812,7 @@
       "answer_type": "written",
       "number": "1767",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "DETAILS REGARDING AIRPORTS\"INFRASTRUCTURE COLLAPSES",
       "members": [
         "SHRI RAGHAV CHADHA"
@@ -826,6 +848,7 @@
       "answer_type": "written",
       "number": "1768",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "REGULATORY GAPS IN AVIATION SAFETY",
       "members": [
         "SHRI AKHILESH PRASAD SINGH"
@@ -861,6 +884,7 @@
       "answer_type": "written",
       "number": "1769",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "FLIGHT SEFETY CONCERNS AND REGULATORY\nOVERSIGHT IN THE COUNTRY",
       "members": [
         "SHRI AYODHYA RAMI REDDY ALLA"
@@ -896,6 +920,7 @@
       "answer_type": "written",
       "number": "1770",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "ENHANCING ELECTRICAL SAFETY, FIRST-AID SERVICES,\nAND FIREFIGHTING EQUIPMENT ACROSS ALL AIRPORTS",
       "members": [
         "DR. AJEET MADHAVRAO GOPCHADE"
@@ -931,6 +956,7 @@
       "answer_type": "written",
       "number": "1771",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "NORMS FOR ENHANCED AVIATION SAFETY",
       "members": [
         "SMT RENUKA CHOWDHURY"
@@ -965,7 +991,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1772",
-      "ministry": "CULTURE",
+      "ministry": "PLANNING",
+      "ministry_index": "CULTURE",
       "subject": "NITI AAYOG’S PANEL ON TRANSFORMING AIIMS",
       "members": [
         "SMT. KIRAN CHOUDHRY",
@@ -1022,6 +1049,7 @@
       "answer_type": "written",
       "number": "1773",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "REGIONAL CONNECTIVITY SCHEME",
       "members": [
         "SMT DARSHANA SINGH"
@@ -1057,6 +1085,7 @@
       "answer_type": "written",
       "number": "1774",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "STATUS OF CIVIL AIVIATION SECTOR",
       "members": [
         "SHRI SANT BALBIR SINGH"
@@ -1092,6 +1121,7 @@
       "answer_type": "written",
       "number": "1775",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "PROMOTION OF DOMESTIC AIRCRAFT MANUFACTURING",
       "members": [
         "SHRI SANT BALBIR SINGH"
@@ -1127,6 +1157,7 @@
       "answer_type": "written",
       "number": "1776",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "DIFFERENCE OF COST IN PRIVATE AIRPORTS AND AAI-OWNED\nAIRPORTS",
       "members": [
         "SHRI RITABRATA BANERJEE"
@@ -1162,6 +1193,7 @@
       "answer_type": "written",
       "number": "1777",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "RETENTION OF FIRE SERVICE EMPLOYEES OF AAI AT PRIVATE\nAIRPORTS",
       "members": [
         "SHRI RITABRATA BANERJEE"
@@ -1197,6 +1229,7 @@
       "answer_type": "written",
       "number": "1778",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "DIGITAL INITIATIVES",
       "members": [
         "SHRI LAHAR SINGH SIROYA"
@@ -1232,6 +1265,7 @@
       "answer_type": "written",
       "number": "1779",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "STATUS OF ALLIANCE AIR",
       "members": [
         "SHRI HARSH MAHAJAN"
@@ -1267,6 +1301,7 @@
       "answer_type": "written",
       "number": "1780",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "GENDER EQUALITY IN AVIATION SECTOR",
       "members": [
         "SHRI PRAMOD TIWARI"
@@ -1302,6 +1337,7 @@
       "answer_type": "written",
       "number": "1781",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "REVENUE THROUGH ASSET MONETISATION",
       "members": [
         "SHRI JAGGESH"
@@ -1337,6 +1373,7 @@
       "answer_type": "written",
       "number": "1782",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "SINGAPORE\"S REQUEST FOR EXPANDED BILATERAL AIR SERVICE",
       "members": [
         "SHRI KESRIDEVSINH JHALA"
@@ -1372,6 +1409,7 @@
       "answer_type": "written",
       "number": "1783",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "EXTENSION OF RCS-UDAN",
       "members": [
         "SHRI SANJAY KUMAR JHA"
@@ -1407,6 +1445,7 @@
       "answer_type": "written",
       "number": "1784",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "PRIVATIZATION OF AIRPORTS",
       "members": [
         "SHRI SAKET GOKHALE"
@@ -1442,6 +1481,7 @@
       "answer_type": "written",
       "number": "1785",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "KRISHI UDAN SCHEME IN KARNATAKA",
       "members": [
         "SHRI G.C.CHANDRASHEKHAR"
@@ -1477,6 +1517,7 @@
       "answer_type": "written",
       "number": "1786",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "PURI GREEN FIELD AIRPORT AT PURI",
       "members": [
         "SHRI A. D. SINGH"
@@ -1512,6 +1553,7 @@
       "answer_type": "written",
       "number": "1787",
       "ministry": "CIVIL AVIATION",
+      "ministry_index": "CIVIL AVIATION",
       "subject": "QUALITY OF SEATS IN DOMESTIC AIRLINES",
       "members": [
         "SHRI PARIMAL NATHWANI"
@@ -1546,7 +1588,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1788",
-      "ministry": "MINES",
+      "ministry": "COAL",
+      "ministry_index": "MINES",
       "subject": "Environmental impact of illegal coal mining",
       "members": [
         "Shri A. A. Rahim"
@@ -1583,6 +1626,7 @@
       "answer_type": "written",
       "number": "1789",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Carbon emissions in mining operations",
       "members": [
         "Shri Sanjay Singh"
@@ -1619,6 +1663,7 @@
       "answer_type": "written",
       "number": "1790",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Coal supply and logistics to meet electricity demand",
       "members": [
         "Shri Baburam Nishad",
@@ -1663,6 +1708,7 @@
       "answer_type": "written",
       "number": "1791",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Auctioning of coal mines",
       "members": [
         "Shri Anil Kumar Yadav Mandadi"
@@ -1699,6 +1745,7 @@
       "answer_type": "written",
       "number": "1792",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Evaluation of coal and lignite mines",
       "members": [
         "Shri Anil Kumar Yadav Mandadi"
@@ -1735,6 +1782,7 @@
       "answer_type": "written",
       "number": "1793",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Shortage of coal and energy security",
       "members": [
         "Shri Ayodhya Rami Reddy Alla"
@@ -1771,6 +1819,7 @@
       "answer_type": "written",
       "number": "1794",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Production of coal from auctioned mines",
       "members": [
         "SHRI MADAN RATHORE",
@@ -1811,6 +1860,7 @@
       "answer_type": "written",
       "number": "1795",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Launch of Mine Closure Portal",
       "members": [
         "Shri Pradip Kumar Varma",
@@ -1851,6 +1901,7 @@
       "answer_type": "written",
       "number": "1796",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Unorganised labourers in Jharkhand",
       "members": [
         "Shri Aditya Prasad"
@@ -1887,6 +1938,7 @@
       "answer_type": "written",
       "number": "1797",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Inclusion of Coal Unions in just energy transition deliberations",
       "members": [
         "Shri Mallikarjun Kharge"
@@ -1923,6 +1975,7 @@
       "answer_type": "written",
       "number": "1798",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Schemes to increase production of coal",
       "members": [
         "Smt. Maya Naroliya",
@@ -1963,6 +2016,7 @@
       "answer_type": "written",
       "number": "1799",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Gender inclusivity in mining sector",
       "members": [
         "Dr. FAUZIA KHAN"
@@ -1999,6 +2053,7 @@
       "answer_type": "written",
       "number": "1800",
       "ministry": "COAL",
+      "ministry_index": "COAL",
       "subject": "Raniganj Master Plan Project",
       "members": [
         "Shri Samik Bhattacharya"
@@ -2035,6 +2090,7 @@
       "answer_type": "written",
       "number": "1801",
       "ministry": "DEFENCE",
+      "ministry_index": "DEFENCE",
       "subject": "VACANCIES IN ZILA SAINIK BOARDS",
       "members": [
         "SHRI MANOJ KUMAR JHA"
@@ -2070,6 +2126,7 @@
       "answer_type": "written",
       "number": "1802",
       "ministry": "DEFENCE",
+      "ministry_index": "DEFENCE",
       "subject": "SAINIK SCHOOLS IN PPP MODE",
       "members": [
         "MS. INDU BALA GOSWAMI"
@@ -2105,6 +2162,7 @@
       "answer_type": "written",
       "number": "1803",
       "ministry": "DEFENCE",
+      "ministry_index": "DEFENCE",
       "subject": "BLAST IN ORDNANCE FACTORIES",
       "members": [
         "SHRI RANDEEP SINGH SURJEWALA"
@@ -2141,6 +2199,7 @@
       "answer_type": "written",
       "number": "1804",
       "ministry": "DEFENCE",
+      "ministry_index": "DEFENCE",
       "subject": "TRANSFER OF CIVIC AREAS FROM BELAGAVI CANTONMENT AREA TO\nBELAGAVI MUNICIPAL CORPORATION",
       "members": [
         "SHRI IRANNA KADADI"
@@ -2176,6 +2235,7 @@
       "answer_type": "written",
       "number": "1805",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "NATIONAL URBAN DIGITAL MISSION (NUDM)",
       "members": [
         "SHRI S NIRANJAN REDDY"
@@ -2211,6 +2271,7 @@
       "answer_type": "written",
       "number": "1806",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "ALLOCATION OF BUDGET AMONGST KEY SECTORS OF SCM",
       "members": [
         "MS. SUSHMITA DEV"
@@ -2247,6 +2308,7 @@
       "answer_type": "written",
       "number": "1807",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "SPECIAL ASSISTANCE TO STATES FOR CAPITAL EXPENDITURE/INVESTMENT",
       "members": [
         "SHRI VIKRAMJIT SINGH SAHNEY"
@@ -2286,6 +2348,7 @@
       "answer_type": "written",
       "number": "1808",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "PM-SVANIDHI SCHEME IN PUNJAB",
       "members": [
         "SHRI VIKRAMJIT SINGH SAHNEY"
@@ -2322,6 +2385,7 @@
       "answer_type": "written",
       "number": "1809",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "SUSTENANCE AND OPTIMAL USE OF INTEGRATED COMMAND AND CONTROL\nCENTRES",
       "members": [
         "SHRI MANOJ KUMAR JHA"
@@ -2357,6 +2421,7 @@
       "answer_type": "written",
       "number": "1810",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "SWACHH BHARAT ABHIYAN",
       "members": [
         "MS. INDU BALA GOSWAMI"
@@ -2392,6 +2457,7 @@
       "answer_type": "written",
       "number": "1811",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "STATUS OF PMAY(U) 1.0 AND 2.0",
       "members": [
         "SHRI NEERAJ SHEKHAR"
@@ -2433,6 +2499,7 @@
       "answer_type": "written",
       "number": "1812",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "HOUSING PROVIDED TO BENEFICIARIES OF PMAY(U)",
       "members": [
         "SHRI NEERAJ SHEKHAR"
@@ -2469,6 +2536,7 @@
       "answer_type": "written",
       "number": "1813",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "URBAN INFRASTRUCTURE DEVELOPMENT IN ODISHA",
       "members": [
         "SHRI SUBHASISH KHUNTIA"
@@ -2504,6 +2572,7 @@
       "answer_type": "written",
       "number": "1814",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "LACK OF TOILETS AND WASHROOMS IN PUBLIC PLACES IN SMALL TOWNS",
       "members": [
         "SMT. SUNETRA AJIT PAWAR"
@@ -2539,6 +2608,7 @@
       "answer_type": "written",
       "number": "1815",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "CONSTRUCTION OF SEWAGE TREATMENT PLANTS IN TAMIL NADU",
       "members": [
         "SHRI R. GIRIRAJAN"
@@ -2574,6 +2644,7 @@
       "answer_type": "written",
       "number": "1816",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "COST SHARING RATIO UNDER PMAY (URBAN) 2.0",
       "members": [
         "DR. JOHN BRITTAS"
@@ -2610,6 +2681,7 @@
       "answer_type": "written",
       "number": "1817",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "MANDATORY RAINWATER HARVESTING IN HOUSING SOCIETIES IN MAHARASHTRA",
       "members": [
         "DR. MEDHA VISHRAM KULKARNI"
@@ -2645,6 +2717,7 @@
       "answer_type": "written",
       "number": "1818",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "PROVIDING HOUSING UNITS FOR THE URBAN POOR",
       "members": [
         "SHRI SANDEEP KUMAR PATHAK"
@@ -2680,6 +2753,7 @@
       "answer_type": "written",
       "number": "1819",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "ACCUMULATION OF DOMESTIC WASTE",
       "members": [
         "DR. KANIMOZHI NVN SOMU"
@@ -2715,6 +2789,7 @@
       "answer_type": "written",
       "number": "1820",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "STATUS OF MADURAI METRO RAIL PROJECT",
       "members": [
         "SHRI TIRUCHI SIVA"
@@ -2750,6 +2825,7 @@
       "answer_type": "written",
       "number": "1821",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "PROVISION OF FACILITIES FOR TIRUPATI UNDER AMRUT",
       "members": [
         "YERRAM VENKATA SUBBA REDDY"
@@ -2787,6 +2863,7 @@
       "answer_type": "written",
       "number": "1822",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "MAHAMAHAM FESTIVAL IN KUMBAKONAM",
       "members": [
         "SHRI S. KALYANASUNDARAM"
@@ -2822,6 +2899,7 @@
       "answer_type": "written",
       "number": "1823",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "CITIES SELECTED UNDER SMART CITY MISSION",
       "members": [
         "SHRI C. VE. SHANMUGAM"
@@ -2858,6 +2936,7 @@
       "answer_type": "written",
       "number": "1824",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "CYCLE PATHWAYS IN URBAN AREAS",
       "members": [
         "SHRI SATNAM SINGH SANDHU"
@@ -2893,6 +2972,7 @@
       "answer_type": "written",
       "number": "1825",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "CSSs IN BASTAR REGION, CHHATTISGARH",
       "members": [
         "SMT. PHULO DEVI NETAM"
@@ -2929,6 +3009,7 @@
       "answer_type": "written",
       "number": "1826",
       "ministry": "HOUSING AND URBAN AFFAIRS",
+      "ministry_index": "HOUSING AND URBAN AFFAIRS",
       "subject": "TATUS OF MUNICIPAL SOLID WASTE MANAGEMENT AND WASTE-TO-ENERGY\nPLANTS",
       "members": [
         "SHRI SANJEEV ARORA"
@@ -2965,6 +3046,7 @@
       "answer_type": "written",
       "number": "1827",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "GROUNDWATER MANAGEMENT AND IMPACTS OF CLIMATE CHANGE",
       "members": [
         "SHRI SANJAY SINGH"
@@ -3000,6 +3082,7 @@
       "answer_type": "written",
       "number": "1828",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "ATAL BHUJAL YOJANA",
       "members": [
         "SHRI S NIRANJAN REDDY"
@@ -3035,6 +3118,7 @@
       "answer_type": "written",
       "number": "1829",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "TAP WATER CONNECTIONS UNDER JJM",
       "members": [
         "Ms. SUSHMITA DEV"
@@ -3071,6 +3155,7 @@
       "answer_type": "written",
       "number": "1830",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "TAP WATER CONNECTION TO RURAL HOUSEHOLDS UNDER JJM",
       "members": [
         "SHRI RAMJI LAL SUMAN"
@@ -3107,6 +3192,7 @@
       "answer_type": "written",
       "number": "1831",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "TARGET OF WORKS AND COMPLAINTS RECEIVED UNDER JJM",
       "members": [
         "SHRI RAMJI LAL SUMAN"
@@ -3143,6 +3229,7 @@
       "answer_type": "written",
       "number": "1832",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "MULA-MUTHA RIVER POLLUTION ABATEMENT PROJECT",
       "members": [
         "SMT. SUNETRA AJIT PAWAR"
@@ -3178,6 +3265,7 @@
       "answer_type": "written",
       "number": "1833",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "ADDRESSING THE ESCALATING WATER CRISIS",
       "members": [
         "SHRI MOHAMMED NADIMUL HAQUE"
@@ -3213,6 +3301,7 @@
       "answer_type": "written",
       "number": "1834",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "SUPPLY OF DRINKING WATER IN STATES",
       "members": [
         "SHRI DORJEE TSHERING LEPCHA"
@@ -3249,6 +3338,7 @@
       "answer_type": "written",
       "number": "1835",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "KRISHNA-CAUVERY AND PENNAR-PALAR RIVER BASINS",
       "members": [
         "SMT. DHARMSHILA GUPTA"
@@ -3284,6 +3374,7 @@
       "answer_type": "written",
       "number": "1836",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "SURVEY THROUGH DRONE",
       "members": [
         "SHRI DHAIRYASHIL MOHAN PATIL"
@@ -3319,6 +3410,7 @@
       "answer_type": "written",
       "number": "1837",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "TRAINING ON OPERATION AND MANAGEMENT OF RURAL WATER",
       "members": [
         "SHRI MADAN RATHORE",
@@ -3359,6 +3451,7 @@
       "answer_type": "written",
       "number": "1838",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "PENDING FUNDS TO PUNJAB UNDER JAL JEEVAN MISSION",
       "members": [
         "SHRI HARBHAJAN SINGH"
@@ -3395,6 +3488,7 @@
       "answer_type": "written",
       "number": "1839",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "TAP WATER AND SANITATION CAMPAIGN",
       "members": [
         "SHRI DEEPAK PRAKASH"
@@ -3431,6 +3525,7 @@
       "answer_type": "written",
       "number": "1840",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "JAL JEEVAN MISSION IN TAMIL NADU",
       "members": [
         "SHRI R. DHARMAR"
@@ -3467,6 +3562,7 @@
       "answer_type": "written",
       "number": "1841",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "NITRATE LEVELS IN GROUNDWATER",
       "members": [
         "SMT. RAJANI ASHOKRAO PATIL"
@@ -3502,6 +3598,7 @@
       "answer_type": "written",
       "number": "1842",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "INITIATIVES UNDER PRADHAN MANTRI KRISHI SINCHAYEE YOJANA",
       "members": [
         "DR. K. LAXMAN"
@@ -3538,6 +3635,7 @@
       "answer_type": "written",
       "number": "1843",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "PRADHAN MANTRI KRISHI SINCHAYEE YOJANA IN KARNATAKA",
       "members": [
         "SHRI NARAYANA KORAGAPPA"
@@ -3574,6 +3672,7 @@
       "answer_type": "written",
       "number": "1844",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "BHU-NEER PORTAL",
       "members": [
         "DR. DHARMASTHALA VEERENDRA HEGGADE"
@@ -3609,6 +3708,7 @@
       "answer_type": "written",
       "number": "1845",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "FULL COVERAGE OF JAL JEEVAN MISSION - HAR GHAR JAL IN ANDHRA\nPRADESH",
       "members": [
         "SHRI RYAGA KRISHNAIAH"
@@ -3645,6 +3745,7 @@
       "answer_type": "written",
       "number": "1846",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "GANGA\"S WATER QUALITY AT PRAYAGRAJ",
       "members": [
         "DR. V. SIVADASAN"
@@ -3680,6 +3781,7 @@
       "answer_type": "written",
       "number": "1847",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "FLOOD CONTROL AND RIVER SILTATION IN THE STATE OF BIHAR",
       "members": [
         "SHRI SANJAY YADAV"
@@ -3715,6 +3817,7 @@
       "answer_type": "written",
       "number": "1848",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "TECHNICAL AND FINANCIAL ASSISTANCE TO STATES FOR DRINKING WATER",
       "members": [
         "SHRI ASHOKRAO SHANKARRAO CHAVAN"
@@ -3755,6 +3858,7 @@
       "answer_type": "written",
       "number": "1849",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "WATER QUALITY OF RIVER GANGA",
       "members": [
         "SMT. PRIYANKA CHATURVEDI"
@@ -3795,6 +3899,7 @@
       "answer_type": "written",
       "number": "1850",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "PHINA SINGH CANAL PROJECT",
       "members": [
         "DR. SIKANDER KUMAR"
@@ -3830,6 +3935,7 @@
       "answer_type": "written",
       "number": "1851",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "CONTAMINANTS IN GROUNDWATER",
       "members": [
         "SHRI MUKUL BALKRISHNA WASNIK"
@@ -3870,6 +3976,7 @@
       "answer_type": "written",
       "number": "1852",
       "ministry": "JAL SHAKTI",
+      "ministry_index": "JAL SHAKTI",
       "subject": "ROLE OF DBOT MODEL IN MAINTENANCE OF SEWAGE TREATMENT PLANT IN\nBHADOHI",
       "members": [
         "SHRI RAJIB BHATTACHARJEE",
@@ -3913,6 +4020,7 @@
       "answer_type": "written",
       "number": "1853",
       "ministry": "DEFENCE",
+      "ministry_index": "DEFENCE",
       "subject": "RECRUITMENT OF WOMEN IN NDA",
       "members": [
         "SHRI NIRANJAN BISHI",
@@ -3953,6 +4061,7 @@
       "answer_type": "written",
       "number": "1854",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "BUDGETARY ALLOCATION FOR EXTENSION OF CREDIT GUARANTEE",
       "members": [
         "SHRI MAYANKBHAI JAYDEVBHAI NAYAK",
@@ -3992,6 +4101,7 @@
       "answer_type": "written",
       "number": "1855",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "CLOSURE OF MSMEs IN THE COUNTRY",
       "members": [
         "DR. M. THAMBIDURAI"
@@ -4028,6 +4138,7 @@
       "answer_type": "written",
       "number": "1856",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "INSTANT LOAN SCHEME",
       "members": [
         "DR. ASHOK KUMAR MITTAL"
@@ -4063,6 +4174,7 @@
       "answer_type": "written",
       "number": "1857",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "INVESTMENT AND TURNOVER LIMIT FOR MSMEs",
       "members": [
         "SMT. DHARMSHILA GUPTA",
@@ -4106,6 +4218,7 @@
       "answer_type": "written",
       "number": "1858",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "IMPACT OF MSE-CDP SCHEME ON CLUSTER DEVELOPMENT",
       "members": [
         "SHRI K. R. SURESH REDDY"
@@ -4142,6 +4255,7 @@
       "answer_type": "written",
       "number": "1859",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "IMPACT OF GST ON MSMEs",
       "members": [
         "SHRI DEBASHISH SAMANTARAY"
@@ -4177,6 +4291,7 @@
       "answer_type": "written",
       "number": "1860",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "EASE OF DOING BUSINESS FOR MSMEs",
       "members": [
         "SHRI DEBASHISH SAMANTARAY"
@@ -4212,6 +4327,7 @@
       "answer_type": "written",
       "number": "1861",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "ENSURING 50 PER CENT ONBOARDED BUSINESSES AS WOMEN-LED",
       "members": [
         "DR. PARMAR JASHVANTSINH SALAMSINH"
@@ -4248,6 +4364,7 @@
       "answer_type": "written",
       "number": "1862",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "MSME UNITS IN ODISHA",
       "members": [
         "SMT. SULATA DEO",
@@ -4288,6 +4405,7 @@
       "answer_type": "written",
       "number": "1863",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "PM VISHWAKARMA SCHEME",
       "members": [
         "DR. KALPANA SAINI"
@@ -4324,6 +4442,7 @@
       "answer_type": "written",
       "number": "1864",
       "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "ministry_index": "MICRO, SMALL AND MEDIUM ENTERPRISES",
       "subject": "PROGRESS OF RAMP SCHEME",
       "members": [
         "SHRI RAVI CHANDRA VADDIRAJU"
@@ -4359,6 +4478,7 @@
       "answer_type": "written",
       "number": "1865",
       "ministry": "MINES",
+      "ministry_index": "MINES",
       "subject": "EXPANSION OF DOMESTIC MINING CAPACITY",
       "members": [
         "SHRI K.R.N. RAJESH KUMAR"
@@ -4394,7 +4514,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1866",
-      "ministry": "MINES",
+      "ministry": "COAL",
+      "ministry_index": "MINES",
       "subject": "Safety audit of mines",
       "members": [
         "Shri Rajeev Shukla"
@@ -4430,7 +4551,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1867",
-      "ministry": "COAL",
+      "ministry": "MINES",
+      "ministry_index": "COAL",
       "subject": "e-BILL SYSTEM",
       "members": [
         "SMT. REKHA SHARMA"
@@ -4466,7 +4588,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1868",
-      "ministry": "COAL",
+      "ministry": "MINES",
+      "ministry_index": "COAL",
       "subject": "COLLABORATION WITH SRI LANKA ON MINERALS EXPLORATION",
       "members": [
         "SHRI IRANNA KADADI",
@@ -4510,7 +4633,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1869",
-      "ministry": "COAL",
+      "ministry": "MINES",
+      "ministry_index": "COAL",
       "subject": "OFFSHORE MINERAL EXTRACTION",
       "members": [
         "SHRI JOSE K. MANI"
@@ -4547,6 +4671,7 @@
       "answer_type": "written",
       "number": "1870",
       "ministry": "MINORITY AFFAIRS",
+      "ministry_index": "MINORITY AFFAIRS",
       "subject": "HAJ PILGRIMAGE",
       "members": [
         "SMT. SAGARIKA GHOSE"
@@ -4583,6 +4708,7 @@
       "answer_type": "written",
       "number": "1871",
       "ministry": "MINORITY AFFAIRS",
+      "ministry_index": "MINORITY AFFAIRS",
       "subject": "BUDGET FOR EDUCATIONAL EMPOWERMENT OF MINORITIES",
       "members": [
         "SHRI MOHAMMED NADIMUL HAQUE"
@@ -4618,6 +4744,7 @@
       "answer_type": "written",
       "number": "1872",
       "ministry": "MINORITY AFFAIRS",
+      "ministry_index": "MINORITY AFFAIRS",
       "subject": "BUDGETARY ALLOCATION FOR MADRASSAS AND WAQF SCHEMES",
       "members": [
         "SHRI DEREK O’BRIEN"
@@ -4654,6 +4781,7 @@
       "answer_type": "written",
       "number": "1873",
       "ministry": "MINORITY AFFAIRS",
+      "ministry_index": "MINORITY AFFAIRS",
       "subject": "IMPLEMENTATION OF PM VIKAS SCHEME",
       "members": [
         "SHRI SANJAY RAUT"
@@ -4689,6 +4817,7 @@
       "answer_type": "written",
       "number": "1874",
       "ministry": "MINORITY AFFAIRS",
+      "ministry_index": "MINORITY AFFAIRS",
       "subject": "PM’S 15 POINTS PROGRAMME FOR MINORITIES",
       "members": [
         "SMT. REKHA SHARMA",
@@ -4728,6 +4857,7 @@
       "answer_type": "written",
       "number": "1875",
       "ministry": "MINORITY AFFAIRS",
+      "ministry_index": "MINORITY AFFAIRS",
       "subject": "GHARIB NAWAZ EMPLOYMENT SCHEME",
       "members": [
         "SHRI M. MOHAMED ABDULLA"
@@ -4763,6 +4893,7 @@
       "answer_type": "written",
       "number": "1876",
       "ministry": "MINORITY AFFAIRS",
+      "ministry_index": "MINORITY AFFAIRS",
       "subject": "SKILL DEVELOPMENT AND EMPLOYMENT FOR MINORITIES IN ODISHA",
       "members": [
         "SHRI MUZIBULLA KHAN"
@@ -4801,7 +4932,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1877",
-      "ministry": "INFORMATION AND BROADCASTING",
+      "ministry": "PARLIAMENTARY AFFAIRS",
+      "ministry_index": "INFORMATION AND BROADCASTING",
       "subject": "WEB PORTAL OF NATIONAL YOUTH PARLIAMENT SCHEME",
       "members": [
         "DR. PARMAR JASHVANTSINH SALAMSINH"
@@ -4838,6 +4970,7 @@
       "answer_type": "written",
       "number": "1878",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "CNG PUMPS IN ODISHA",
       "members": [
         "SHRI NIRANJAN BISHI",
@@ -4882,6 +5015,7 @@
       "answer_type": "written",
       "number": "1879",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "PRICE OF CNG",
       "members": [
         "SHRI A. A. RAHIM"
@@ -4918,6 +5052,7 @@
       "answer_type": "written",
       "number": "1880",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "UJJWALA YOJANA BENEFICIARIES IN ODISHA",
       "members": [
         "DR. SASMIT PATRA"
@@ -4954,6 +5089,7 @@
       "answer_type": "written",
       "number": "1881",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "EXPANSION OF CITY GAS DISTRIBUTION NETWORK",
       "members": [
         "SHRI SUBHASH BARALA",
@@ -5021,6 +5157,7 @@
       "answer_type": "written",
       "number": "1882",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "REFINERY EXPANSION AND INDUSTRIAL GROWTH IN ODISHA",
       "members": [
         "SHRI SUBHASISH KHUNTIA"
@@ -5056,6 +5193,7 @@
       "answer_type": "written",
       "number": "1883",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "DOMESTIC NATURAL GAS PRODUCTION",
       "members": [
         "SHRI RANDEEP SINGH SURJEWALA"
@@ -5092,6 +5230,7 @@
       "answer_type": "written",
       "number": "1884",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "PROVIDING LPG CYLINDER AT ₹500",
       "members": [
         "SHRI JAVED ALI KHAN"
@@ -5127,6 +5266,7 @@
       "answer_type": "written",
       "number": "1885",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "INCREASING PRICES OF PETROL AND DIESEL",
       "members": [
         "DR. M. THAMBIDURAI"
@@ -5163,6 +5303,7 @@
       "answer_type": "written",
       "number": "1886",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "RELINQUISHING OF GAS SUBSIDY BY CONSUMERS",
       "members": [
         "SHRI GOLLA BABURAO"
@@ -5199,6 +5340,7 @@
       "answer_type": "written",
       "number": "1887",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "PROMOTION OF CLEAN ENERGY ALTERNATIVES TO KEROSENE",
       "members": [
         "SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
@@ -5235,6 +5377,7 @@
       "answer_type": "written",
       "number": "1888",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "IMPORT OF PETROLEUM AND NATURAL GAS FROM USA",
       "members": [
         "DR. JOHN BRITTAS"
@@ -5271,6 +5414,7 @@
       "answer_type": "written",
       "number": "1889",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "DISCOVERY OF NEW POTENTIAL SOURCES OF CRUDE OIL AND NATURAL GAS",
       "members": [
         "DR. AJEET MADHAVRAO GOPCHADE"
@@ -5310,6 +5454,7 @@
       "answer_type": "written",
       "number": "1890",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "STATUS OF NATURAL GAS PIPELINES",
       "members": [
         "SHRI SANJAY SETH"
@@ -5350,6 +5495,7 @@
       "answer_type": "written",
       "number": "1891",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "NATURAL GAS PIPELINE PROJECTS IN ODISHA",
       "members": [
         "SHRI MANAS RANJAN MANGARAJ",
@@ -5390,6 +5536,7 @@
       "answer_type": "written",
       "number": "1892",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "ENHANCING SUSTAINABILITY IN ETHANOL PRODUCTION",
       "members": [
         "SMT. JEBI MATHER HISHAM"
@@ -5425,6 +5572,7 @@
       "answer_type": "written",
       "number": "1893",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "STEPS TO MAKE INDIA A GAS-BASED ECONOMY",
       "members": [
         "SHRI CHANDRAKANT HANDORE"
@@ -5465,6 +5613,7 @@
       "answer_type": "written",
       "number": "1894",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "DRILLING WELLS FOR OIL AND GAS",
       "members": [
         "SHRI UPENDRA KUSHWAHA"
@@ -5500,6 +5649,7 @@
       "answer_type": "written",
       "number": "1895",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "PRICES OF PETROL AND DIESEL",
       "members": [
         "SHRI SANDOSH KUMAR P"
@@ -5536,6 +5686,7 @@
       "answer_type": "written",
       "number": "1896",
       "ministry": "PETROLEUM AND NATURAL GAS",
+      "ministry_index": "PETROLEUM AND NATURAL GAS",
       "subject": "STATUS OF PNG IN UTTAR PRADESH",
       "members": [
         "DR. LAXMIKANT BAJPAYEE"
@@ -5571,7 +5722,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1897",
-      "ministry": "STATISTICS AND PROGRAMME IMPLEMENTATION",
+      "ministry": "PLANNING",
+      "ministry_index": "STATISTICS AND PROGRAMME IMPLEMENTATION",
       "subject": "TOWARDS VIKSIT BHARAT@2047\" CONCLAVE",
       "members": [
         "SHRI SUBHASH BARALA",
@@ -5618,7 +5770,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1898",
-      "ministry": "CULTURE",
+      "ministry": "PLANNING",
+      "ministry_index": "CULTURE",
       "subject": "IMPROVING GOVERNANCE STRUCTURE IN SPUS",
       "members": [
         "SMT. GEETA ALIAS CHANDRAPRABHA",
@@ -5657,7 +5810,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1899",
-      "ministry": "CULTURE",
+      "ministry": "PLANNING",
+      "ministry_index": "CULTURE",
       "subject": "ROADMAP FOR ‘VIKSIT BHARAT’ BY 2047",
       "members": [
         "SMT. SANGEETA YADAV"
@@ -5692,7 +5846,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1900",
-      "ministry": "CULTURE",
+      "ministry": "PLANNING",
+      "ministry_index": "CULTURE",
       "subject": "ECONOMIC DEVELOPMENT PLAN FOR KONKAN REGION",
       "members": [
         "SHRI DHAIRYASHIL MOHAN PATIL"
@@ -5727,7 +5882,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1901",
-      "ministry": "CULTURE",
+      "ministry": "PLANNING",
+      "ministry_index": "CULTURE",
       "subject": "DEVELOPMENT IN MAGADH REGION OF BIHAR",
       "members": [
         "DR. BHIM SINGH"
@@ -5764,6 +5920,7 @@
       "answer_type": "written",
       "number": "1902",
       "ministry": "PLANNING",
+      "ministry_index": "PLANNING",
       "subject": "STATUS OF THE ASPIRATIONAL BLOCKS PROGRAMME",
       "members": [
         "SHRI SUJEET KUMAR"
@@ -5803,6 +5960,7 @@
       "answer_type": "written",
       "number": "1903",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "GRID RESILIENCE AMIDST EXTREME WEATHER EVENTS",
       "members": [
         "SHRI BABUBHAI JESANGBHAI DESAI",
@@ -5846,6 +6004,7 @@
       "answer_type": "written",
       "number": "1904",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "PROJECTED POWER SHORTAGES DESPITE ADDITIONS OF NEW COAL PLANT",
       "members": [
         "SHRI BABUBHAI JESANGBHAI DESAI"
@@ -5882,6 +6041,7 @@
       "answer_type": "written",
       "number": "1905",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "DEMAND FOR POWER SUPPLY DURING SUMMERS",
       "members": [
         "SHRI AKHILESH PRASAD SINGH"
@@ -5918,6 +6078,7 @@
       "answer_type": "written",
       "number": "1906",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "CORRUPTION IN POWER FINANCE COMPANIES",
       "members": [
         "SHRI R. GIRIRAJAN"
@@ -5954,6 +6115,7 @@
       "answer_type": "written",
       "number": "1907",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "POWER TRANSMISSION AND DISTRIBUTION BOTTLENECKS",
       "members": [
         "SHRI K.R. SURESH REDDY"
@@ -5994,6 +6156,7 @@
       "answer_type": "written",
       "number": "1908",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "IMPLEMENTATION OF RDSS",
       "members": [
         "SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
@@ -6030,6 +6193,7 @@
       "answer_type": "written",
       "number": "1909",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "POLLUTION FROM COAL-FIRED POWER PLANTS",
       "members": [
         "SHRI SANJAY RAUT"
@@ -6066,6 +6230,7 @@
       "answer_type": "written",
       "number": "1910",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "ENSURING 24X7 UNINTERRUPTED POWER SUPPLY",
       "members": [
         "SHRI SADANAND MHALU SHET TANAVADE"
@@ -6102,6 +6267,7 @@
       "answer_type": "written",
       "number": "1911",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "ROW CHALLENGES DELAYING CRITICAL TRANSMISSION PROJECTS",
       "members": [
         "DR. SYED NASEER HUSSAIN"
@@ -6142,6 +6308,7 @@
       "answer_type": "written",
       "number": "1912",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "ENERGY EFFICIENCY INITIATIVES",
       "members": [
         "SHRI BRIJ LAL"
@@ -6177,6 +6344,7 @@
       "answer_type": "written",
       "number": "1913",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "GAP IN DEMAND AND SUPPLY OF POWER",
       "members": [
         "SHRI DHANANJAY BHIMRAO MAHADIK"
@@ -6213,6 +6381,7 @@
       "answer_type": "written",
       "number": "1914",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "PRAKRITI 2025",
       "members": [
         "SHRI NARHARI AMIN",
@@ -6252,6 +6421,7 @@
       "answer_type": "written",
       "number": "1915",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "ADDRESSING THE RISING DEMAND FOR ELECTRICITY",
       "members": [
         "SHRI MASTHAN RAO YADAV BEEDHA"
@@ -6287,7 +6457,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1916",
-      "ministry": "PLANNING",
+      "ministry": "STATISTICS AND PROGRAMME IMPLEMENTATION",
+      "ministry_index": "PLANNING",
       "subject": "SURVEYS CONDUCTED BY GOVERNMENT",
       "members": [
         "SHRI RAGHAV CHADHA"
@@ -6323,7 +6494,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1917",
-      "ministry": "CULTURE",
+      "ministry": "STATISTICS AND PROGRAMME IMPLEMENTATION",
+      "ministry_index": "CULTURE",
       "subject": "MoU between Data Informatics and Innovation Division and IIIT- Delhi",
       "members": [
         "SMT. GEETA ALIAS CHANDRAPRABHA"
@@ -6359,7 +6531,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1918",
-      "ministry": "CULTURE",
+      "ministry": "STATISTICS AND PROGRAMME IMPLEMENTATION",
+      "ministry_index": "CULTURE",
       "subject": "DELAY IN RELEASE OF KEY ECONOMIC DATA",
       "members": [
         "SHRI DEREK O' BRIEN"
@@ -6395,7 +6568,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1919",
-      "ministry": "CULTURE",
+      "ministry": "STATISTICS AND PROGRAMME IMPLEMENTATION",
+      "ministry_index": "CULTURE",
       "subject": "EFFORTS TO MAKE ‘VIKSIT BHARAT’ BY 2047",
       "members": [
         "SMT. SANGEETA YADAV"
@@ -6430,7 +6604,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1920",
-      "ministry": "CULTURE",
+      "ministry": "PLANNING",
+      "ministry_index": "CULTURE",
       "subject": "SUSTAINABLE DEVELOPMENT GOAL",
       "members": [
         "SHRI VAIKO"

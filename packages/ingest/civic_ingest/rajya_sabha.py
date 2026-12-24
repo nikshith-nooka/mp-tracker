@@ -438,6 +438,57 @@ def answered_by(answer: str) -> str | None:
     return None
 
 
+# Printed ministry names the Debates index spells differently: letter key
+# (see _key) of the printed name -> the index's own spelling.
+PRINTED_AS = {
+    "AYUSH": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+    "FISHERIESANIMALHUSBANDRYANDDAIRYING": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+}
+
+
+def _key(name: str) -> str:
+    return re.sub(r"[^A-Z]", "", name.upper().replace("&", "AND"))
+
+
+def _named(text: str, names: dict[str, str]) -> str | None:
+    """The ministry text starts with, in the index's spelling, or None. A name
+    may be followed by more words ("… be pleased", "… DEPARTMENT OF …"), so
+    the longest name that prefixes the text wins."""
+    k = _key(text)
+    hits = [n for nk, n in names.items() if k.startswith(nk)]
+    return max(hits, key=len) if hits else None
+
+
+def printed_ministry(question: str, number: str, known: list[str]) -> tuple[str | None, str | None]:
+    """(ministry in the answer sheet's "MINISTRY OF …" header, ministry in its
+    "Will the Minister of … be pleased" line), each in the index's spelling
+    (one of known), or None where the line is absent or names no known
+    ministry. Both must belong to this question: the header is the last one
+    before its "<number>. SHRI …" line and the "Will" line the first after it,
+    so text that holds another question's sheet gives (None, None). A header
+    may wrap onto the next line."""
+    names = {_key(n): n for n in known} | {k: v for k, v in PRINTED_AS.items() if v in known}
+    lines = question.splitlines()
+    head = re.compile(rf"\s*\*?\s*{number}(?!\d)[\s.#):*]*([A-Za-z].*)?")
+    at = next((i for i, line in enumerate(lines) if head.fullmatch(line)), None)
+    if at is None:
+        return None, None
+    header = None
+    for i in range(at - 1, -1, -1):
+        if m := re.fullmatch(r"\s*MINISTRY\s+OF\s+(.+)", lines[i]):
+            header = _named(m[1], names) if _key(m[1]) in names else _named(f"{m[1]} {lines[i + 1]}", names)
+            break
+    m = re.match(r".{0,400}?Will the Minister of (.{3,120}?)\s*be pleased", " ".join("\n".join(lines[at:]).split()), re.I)
+    return header, (_named(m[1], names) if m else None)
+
+
+def ministry_from_sheet(index_ministry: str, question: str, number: str, known: list[str]) -> str:
+    """The printed ministry where the header and the "Will the Minister" line
+    name the same one; otherwise the index's."""
+    header, will = printed_ministry(question, number, known)
+    return header if header and header == will else index_ministry
+
+
 def _ops(page) -> bytes:
     """Content-stream bytes of a page and of the Form XObjects it draws."""
     contents = page.get_contents()  # an empty ContentStream is falsy: test for None
@@ -477,8 +528,9 @@ def record_id(session: int, kind: str, number: str) -> str:
     return f"RS-{session}-{'S' if kind == 'starred' else 'U'}{number}"
 
 
-def build_record(ix: dict, text: str, day: dict, flags: list[dict]) -> dict:
-    """One output record from an index entry and the cleaned text of its pages."""
+def build_record(ix: dict, text: str, day: dict, flags: list[dict], known: list[str]) -> dict:
+    """One output record from an index entry and the cleaned text of its pages.
+    known: every ministry name the index uses this session."""
     kind = ix["questionType"].lower()
     number = ix["questionNo"]
     first, last = map(int, ix["pageNoFromTo"].split("-"))
@@ -497,7 +549,8 @@ def build_record(ix: dict, text: str, day: dict, flags: list[dict]) -> dict:
         "kind": kind,
         "answer_type": ANSWER_TYPE[ix["debateTitleSubject"]],
         "number": number,
-        "ministry": ix["ministry"][0],
+        "ministry": ministry_from_sheet(ix["ministry"][0], question, number, known),
+        "ministry_index": ix["ministry"][0],
         "subject": ix["title"],
         "members": (members := printed_members(question, number) or ix["questionerName"]),
         "member_ids": member_ids(members, load_aliases()),
@@ -567,6 +620,7 @@ def ingest(session: int, cache: Path, fetched_on: str) -> dict:
     for r in index:
         by_report.setdefault(BOUND_IN.get(r["date"], r["date"]), []).append(r)
     records, covers = [], {}
+    known = sorted({r["ministry"][0] for r in index})
     for date in sorted(by_report):
         url = part_one_url(session, date, cache)
         pdf = fetch(url, cache / "pdf" / str(session) / f"{date}.pdf")
@@ -586,7 +640,7 @@ def ingest(session: int, cache: Path, fetched_on: str) -> dict:
                 page_flags(reader.pages[pages[p][0]], pages[p][1]) | {"plain": not pages[p][2]}
                 for p in range(a, b + 1)
             ]
-            records.append(build_record(r, text, day, flags))
+            records.append(build_record(r, text, day, flags, known))
         print(f"{date}: Vol.{vol} No.{no}, {len(by_report[date])} records", flush=True)
     check(records, rows_count)
     meta = {
