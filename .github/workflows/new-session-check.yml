@@ -1,0 +1,31 @@
+name: New session check
+
+# Weekly: open one issue when the Rajya Sabha Debates index publishes
+# Part-I (question) rows for a session after the latest one we hold (#23).
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(jq -r '.meta.session' data/parliament/questions.json)
+          for s in $(seq $((latest + 1)) $((latest + 4))); do
+            rows=$(curl -sf --max-time 60 "https://integration.rajyasabha.digital/rsdebate/api/restv4/fetch/all?collectionId=1&sessionNo=($s)" | jq -r '.rowsCount // 0')
+            echo "session $s: $rows Part-I rows"
+            title="data: Rajya Sabha session $s is in the Debates index"
+            if [ "${rows:-0}" -gt 0 ] && [ -z "$(gh issue list --state all --search "in:title \"$title\"" --json number -q '.[0].number')" ]; then
+              gh issue create --title "$title" --body "The weekly check found $rows Part-I rows for session $s (collectionId=1). Ingest it with the existing checks (#23)."
+            fi
+            sleep 2
+          done
