@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "source_name": "Parliamentary Debates, Rajya Sabha, Official Report (Part-I)",
+    "disclaimer_url": "https://sansad.in/uploads/Disclaimer_RSD_FV_ENGLISH_6720645cc7.pdf",
+    "disclaimer_sha256": "8f0ceac033cb6d9500b7955884f62766b8e2e0de0fb9b97513d90b2d70a1080b",
+    "credit_template": "\"Reproduced from Parliamentary Debates, Rajya Sabha Official Report Session/Vol.____, No.____,Date_________from pg ___ to Pg ___\"",
+    "fetched_on": "2026-12-24",
+    "session": 267,
+    "record_count": 4371,
+    "source_index_url": "https://sansad.in/rs/debates/officials",
+    "index_api": "https://integration.rajyasabha.digital/rsdebate/api/restv4/fetch/all",
+    "index_rows_count": 4371,
+    "cover_numbers_repeated": {
+      "14": [
+        "2025-03-19",
+        "2025-03-20"
+      ],
+      "23": [
+        "2025-04-01",
+        "2025-04-03"
+      ],
+      "24": [
+        "2025-04-02",
+        "2025-04-04"
+      ]
+    },
+    "bound_in": {
+      "2025-03-13": "2025-03-17"
+    },
+    "cover_corrections": {
+      "2025-03-17": {
+        "printed_vol": 266,
+        "vol": 267,
+        "why": "cover prints 'Vol. 266' but No.11 of 17 March 2025 is in session 267 (31 Jan-4 Apr 2025); the 12 March cover reads 'Vol. 267 No. 10'"
+      }
+    }
+  },
+  "shards": [
+    {
+      "date": "2025-02-03",
+      "path": "questions/2025-02-03.json",
+      "record_count": 175,
+      "sha256": "2f735a6eeb2b7fedd606842ed6ccbf26cae6a737b599656dcf1091f26162946b"
+    },
+    {
+      "date": "2025-02-04",
+      "path": "questions/2025-02-04.json",
+      "record_count": 175,
+      "sha256": "2f2a543c17c13ab91978f04277a0bd2bcd27c414d0d2c4fae451fc14192504a7"
+    },
+    {
+      "date": "2025-02-06",
+      "path": "questions/2025-02-06.json",
+      "record_count": 175,
+      "sha256": "223972ff46a69921a835ff84cb2dd3e5732aecb9056e2a7fce00f3d394264930"
+    },
+    {
+      "date": "2025-02-07",
+      "path": "questions/2025-02-07.json",
+      "record_count": 175,
+      "sha256": "352d0e65a91a78f356ef0347277f7afc314ae234e14fe497a93008ea9cb212c2"
+    },
+    {
+      "date": "2025-02-10",
+      "path": "questions/2025-02-10.json",
+      "record_count": 174,
+      "sha256": "2f18ded1f558055a56a941929388f4400d29d06b71474456721f204cfc14ccfb"
+    },
+    {
+      "date": "2025-02-11",
+      "path": "questions/2025-02-11.json",
+      "record_count": 175,
+      "sha256": "ddd7937b31bc9bc7a2e46a405668d02a4b716143cc190453e17a8a24c00fb29c"
+    },
+    {
+      "date": "2025-02-13",
+      "path": "questions/2025-02-13.json",
+      "record_count": 175,
+      "sha256": "4770786c4cdbbd963ed6a4ff0bc27924aafbf68709410bc0eab47d6554549479"
+    },
+    {
+      "date": "2025-03-10",
+      "path": "questions/2025-03-10.json",
+      "record_count": 174,
+      "sha256": "95bee33ff95f1651ee340940b51c85f52bd71ce69f0fc71d189e019214ed8903"
+    },
+    {
+      "date": "2025-03-11",
+      "path": "questions/2025-03-11.json",
+      "record_count": 174,
+      "sha256": "e764b7373ad03e19d4eb6eddad7f05481fb7369175d66032687271c9f94936ac"
+    },
+    {
+      "date": "2025-03-12",
+      "path": "questions/2025-03-12.json",
+      "record_count": 175,
+      "sha256": "9d3a04f4900557d799062ebcd09e421aa16261e8abd561b3d5385d9f3a205dd7"
+    },
+    {
+      "date": "2025-03-13",
+      "path": "questions/2025-03-13.json",
+      "record_count": 175,
+      "sha256": "1f5af83f4f4f5f0c40410d5db9fee34e7f69de4ad101619ee1bdd1b5556d5b11"
+    },
+    {
+      "date": "2025-03-17",
+      "path": "questions/2025-03-17.json",
+      "record_count": 175,
+      "sha256": "4337eab795611b1f95aba64db61bc196bf542bb542f99a521440aa1f6c97790e"
+    },
+    {
+      "date": "2025-03-18",
+      "path": "questions/2025-03-18.json",
+      "record_count": 175,
+      "sha256": "38441ee04f8aadb2a0d085496f051faa02c0f44a1e52440d5977c43b31c7c020"
+    },
+    {
+      "date": "2025-03-19",
+      "path": "questions/2025-03-19.json",
+      "record_count": 175,
+      "sha256": "ea2da1cd36782e4e18d994da676ac83ff9d9cb8fa12f28064a3798f580291571"
+    },
+    {
+      "date": "2025-03-20",
+      "path": "questions/2025-03-20.json",
+      "record_count": 174,
+      "sha256": "978426031ce0b3de0a50faca83d99e8f175149f9275bc8783ed20d0c48fddfe9"
+    },
+    {
+      "date": "2025-03-21",
+      "path": "questions/2025-03-21.json",
+      "record_count": 175,
+      "sha256": "72126399011ed2698da713fc3ec13cca8f43ffeb5ad51838dd684622a1cb2885"
+    },
+    {
+      "date": "2025-03-24",
+      "path": "questions/2025-03-24.json",
+      "record_count": 175,
+      "sha256": "1137b1e5196efe7ab69acadfce383d6b7abc2508d611d5154b7991088779b8ef"
+    },
+    {
+      "date": "2025-03-25",
+      "path": "questions/2025-03-25.json",
+      "record_count": 175,
+      "sha256": "a89f1dc66357557ec4d9189aa2cca39a98cddae1ffd72e55707c2dcd29ed69e3"
+    },
+    {
+      "date": "2025-03-26",
+      "path": "questions/2025-03-26.json",
+      "record_count": 175,
+      "sha256": "c0f4891907f066f8c402f801b2bb0c3d2035acff4053dc923bd04dec7271286c"
+    },
+    {
+      "date": "2025-03-27",
+      "path": "questions/2025-03-27.json",
+      "record_count": 175,
+      "sha256": "cc3052e2c2d3f301d58737f59e2494126647db754dc9997690313e8f2dc88172"
+    },
+    {
+      "date": "2025-03-28",
+      "path": "questions/2025-03-28.json",
+      "record_count": 175,
+      "sha256": "189b5a7088102b1a210d7e8d238f9be55176e7cc229ddc36d405bf18c413f8ff"
+    },
+    {
+      "date": "2025-04-01",
+      "path": "questions/2025-04-01.json",
+      "record_count": 175,
+      "sha256": "ce812e207aab5a04797fa4682af98b786f4cf9c61011a60e4e070b8b24a11dc6"
+    },
+    {
+      "date": "2025-04-02",
+      "path": "questions/2025-04-02.json",
+      "record_count": 175,
+      "sha256": "ca76f50856a29a7136a8f3e60487c5cda29a947aae95f9bc29c67341b50a356b"
+    },
+    {
+      "date": "2025-04-03",
+      "path": "questions/2025-04-03.json",
+      "record_count": 175,
+      "sha256": "51a15bcf9dff0193fd5c2c39cd0f052d0c0fef2386e9b3aa18a8f8d3d4212cab"
+    },
+    {
+      "date": "2025-04-04",
+      "path": "questions/2025-04-04.json",
+      "record_count": 175,
+      "sha256": "03f1c8bbc1eb60f0c0f3c8978aefd77ed7375e0a7bad1393590c108f3ad6d63f"
+    }
+  ]
+}

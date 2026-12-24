@@ -3,3 +3,5 @@
 package-lock.json
 # Written by python -m civic_ingest; keep its output byte for byte.
 data/
+# Golden fixtures: pypdf output, kept byte for byte.
+packages/ingest/tests/fixtures/

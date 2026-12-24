@@ -1,0 +1,50 @@
+{
+ "index": {
+  "sessionNo": 267,
+  "questionType": "Unstarred",
+  "questionNo": "4000",
+  "date": "2025-04-04",
+  "pageNoFromTo": "493-495",
+  "title": "PEHCHAN CARDS FOR HANDICRAFT ARTISANS IN ANDHRA PRADESH",
+  "ministry": [
+   "TEXTILES"
+  ],
+  "questionerName": [
+   "YERRAM VENKATA SUBBA REDDY"
+  ],
+  "debateTitleSubject": "WRITTEN ANSWERS TO UNSTARRED QUESTIONS",
+  "files": [
+   "https://bucketapi.rajyasabha.digital/public-bucket/rsdebate/assetstore/82/31/20/82312020127146596274798768672981080373?response-content-type=application%2Fpdf&response-content-disposition=inline%3B+filename%3D%22IQ_267_04042025_U4000_p493-495.pdf%22"
+  ]
+ },
+ "report": {
+  "pdf_url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Part-1QuestionAnswers/267/442025/20250404.pdf",
+  "pdf_sha256": "4ae3eda50952f072564a55c39987a26906ebaa75660200d571df67189de9f2d3",
+  "vol": 267,
+  "no": 24,
+  "date": "2025-04-04"
+ },
+ "flags": [
+  {
+   "table": false,
+   "no_text": false,
+   "garbled": false,
+   "ocr": false,
+   "plain": false
+  },
+  {
+   "table": true,
+   "no_text": false,
+   "garbled": false,
+   "ocr": false,
+   "plain": false
+  },
+  {
+   "table": true,
+   "no_text": false,
+   "garbled": false,
+   "ocr": false,
+   "plain": false
+  }
+ ]
+}

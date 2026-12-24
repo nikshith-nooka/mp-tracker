@@ -1,0 +1,36 @@
+{
+ "index": {
+  "sessionNo": 267,
+  "questionType": "Unstarred",
+  "questionNo": "237",
+  "date": "2025-02-04",
+  "pageNoFromTo": "355-355",
+  "title": "CONSTITUTION OF 8th CENTRAL PAY COMMISSION",
+  "ministry": [
+   "FINANCE"
+  ],
+  "questionerName": [
+   "JAVED ALI KHAN"
+  ],
+  "debateTitleSubject": "WRITTEN ANSWERS TO UNSTARRED QUESTIONS",
+  "files": [
+   "https://bucketapi.rajyasabha.digital/public-bucket/rsdebate/assetstore/84/44/58/84445848642803576276680785001802268925?response-content-type=application%2Fpdf&response-content-disposition=inline%3B+filename%3D%22IQ_267_04022025_U237_p355-355.pdf%22"
+  ]
+ },
+ "report": {
+  "pdf_url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Part-1QuestionAnswers/267/422025/20250204.pdf",
+  "pdf_sha256": "ae7f7382eb7851d80b151f2d5539c5ac91957fea3e88944fb49eea6b8e17d312",
+  "vol": 267,
+  "no": 2,
+  "date": "2025-02-04"
+ },
+ "flags": [
+  {
+   "table": false,
+   "no_text": false,
+   "garbled": false,
+   "ocr": true,
+   "plain": false
+  }
+ ]
+}

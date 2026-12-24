@@ -1,0 +1,212 @@
+"""Rajya Sabha ingest: parsing helpers, checks, and golden records.
+
+Golden fixtures (tests/fixtures/rs267/<id>.txt) are pypdf's text of each page
+of the record in the daily Part-I PDF, pages separated by form feeds, page-number
+line included. Each was compared by eye with the PDF page; see GOLDEN below.
+"""
+
+import json
+from pathlib import Path
+
+import pytest
+
+from civic_ingest.rajya_sabha import (
+    answered_by,
+    build_record,
+    check,
+    clean,
+    credit,
+    page_body,
+    page_number,
+    parse_cover,
+    printed_members,
+    split_text,
+)
+
+ROOT = Path(__file__).parents[3]
+FIXTURES = Path(__file__).parent / "fixtures/rs267"
+
+COVER_3_FEB = (
+    "Vol. 267                                    Monday,  \n"
+    "No.1                                         03 rd  February, 2025 \n"
+    "                 14 Magha, 1946 (Saka)  \n \nPARLIAMENTARY DEBATES \n \n"
+    "RAJYA SABHA  \nOFFICIAL REPORT (FLOOR, HINDI & ENGLISH VERSIONS) \n(PART-I) \n"
+)
+COVER_4_APR = (
+    "Vol. 267                                     Friday,  \n"
+    "No. 24                                      04th  April, 2025 \n"
+    "               14, chaitra 1946 (Saka) \n \nPARLIAMENTARY DEBATES \n \n"
+    "RAJYA SABHA  \nOFFICIAL REPORT (FLOOR, HINDI & ENGLISH VERSIONS) \n(PART-I) \n"
+)
+
+
+def test_cover_gives_vol_and_no():
+    assert parse_cover(COVER_3_FEB, 267, "2025-02-03") == (267, 1)
+    assert parse_cover(COVER_4_APR, 267, "2025-04-04") == (267, 24)
+
+
+def test_cover_vol_correction_applies_only_as_recorded():
+    cover = COVER_4_APR.replace("Vol. 267", "Vol. 266").replace("04th  April", "17th  March")
+    assert parse_cover(cover, 267, "2025-03-17") == (267, 24)
+    with pytest.raises(ValueError, match="correction expects 266"):
+        parse_cover(cover.replace("Vol. 266", "Vol. 265"), 267, "2025-03-17")
+
+
+def test_cover_for_another_day_or_report_fails():
+    with pytest.raises(ValueError, match="date does not match"):
+        parse_cover(COVER_4_APR, 267, "2025-04-03")
+    with pytest.raises(ValueError, match="PART-I"):
+        parse_cover(COVER_4_APR.replace("(PART-I)", "(PART-II)"), 267, "2025-04-04")
+    with pytest.raises(ValueError, match="not session 268"):
+        parse_cover(COVER_4_APR, 268, "2025-04-04")
+
+
+def test_page_number_is_the_last_line_only():
+    assert page_number("1 \nGOVERNMENT OF INDIA \ntext \n2 ") == (2, "1 \nGOVERNMENT OF INDIA \ntext ")
+    assert page_number("WRITTEN ANSWERS TO STARRED QUESTIONS \n") == (None, "WRITTEN ANSWERS TO STARRED QUESTIONS \n")
+
+
+def test_split_members_minister():
+    text = clean(
+        "RAJYA SABHA \nSTARRED QUESTION NO. *361 \n\n*361.     SHRI P. WILSON: \n\n"
+        "Will the Minister be pleased to state: \n\nANSWER \n\nMINISTER FOR X  \n"
+        "(SHRI ASHWINI VAISHNAW) \n\n(a) to (c):    A Statement is laid. "
+    )
+    question, answer = split_text(text)
+    assert question.endswith("Will the Minister be pleased to state:")
+    assert answer.startswith("MINISTER FOR X")
+    assert printed_members(question, "361") == ["SHRI P. WILSON"]
+    assert answered_by(answer) == "SHRI ASHWINI VAISHNAW"
+    assert printed_members("346 #  MS. INDU BALA GOSWAMI: \n", "346") == ["MS. INDU BALA GOSWAMI"]
+    assert answered_by("MINISTER \n(SHRI JYOTIRADITYA M.\nSCINDIA)\n") == "SHRI JYOTIRADITYA M. SCINDIA"
+    assert split_text("no answer line here") is None
+
+
+def test_credit_fills_the_prescribed_form():
+    assert credit(267, 24, "2025-04-04", 493, 495) == (
+        "Reproduced from Parliamentary Debates, Rajya Sabha Official Report "
+        "Session/Vol.267, No.24, Date 04.04.2025 from pg 493 to Pg 495"
+    )
+
+
+def _rec(rid, pages=(1, 2)):
+    return {
+        "id": rid,
+        "date": "2025-04-04",
+        "credit": credit(267, 24, "2025-04-04", *pages),
+        "source": {"vol_or_session": 267, "no": 24, "pages": list(pages), "report_date": "2025-04-04"},
+    }
+
+
+def test_check_fails_on_duplicate_ids_wrong_count_and_bad_credit():
+    check([_rec("RS-267-U1"), _rec("RS-267-U2")], 2)
+    with pytest.raises(ValueError, match="duplicate ids"):
+        check([_rec("RS-267-U1"), _rec("RS-267-U1")], 2)
+    with pytest.raises(ValueError, match="expected 3 records"):
+        check([_rec("RS-267-U1"), _rec("RS-267-U2")], 3)
+    bad = _rec("RS-267-U3")
+    bad["source"]["no"] = None
+    with pytest.raises(ValueError, match="missing credit fields"):
+        check([bad], 1)
+
+
+# Hand-checked against the page images of each record's one-question PDF
+# (`item_pdf_url`, the same pages as the daily Part-I PDF) on 2026-12-24.
+# Snippets are compared with runs of whitespace collapsed (layout spacing).
+GOLDEN = {
+    "RS-267-U4000": {
+        "members": ["SHRI YERRAM VENKATA SUBBA REDDY"],
+        "answered_by": "SHRI PABITRA MARGHERITA",
+        "credit_tail": "No.24, Date 04.04.2025 from pg 493 to Pg 495",
+        "question": ["4000. SHRI YERRAM VENKATA SUBBA REDDY:", "(d) the budget allocated for 2023-24 for above schemes and expenditure made so far, scheme-wise?"],
+        "answer": ["(a): The total number of artisans registered under Pahchaan initiative in the country", "Raw Material Supply Scheme 160.00 159.72", "66,103"],
+        "flags": {"has_unextracted_table"},
+    },
+    "RS-267-U344": {
+        "members": ["SHRI SANJAY SETH"],
+        "answered_by": "SHRI GAJENDRA SINGH SHEKHAWAT",
+        "credit_tail": "No.3, Date 06.02.2025 from pg 154 to Pg 156",
+        "question": ["344. SHRI SANJAY SETH:", "Will the Minister of CULTURE be pleased to state:", "if so, the details thereof?"],
+        "answer": ["THE MINISTER OF CULTURE AND TOURISM", "5. 2023-24 65.54 65.54", "the same is taken up under the central protection."],
+        "flags": {"has_unextracted_table"},
+    },
+    "RS-267-S14": {
+        "members": ["SHRI MAYANKBHAI JAYDEVBHAI NAYAK"],
+        "answered_by": "Shri Kinjarapu Rammohan Naidu",
+        "credit_tail": "No.1, Date 03.02.2025 from pg 107 to Pg 108",
+        "question": ["*14. SHRI MAYANKBHAI JAYDEVBHAI NAYAK", "(c) if so, the details thereof?"],
+        "answer": ["(a) to (c): A Statement is laid on the Table of the House.", "Shravasti Airports respectively."],
+        "flags": set(),
+    },
+    "RS-267-S151": {
+        "members": ["SHRI SANJAY SETH"],
+        "answered_by": "SHRI JYOTIRADITYA M. SCINDIA",
+        # Set for 13 March, laid and printed in the 17 March report (BOUND_IN).
+        "credit_tail": "No.11, Date 17.03.2025 from pg 863 to Pg 865",
+        "question": ["151 SHRI SANJAY SETH:", "5G SERVICES IN THE COUNTRY"],
+        "answer": ["presently it is available in 99.6% of the districts in the country", "use cases."],
+        "flags": {"has_unextracted_page", "has_unextracted_table"},  # p. 863 is the title page
+    },
+    "RS-267-S361": {
+        "members": ["SHRI P. WILSON"],
+        "answered_by": "SHRI ASHWINI VAISHNAW",
+        "credit_tail": "No.24, Date 04.04.2025 from pg 1 to Pg 5",
+        "question": ["*361. SHRI P. WILSON:", "Electronics Manufacturing Clusters (EMC 2.0) Scheme, if so, the details and locations thereof?"],
+        "answer": ["5 semiconductor units with cumulative investment of Rs 1.52 Lakh Crore have been approved under the Semicon India Programme."],
+        "flags": set(),
+    },
+    # A scan: its OCR layer reads "SHRI PANKAJ HA DHA" where the page prints
+    # "(SHRI PANKAJ CHAUDHARY)", so the record must be flagged, not trusted.
+    "RS-267-U237": {
+        "members": ["SHRI JAVED ALI KHAN", "SHRI RAMJI LAL SUMAN"],
+        "answered_by": None,
+        "credit_tail": "No.2, Date 04.02.2025 from pg 355 to Pg 355",
+        "question": [],
+        "answer": [],
+        "flags": {"has_ocr_text", "has_unreliable_text"},
+    },
+}
+FLAGS = {"has_unextracted_table", "has_unextracted_page", "has_ocr_text", "has_unreliable_text"}
+
+
+def _norm(s):
+    return " ".join(s.split())
+
+
+def _from_fixture(rid):
+    fx = json.loads((FIXTURES / f"{rid}.json").read_text())
+    pages = (FIXTURES / f"{rid}.txt").read_text(encoding="utf-8").split("\f")
+    first = int(fx["index"]["pageNoFromTo"].split("-")[0])
+    text = clean("\n".join(page_body(t, first + k) for k, t in enumerate(pages)))
+    return build_record(fx["index"], text, fx["report"], fx["flags"])
+
+
+def _committed():
+    meta = json.loads((ROOT / "data/parliament/questions.json").read_text())
+    out = {}
+    for shard in meta["shards"]:
+        for r in json.loads((ROOT / "data/parliament" / shard["path"]).read_text())["records"]:
+            out[r["id"]] = r
+    return meta, out
+
+
+@pytest.mark.parametrize("rid", sorted(GOLDEN))
+def test_golden_record(rid):
+    g, rec = GOLDEN[rid], _from_fixture(rid)
+    assert rec["members"] == g["members"]
+    assert rec["answered_by"] == g["answered_by"]
+    assert rec["credit"].endswith(g["credit_tail"])
+    for s in g["question"]:
+        assert _norm(s) in _norm(rec["question_text"])
+    for s in g["answer"]:
+        assert _norm(s) in _norm(rec["answer_text"])
+    assert {k for k in rec if k in FLAGS} == g["flags"]
+    # The committed data holds exactly what the fixture pages produce.
+    assert _committed()[1][rid] == rec
+
+
+def test_committed_data_matches_index_and_credit_rules():
+    meta, records = _committed()
+    assert meta["meta"]["record_count"] == meta["meta"]["index_rows_count"] == len(records)
+    assert sum(s["record_count"] for s in meta["shards"]) == len(records)
+    check(list(records.values()), meta["meta"]["record_count"])
