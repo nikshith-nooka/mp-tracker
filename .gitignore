@@ -1,0 +1,16 @@
+node_modules/
+.turbo/
+.wrangler/
+.react-router/
+build/
+.dev.vars*
+worker-configuration.d.ts
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.DS_Store
+test-results/
+playwright-report/
+# Downloaded source PDFs and API pages (python -m civic_ingest); never committed.
+.cache/

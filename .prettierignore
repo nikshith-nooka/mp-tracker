@@ -1,0 +1,5 @@
+# Hand-written prose; keep its own wrapping and tables.
+*.md
+package-lock.json
+# Written by python -m civic_ingest; keep its output byte for byte.
+data/
