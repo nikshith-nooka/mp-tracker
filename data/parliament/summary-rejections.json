@@ -1,0 +1,74 @@
+[
+ {
+  "id": "RS-267-U636",
+  "source_sha256": "341ccc8b5b88b176f0a517f70dde94b6d96852045e776a461bc63cc88ba338a0",
+  "reason": "says 7 PM MITRA parks in Telangana; source: 7 in total, 1 in Telangana",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U345",
+  "source_sha256": "1e08df6c0c0cdebc2f5310f145da2000eb2037cb4dca995da04cfdffb86dea63",
+  "reason": "'Not answered: Nothing obvious' is wrong: the answer gives no funds allocated (part d)",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1646",
+  "source_sha256": "d40ac54370aacc185b081c82de226f30b0beccf0fa2287bcbd70a9dcbb02ca67",
+  "reason": "'Not answered' is wrong: the answer says no representation was received, and it does give the rejoinders' dates and papers",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2165",
+  "source_sha256": "530f10f01c3c0181687c62a3d225d763876ee70a83cbede9ce3d94ef23cda100",
+  "reason": "'Not answered: Nothing obvious' is wrong: the answer does not say whether the delays raised the cost (part d)",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2995",
+  "source_sha256": "a268e43c7d3b34444dae89161f24c8b57a82e983eecfc726da47d9a5e5f3fd94",
+  "reason": "62.18% is of the vocationally trained population (PLFS 2022-23), not of PMKVY trainees; 'Nothing obvious' is wrong: no count of placed students (part b)",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2509",
+  "source_sha256": "e373c7b2b292f1dd90a8c2982c8d2534a32de45a7b82d6f10cd56b063956f7f5",
+  "reason": "says the government plans Vande Bharat trains in Tamil Nadu; source states no plan, only 16 operating; Vande metro and fare questions are not answered",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U484",
+  "source_sha256": "a30b681542980e64b2b98da19ede3834daa7d573649bbc93932eb222290ab7ab",
+  "reason": "'Not answered: Nothing obvious' is wrong: the answer does not say whether the committee has reported (a) or whether MSP legislation is coming (d)",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2105",
+  "source_sha256": "1273fbfcb250a9645c26f0c78c09609747a830559c52122526d85fd2301fb63f",
+  "reason": "'Not answered: Nothing obvious' is wrong: the answer never says whether Gurukul schools will be introduced",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1617",
+  "source_sha256": "f5184d7ab380191b0027b0360f0215ba5c8d8352c75effe936a9868db0e2aa35",
+  "reason": "'Not answered: Nothing obvious' is wrong: whether Kalagram will recur (b) and virtual reality (c) are not answered",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2516",
+  "source_sha256": "72baa57ba33bddb53d46ccbc682a4c8dcdb9a503a8bba691a397c2d7b8d6ec37",
+  "reason": "'Not answered: Nothing obvious' is wrong: affordability (a), empty trains and the 3.5 km gap (b) are not addressed",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3938",
+  "source_sha256": "8862e2ec006faa27992cb859e3c731e123106353d5a0dfeb8f5496d067604ddb",
+  "reason": "says 'over 1,45,000' publications; source says 'about'; 'Not answered' misstates the gap: the answer names no challenges (part a)",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U42",
+  "source_sha256": "cc59d8c5f16d010c4b6a2d061db07c57160d6323dfb5a96833ef5f1ef3bb79f6",
+  "reason": "'Not answered' is wrong: the answer gives the reason, no proposal has been received from SCCL",
+  "reviewed": "2026-12-24"
+ }
+]

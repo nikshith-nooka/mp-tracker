@@ -1,0 +1,7 @@
+// Only for scripts/summarise.ts (getPlatformProxy): the Workers AI binding,
+// which always runs on Cloudflare under the wrangler login. Not deployed.
+{
+  "name": "mp-tracker-summarise",
+  "compatibility_date": "2026-12-17",
+  "ai": { "binding": "AI" },
+}

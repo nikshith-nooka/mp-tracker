@@ -44,3 +44,27 @@ export const withheld = records.find((r) => r.has_unreliable_text)!;
 export const unverified = records.find(
   (r) => !r.has_unreliable_text && !r.has_ocr_text && r.has_unextracted_table,
 )!;
+
+// AI summaries (issue #4): a record with a stored passing summary that no
+// reviewer rejected, a clean record with none, and one a reviewer rejected.
+// build-data.ts re-checks each summary, so the first one is shown.
+const summaries = JSON.parse(
+  readFileSync(join(dir, "summaries.json"), "utf8"),
+) as { summaries: Record<string, { en?: string }> };
+const rejectedIds = new Set(
+  (
+    JSON.parse(readFileSync(join(dir, "summary-rejections.json"), "utf8")) as {
+      id: string;
+    }[]
+  ).map((x) => x.id),
+);
+export const summarised = records.find(
+  (r) => !flagged(r) && summaries.summaries[r.id]?.en && !rejectedIds.has(r.id),
+)!;
+export const summaryText = summaries.summaries[summarised.id]!.en!;
+export const unsummarised = records.find(
+  (r) => !flagged(r) && !summaries.summaries[r.id],
+)!;
+export const rejected = records.find(
+  (r) => rejectedIds.has(r.id) && summaries.summaries[r.id]?.en,
+)!;

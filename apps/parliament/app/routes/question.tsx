@@ -44,6 +44,9 @@ export function meta({ data }: Route.MetaArgs): Route.MetaDescriptors {
 export const CHECK_NOTE =
   "The text of this answer could not be checked against the official page; read it in the official PDF.";
 
+/** Issue #4: the label every AI summary carries, beside the official text. */
+const SUMMARY_LABEL = "AI summary, may contain errors, read the official text";
+
 /** Why the record's own flags hold the text back, in plain words. */
 function reasons(r: QuestionRecord): string[] {
   return [
@@ -202,11 +205,12 @@ export default function Question({ loaderData }: Route.ComponentProps) {
         )}
 
         {summary.length > 0 && (
-          <section className="summary" aria-labelledby="summary-h">
-            <h2 id="summary-h">
-              Summary (AI-generated, may contain errors — read the official
-              text)
-            </h2>
+          <section
+            className="summary"
+            aria-labelledby="summary-h"
+            data-testid="ai-summary"
+          >
+            <h2 id="summary-h">{SUMMARY_LABEL}</h2>
             {summary.map(([lang, text]) => (
               <p key={lang} lang={lang}>
                 {text}

@@ -1,0 +1,645 @@
+{
+ "label": "AI summary, may contain errors, read the official text",
+ "summaries": {
+  "RS-267-U345": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "1e08df6c0c0cdebc2f5310f145da2000eb2037cb4dca995da04cfdffb86dea63",
+   "usage": {
+    "prompt_tokens": 1127,
+    "completion_tokens": 73,
+    "total_tokens": 1200,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 7.19
+   },
+   "en": "Asked: What are the government's plans to promote Kumbh Mela as a major cultural and spiritual event in the country?\nAnswered: The government is promoting Kumbh Mela through various initiatives, including an Incredible India Pavilion, a digital brochure, and social media handles, and collaborating with state governments and other stakeholders.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U3325": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "59494340dcf6217e4d77eb34a0fcffb9abc78dc92680751b784577b1e89cd39e",
+   "usage": {
+    "prompt_tokens": 1384,
+    "completion_tokens": 70,
+    "total_tokens": 1454,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 8.14
+   },
+   "en": "Asked: What mechanisms are in place to ensure effective utilization of funds and timely completion of projects under the Pradhan Mantri Gram Sadak Yojana?\nAnswered: The government releases funds to states based on the Value of Projects sanctioned, monitors progress through Programme Management Information System, and conducts regular review meetings.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U440": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "e370293d684d17151ddb57b1e2dfd6379ae2daa7bf131f44652bec201f7ea08c",
+   "usage": {
+    "prompt_tokens": 707,
+    "completion_tokens": 112,
+    "total_tokens": 819,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.82
+   },
+   "en": "Asked: Whether ten lakh jobs on a permanent basis have been given in Central Government's Ministries/Departments during 18 months of 2022 and 2023.\nAnswered: The Hon'ble Prime Minister launched the Rozgar Mela on 22nd October 2022, and several lakh appointment letters have been issued during the years 2022 and 2023 by participating Ministries/Departments.\nNot answered: The details of the ten lakh jobs, Ministry/Department-wise along with details of advertisements therefor, year-wise."
+  },
+  "RS-267-U1646": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "d40ac54370aacc185b081c82de226f30b0beccf0fa2287bcbd70a9dcbb02ca67",
+   "usage": {
+    "prompt_tokens": 837,
+    "completion_tokens": 99,
+    "total_tokens": 936,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.9
+   },
+   "en": "Asked: Does a group of ex-civil servants have written to the Government challenging the Indian State of Forest Report, 2023 as 'misleading'.\nAnswered: The Ministry has not received any formal representation from a group of ex-civil servants challenging the report's findings, but it has issued rejoinders to correct news articles.\nNot answered: The grounds stated for challenging the report, the details of the rejoinders, and the reasons for not providing a written response to the challenges."
+  },
+  "RS-267-U2165": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "530f10f01c3c0181687c62a3d225d763876ee70a83cbede9ce3d94ef23cda100",
+   "usage": {
+    "prompt_tokens": 931,
+    "completion_tokens": 109,
+    "total_tokens": 1040,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 7.64
+   },
+   "en": "Asked: What are the details of the Goa-Belagavi Highway via Anmod Ghat, including the project's initiation date, estimated cost, percentage of work completed and the expected time-frame for completion?\nAnswered: The highway has a total length of about 153 km, with 112 km already sanctioned at an estimated cost of Rs. 2,559 crore, and construction works have been completed in 60 km length with a target for completion in phased manner by December, 2028.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U2613": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "ea5eb60a2ddda0a59122637f7ca57534781e0486db10b5e7801aad3c84a20e09",
+   "usage": {
+    "prompt_tokens": 996,
+    "completion_tokens": 110,
+    "total_tokens": 1106,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 7.94
+   },
+   "en": "Asked: Whether nearly 450 homeless people have died in Delhi due to exposure to winter between 15th November 2024 to 10th January 2025.\nAnswered: No death has occurred in any Shelter Home between 15th November 2024 to 10th January 2025, according to information from Delhi Urban Shelter Improvement Board and Delhi Police.\nNot answered: The number of homeless people who died due to exposure to winter in Delhi between 15th November 2024 to 10th January 2025."
+  },
+  "RS-267-U1763": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "31324554ee8e2552a04e2b24e46b165040de28d1e115cfa629057c18d29a2950",
+   "usage": {
+    "prompt_tokens": 948,
+    "completion_tokens": 95,
+    "total_tokens": 1043,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 7.22
+   },
+   "en": "Asked: What is the current status of the modified UDAN scheme aimed at enhancing regional connectivity to 120 new destinations, as announced in the Union Budget 2025-26?\nAnswered: The government has announced a plan for a modified UDAN Scheme to increase regional connectivity to 120 new underserved and unserved destinations and to cater to 4 crore passengers in the next 10 years, which is presently at the formulation stage.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U2995": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "a268e43c7d3b34444dae89161f24c8b57a82e983eecfc726da47d9a5e5f3fd94",
+   "usage": {
+    "prompt_tokens": 942,
+    "completion_tokens": 93,
+    "total_tokens": 1035,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 7.12
+   },
+   "en": "Asked: Does the Pradhan Mantri Kaushal Vikas Yojana (PMKVY) scheme equip youth with industry relevant skills, generate employment, and spur entrepreneurship culture.\nAnswered: The PMKVY scheme provides industry-relevant skills through Short Term Training and Recognition of Prior Learning, and 62.18% of the trained population is currently working, implying a strong correlation between vocational training and employability.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U1894": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "b44dcb94d0ec84fb8250e9a2ae14252f88100745bb5fcb8edb026088adac9ba7",
+   "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 55,
+    "total_tokens": 589,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 4.12
+   },
+   "en": "Asked: Whether ONGC is planning to drill wells for oil and gas in the state of Bihar.\nAnswered: ONGC has initiated exploratory drilling activities in Bihar, acquired seismic data, and drilled eight exploratory wells in the state.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U94": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "d773503f00b23a9a891c42ddd47c2506581cbc4f85fb73252c0598076f7c95d0",
+   "usage": {
+    "prompt_tokens": 1054,
+    "completion_tokens": 68,
+    "total_tokens": 1122,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.71
+   },
+   "en": "Asked: Whether the government plans to set up a central coordination agency to streamline efforts for groundwater conservation.\nAnswered: The National Interdepartmental Steering Committee (NISC) has been working since 2012, and was reconstituted in 2024 with enhanced scope and representation from various ministries.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U3340": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "cad0c27e877d0f28c2a3036ab40a8853ffcd9a8c11fdbb70111afeb1252f802c",
+   "usage": {
+    "prompt_tokens": 714,
+    "completion_tokens": 125,
+    "total_tokens": 839,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 7.3
+   },
+   "en": "Asked: What are the details of the impact of the revised U.S. tariff on steel imports, and how will the government address potential market distortions and financial losses?\nAnswered: The U.S. imposed a 25% tariff on steel in March 2018, but the government is engaging with the U.S. to enhance bilateral trade ties and deepen economic ties, aiming to double trade to $500 billion by 2030.\nNot answered: The potential 20 per cent decline in India's steel exports and the surplus of steel in the domestic market which could affect domestic prices, local manufacturers, and labor."
+  },
+  "RS-267-S102": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "cc012eee5e0123463bbd35abc734240e5ab3034a477e7b1cf2a34238e0a25e53",
+   "usage": {
+    "prompt_tokens": 1020,
+    "completion_tokens": 89,
+    "total_tokens": 1109,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 7.3
+   },
+   "en": "Asked: What is the Government's view on the potential reshaping of global technological leadership due to competition with the US and China, particularly in AI, robotics, and defense technology?\nAnswered: The Government views the competitive global technological landscape as an opportunity to establish India as a key player in emerging domains like AI, robotics, and defense technology, focusing on self-reliance, innovation, and strategic collaborations.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U2509": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "e373c7b2b292f1dd90a8c2982c8d2534a32de45a7b82d6f10cd56b063956f7f5",
+   "usage": {
+    "prompt_tokens": 810,
+    "completion_tokens": 78,
+    "total_tokens": 888,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.06
+   },
+   "en": "Asked: Does the government have plans to introduce Vande metro trains from Chennai and other metro cities in Tamil Nadu, and if so, what are the details.\nAnswered: The government has plans to introduce Vande Bharat trains in Tamil Nadu, with 16 trains currently operating in the state, and new services are being introduced based on network requirements.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U221": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "43a31982811a008bd0dfafe83be5c15b49e85eb4fd20e51258743cafe3013904",
+   "usage": {
+    "prompt_tokens": 1116,
+    "completion_tokens": 86,
+    "total_tokens": 1202,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 7.6
+   },
+   "en": "Asked: Whether the US dollar has appreciated to around ₹ 87 per dollar during January 2025 and the rupee has declined to its lowest level historically.\nAnswered: The exchange rate of the rupee against the US dollar touched ₹86.70/USD on January 14, 2025, which is the lowest level, and various domestic and global factors influence the exchange rate.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U484": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "a30b681542980e64b2b98da19ede3834daa7d573649bbc93932eb222290ab7ab",
+   "usage": {
+    "prompt_tokens": 1031,
+    "completion_tokens": 69,
+    "total_tokens": 1100,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.65
+   },
+   "en": "Asked: Whether the Committee, constituted for providing legal guarantee to Minimum Support Price (MSP) for agricultural produces, has submitted its reports.\nAnswered: The Government has constituted a Committee in July 2022 with a mandate to make MSP more effective and transparent, promote natural farming, and change crop patterns.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U794": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "40d234d1f2c67e2d1f50c8576e9fa0ee94bc0b539f32303446a3d5e4050f4a3d",
+   "usage": {
+    "prompt_tokens": 868,
+    "completion_tokens": 74,
+    "total_tokens": 942,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.16
+   },
+   "en": "Asked: What actions have the Central Government and State Governments taken to ensure electrical safety of household wiring and equipment, and why are regular safety checks not mandated?\nAnswered: The Central Electricity Authority has issued regulations for licensed electrical contractors, and the Bureau of Indian Standards has published codes for electrical wiring and earthing to maintain quality and standards.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U2105": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "1273fbfcb250a9645c26f0c78c09609747a830559c52122526d85fd2301fb63f",
+   "usage": {
+    "prompt_tokens": 793,
+    "completion_tokens": 79,
+    "total_tokens": 872,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.02
+   },
+   "en": "Asked: Whether the government is considering introducing Gurukul schools as part of the National Education System and if so, the details thereof.\nAnswered: The National Education Policy 2020 incorporates elements from India's ancient educational traditions, emphasizing a holistic and multidisciplinary approach, and aims to revive pedagogy based on no hard separation between arts and sciences.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U1284": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "50f2f11463c807cb117aa4d14f1ade9fba96e53722601fbc6a342accedb18e20",
+   "usage": {
+    "prompt_tokens": 1438,
+    "completion_tokens": 75,
+    "total_tokens": 1513,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 8.54
+   },
+   "en": "Asked: Whether the AYUSH industry has witnessed significant growth in recent years and contributed significantly to the economy.\nAnswered: Yes, the Ayush Manufacturing Sector has witnessed an exponential growth of 6 times in 7 years from US$2.85 Billion in 2014 to US$18.1 Billion in 2020.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U979": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "2658343bb78065a0cb35f36e899517792f81db3726c84828e80a8caadb092933",
+   "usage": {
+    "prompt_tokens": 729,
+    "completion_tokens": 62,
+    "total_tokens": 791,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 5.16
+   },
+   "en": "Asked: What surveys the government has conducted in commercially unviable rural and remote areas, and what details are available state-wise.\nAnswered: The government uses various inputs, including periodic coverage reports and state references, to plan new schemes for extending telecom services in these areas.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U3451": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "427a0c2ed5c0df4d3890adb824053bc720d0dee7fbf3522b42ce6744fd0b033f",
+   "usage": {
+    "prompt_tokens": 1121,
+    "completion_tokens": 140,
+    "total_tokens": 1261,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 9.5
+   },
+   "en": "Asked: Whether Indian firms operating in Switzerland will now pay a 10 per cent tax on dividends and other incomes, up from the earlier 5 per cent, due to the suspension of the Most Favored Nation (MFN) clause by Switzerland in the Double Taxation Avoidance Agreement (DTAA).\nAnswered: The India-Switzerland Double Taxation Avoidance Agreement (DTAA) already provided for source country taxation of dividends at 10%. The suspension of the MFN clause by Switzerland on 11 December, 2024, restored the tax rate on dividend in the source country to 10% as agreed by both countries in the DTAA.\nNot answered: Nothing obvious."
+  },
+  "RS-267-S366": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "d3141dbc288c9457f55b95c33a9d7211619f63312c0395f05aa9c78ddab5d97a",
+   "usage": {
+    "prompt_tokens": 1430,
+    "completion_tokens": 54,
+    "total_tokens": 1484,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 7.77
+   },
+   "en": "Asked: What are the details of the increase in the quantum of Chinese imports over the last three years?\nAnswered: The details of imports from China during the last three years can be accessed from the website of the Department of Commerce.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U1162": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "97d05121b67184593ed372eb91a58efe6786bd4c1e0fc3036924a99a82223f08",
+   "usage": {
+    "prompt_tokens": 878,
+    "completion_tokens": 70,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.06
+   },
+   "en": "Asked: What factors led to the 13.5 per cent increase in defence pension allocation for 2025-26?\nAnswered: The increase is due to the third revision of pension under One Rank One Pension (OROP), an estimated increase in pensioners, and an expected hike in Dearness Relief.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U3718": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "ae695e49850a6e86f04980a979cf81801bacbcf32d38ee374be8cc292f8f2c49",
+   "usage": {
+    "prompt_tokens": 1374,
+    "completion_tokens": 105,
+    "total_tokens": 1479,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 9.32
+   },
+   "en": "Asked: What are the funds allotted by the Ministry for Indian National Satellite (INSAT-3DS) and how will it boost the country's meteorological services, along with the status of operation of INSAT-3D & INSAT-3DR?\nAnswered: The Ministry of Earth Sciences has allocated Rs. 480 crore for the launch of INSAT-3DS, and it is currently in use for operational weather services, providing various satellite-derived products and imageries.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U1617": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "f5184d7ab380191b0027b0360f0215ba5c8d8352c75effe936a9868db0e2aa35",
+   "usage": {
+    "prompt_tokens": 821,
+    "completion_tokens": 73,
+    "total_tokens": 894,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 5.93
+   },
+   "en": "Asked: How does Kalagram align with the Ministry's broader goals of preserving and promoting Indian heritage, and what features does it have?\nAnswered: The Ministry of Culture set up Kalagram as a cultural village with various features such as a main entrance, stage, artist and performance areas, and a digital display of Indian heritage.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U1243": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "b2661db9514e236c6110a8d79663d0cd21d7911c1352c6f4c6a2d9814935f37b",
+   "usage": {
+    "prompt_tokens": 1571,
+    "completion_tokens": 138,
+    "total_tokens": 1709,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.28
+   },
+   "en": "Asked: What are the details of the number of beneficiaries from minority communities benefitted under the National Minority Development Finance Corporation (NMDFC), and what steps have been taken by the Government for their economic empowerment and financial inclusion?\nAnswered: The Government has implemented various schemes for the socio-economic and educational empowerment of minority communities, including the National Minorities Development & Finance Corporation (NMDFC) which has extended concessional credit amounting to Rs. 9485.04 crores up to 28.02.2025, benefiting 25.49 lakh beneficiaries from minority communities, with approximately 89.68% women beneficiaries including Muslim women.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U1515": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "f6f9df7f2317de7f24bf12023a1584257fab4b2982c37eaa03b39b6ded19c489",
+   "usage": {
+    "prompt_tokens": 734,
+    "completion_tokens": 78,
+    "total_tokens": 812,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 5.74
+   },
+   "en": "Asked: What percentage of the country's population is considered disabled, and what are the government's plans for conducting a nationwide Disability Census?\nAnswered: The government estimates the disabled population to be 2.21% based on 2011 census data, and plans to include a disability-specific questionnaire in the next census.\nNot answered: Which specific date the next census will be conducted."
+  },
+  "RS-267-U636": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "341ccc8b5b88b176f0a517f70dde94b6d96852045e776a461bc63cc88ba338a0",
+   "usage": {
+    "prompt_tokens": 790,
+    "completion_tokens": 82,
+    "total_tokens": 872,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.11
+   },
+   "en": "Asked: Does the government have any proposal to set up Mega Textile Parks in Telangana considering the state's vast resources and availability of human resources.\nAnswered: The government has approved setting up of 7 PM Mega Integrated Textile Region and Apparel (PM MITRA) Parks in Telangana, and has finalized a site in Warangal for this purpose.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U1439": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "8c240029057ffcf99b0ba2a21d6067a75f7dc4768225687f51c7ec1f85a5a0ed",
+   "usage": {
+    "prompt_tokens": 627,
+    "completion_tokens": 83,
+    "total_tokens": 710,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 5.48
+   },
+   "en": "Asked: Is the government considering a multi model logistics park at Panchgram on the Bank of River Barak in the District of Cachar, Assam?\nAnswered: The Barak river has been declared as National Waterway-16, and there's an operational intermodal terminal at Badarpur near Panchgram, but no Multi Modal Logistics Park is planned.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U1502": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "a7aeb5d35ce4fa0bdffa51e7be54bd94f66f8fac6a6c2fe12607a8ade13011a1",
+   "usage": {
+    "prompt_tokens": 1329,
+    "completion_tokens": 74,
+    "total_tokens": 1403,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 8.05
+   },
+   "en": "Asked: Whether the Government has created an online portal for filing complaints related to cyber crime and if so, which states and union territories are using it.\nAnswered: The Central Government has launched the 'National Cyber Crime Reporting Portal' to enable public to report incidents of cyber crimes, and all states and union territories are using this portal.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U3018": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "5ba237a2303ed6b64c6ab5b6e95a6039b66840a6b00313054d5e5ed810752853",
+   "usage": {
+    "prompt_tokens": 767,
+    "completion_tokens": 71,
+    "total_tokens": 838,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 5.63
+   },
+   "en": "Asked: What specific measures the government is taking to ensure that benefits of tribal artisan partnerships reach the most marginalized tribal communities?\nAnswered: The government is implementing the Pradhan Mantri Janjatiya Vikas Mission scheme, which includes empanelment of tribal artisans and procurement of their products to generate livelihood opportunities.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U2650": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "1c63f6b70d8d860f57a6340e452e6d1a2d6e32a590f5d193027d04cb94c2c702",
+   "usage": {
+    "prompt_tokens": 787,
+    "completion_tokens": 114,
+    "total_tokens": 901,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 7.22
+   },
+   "en": "Asked: What new schemes or programmes the Government has introduced to support Small and Medium Enterprises (SMEs) in 2024-25 and 2025-26.\nAnswered: The Government has launched the MSME Trade Enablement and Marketing (MSME TEAM) Initiative under the Raising and Accelerating MSME Performance Program (RAMP) with a financial outlay of Rs 27.35 crores.\nNot answered: The details of assessment or survey to evaluate previous schemes aimed at boosting SMEs in the country and the findings of such evaluations."
+  },
+  "RS-267-U2390": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "a50a4d14cdabdb7e1f7b63f42b14b618c29ba329b2231b6c8ffd492a37a17a88",
+   "usage": {
+    "prompt_tokens": 860,
+    "completion_tokens": 127,
+    "total_tokens": 987,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 7.97
+   },
+   "en": "Asked: What measures the government is taking to ensure the successful implementation of the 'Youth Bridge' initiative across BIMSTEC nations, and how it plans to collaborate with other member countries to enhance skill development in emerging sectors like AI and robotics, and to celebrate and incorporate the diversity and shared heritage of BIMSTEC countries into youth development programmes?\nAnswered: The government organized the BIMSTEC Youth Summit 2025, which facilitated the exchange of experiences and youth-led initiatives among member countries, and aimed to create a transformative platform that integrates entrepreneurship, sports, academia, and technology.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U2516": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "72baa57ba33bddb53d46ccbc682a4c8dcdb9a503a8bba691a397c2d7b8d6ec37",
+   "usage": {
+    "prompt_tokens": 1035,
+    "completion_tokens": 109,
+    "total_tokens": 1144,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 8.06
+   },
+   "en": "Asked: Whether it is a fact that Kempegowda International Airport (KIA) Bengaluru lacks affordable public transport, and if so, why suburban trains to the airport run empty due to poor frequency.\nAnswered: The government has connected Bengaluru Cantt./Yesvantpur to Kempegowda International Airport (KIA) station by 06 pairs of MEMU train services, available at specific hours, and has sanctioned the Bengaluru Suburban Rail Project (BSRP) for airport connectivity.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U3938": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "8862e2ec006faa27992cb859e3c731e123106353d5a0dfeb8f5496d067604ddb",
+   "usage": {
+    "prompt_tokens": 678,
+    "completion_tokens": 106,
+    "total_tokens": 784,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.49
+   },
+   "en": "Asked: What are the challenges faced by traditional media outlets due to the rise of digital media, and what steps are being taken to ensure media pluralism and diversity in the digital age?\nAnswered: India has a robust and diverse media with over 1,45,000 printed publications and numerous digital media entities adapting to technological development, with the government taking policy initiatives to create an enabling environment.\nNot answered: Whether the challenges faced by traditional media outlets are significant enough to impact their ability to operate effectively in the digital age."
+  },
+  "RS-267-U3716": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "4671859b37d5de40e0849cc7896a57d14373d33e89df7243bd01ef0de317269c",
+   "usage": {
+    "prompt_tokens": 703,
+    "completion_tokens": 106,
+    "total_tokens": 809,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.59
+   },
+   "en": "Asked: What are the financial allotment and amount spent for the PRITHVI Vigyan scheme as of February 2025, and what are the timeline and phases of its implementation?\nAnswered: The financial allocation for the Prithvi Vigyan scheme during FY 2024-25 is Rs. 685 Crores, and Rs. 567.33 Crores were spent as of February 2025. The scheme is approved for 5 years (2021-2026).\nNot answered: Nothing obvious."
+  },
+  "RS-267-U42": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "cc59d8c5f16d010c4b6a2d061db07c57160d6323dfb5a96833ef5f1ef3bb79f6",
+   "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 78,
+    "total_tokens": 816,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 5.76
+   },
+   "en": "Asked: What steps the government is taking to promote coal gasification projects across the country.\nAnswered: The government is actively promoting coal gasification projects by providing financial incentives, investing in joint ventures, and introducing policies to support the initiative.\nNot answered: The reasons why the government has not awarded any coal gasification project to Singareni Collieries Company Limited (SCCL)."
+  },
+  "RS-267-U2755": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "a4c8b6f7ada0fb80c9caee08fcc2b051e1aaebf26f12de0c0db06f20583b3083",
+   "usage": {
+    "prompt_tokens": 1908,
+    "completion_tokens": 100,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 11.35
+   },
+   "en": "Asked: What measures the government is taking to ensure widespread adoption of BIS certified safety products across various industries and workplaces, and how it is ensuring compliance with BIS safety standards across industries and construction sectors?\nAnswered: The government has issued various Quality Control Orders (QCOs) that mandate BIS certification for a range of products, including industries and construction sectors, and has notified 187 QCOs covering 769 products for compulsory certification by BIS.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U1932": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "3eb6df9f8d36ceec7ec3d50ac36d8c8734be6b9a12aa669625151b0eeb606d74",
+   "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 72,
+    "total_tokens": 1007,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.36
+   },
+   "en": "Asked: How does the government's training programme in chemical and petrochemical industrial safety help small and medium enterprises improve their safety standards?\nAnswered: The programme imparts training to workforce of Major Accident Hazardous units on safe handling of hazardous chemicals and reducing associated risks, covering all such units in the country over five years.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U786": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "667ad3ed29405a19651fc7701d8988a04a14c320addba80bb64dfd7e7d0df9a3",
+   "usage": {
+    "prompt_tokens": 855,
+    "completion_tokens": 73,
+    "total_tokens": 928,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 6.07
+   },
+   "en": "Asked: What is the number of Atal Tinkering Laboratories established in West Bengal and the reasons for this limited number.\nAnswered: The Ministry is aware that 242 Atal Tinkering Laboratories have been established in West Bengal out of 10,000 across the country, due to limited applications meeting the selection criteria.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U2241": {
+   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+   "prompt_version": "en-v3",
+   "generated_on": "2026-12-24",
+   "source_sha256": "06a3f012106b9edfcee8c8f48ce2e198f114a07eb820db5d5ae435c75e39bd70",
+   "usage": {
+    "prompt_tokens": 816,
+    "completion_tokens": 71,
+    "total_tokens": 887,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 5.84
+   },
+   "en": "Asked: What challenges the government is aware of in inter-ministerial coordination affecting the timely implementation of key policies and schemes.\nAnswered: The government has adopted a 'Whole of the Government' approach to facilitate cross-sectoral coordination and integration, with ten Sectoral Groups of Secretaries examining issues in a holistic manner.\nNot answered: Nothing obvious."
+  }
+ }
+}

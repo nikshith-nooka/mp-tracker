@@ -29,7 +29,7 @@ export type QuestionRecord = {
   has_unextracted_table?: boolean;
   split_failed?: boolean;
   members_from_index?: boolean;
-  /** Issue #4, not generated yet: AI summaries by language. Shown only when present. */
+  /** Issue #4: AI summaries by language, added by scripts/build-data.ts from data/parliament/summaries.json. */
   summary?: Partial<Record<"en" | "hi" | "te", string>>;
 };
 
