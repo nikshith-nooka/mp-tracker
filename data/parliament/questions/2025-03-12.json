@@ -14,6 +14,7 @@
       "answer_type": "oral",
       "number": "136",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "GREAT NICOBAR PROJECT",
       "members": [
         "SAKET GOKHALE"
@@ -57,6 +58,7 @@
       "answer_type": "oral",
       "number": "137",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "MONITORING OF ANGANWADI SERVICES",
       "members": [
         "S. SELVAGANABATHY"
@@ -101,6 +103,7 @@
       "answer_type": "oral",
       "number": "138",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "GENDER-BASED VIOLENCE AND PROTECTION",
       "members": [
         "BABUBHAI JESANGBHAI DESAI"
@@ -145,6 +148,7 @@
       "answer_type": "oral",
       "number": "139",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Leaked NEET UG exam",
       "members": [
         "NEERAJ DANGI"
@@ -189,6 +193,7 @@
       "answer_type": "oral",
       "number": "140",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "RASHTRIYA GOKUL MISSION",
       "members": [
         "DORJEE TSHERING LEPCHA"
@@ -233,6 +238,7 @@
       "answer_type": "oral",
       "number": "141",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "REGIONAL DISPARITIES IN SKILL DEVELOPMENT INITIATIVES",
       "members": [
         "JOSE K. MANI"
@@ -277,6 +283,7 @@
       "answer_type": "written",
       "number": "142",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Assistance to State Governments under Samagra Shiksha Abhiyan",
       "members": [
         "SUNETRA AJIT PAWAR"
@@ -320,6 +327,7 @@
       "answer_type": "written",
       "number": "143",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "COMPREHENSIVE REGULATORY FRAMEWORK ON BETTING AND GAMBLING",
       "members": [
         "A. D. SINGH"
@@ -362,6 +370,7 @@
       "answer_type": "written",
       "number": "144",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Strengthening of Cooperative Societies",
       "members": [
         "K.R.N. RAJESHKUMAR"
@@ -404,6 +413,7 @@
       "answer_type": "written",
       "number": "145",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Non-implementation of new National Education Policy",
       "members": [
         "ASHOKRAO SHANKARRAO CHAVAN"
@@ -446,6 +456,7 @@
       "answer_type": "written",
       "number": "146",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "PREVENTION OF SEXUAL HARASSMENT OF WOMEN AT WORKPLACE",
       "members": [
         "UPENDRA KUSHWAHA"
@@ -488,6 +499,7 @@
       "answer_type": "written",
       "number": "147",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "CASTE CERTIFICATES FOR PEOPLE BELONGING TO SCHEDULED CASTES AND SCHEDULED TRIBES",
       "members": [
         "DIGVIJAY SINGH"
@@ -530,6 +542,7 @@
       "answer_type": "written",
       "number": "148",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "EFFECTIVENESS AND IMPACT OF BETI BACHAO BETI PADHAO YOJNA (BBBP)",
       "members": [
         "DR. SYED NASEER HUSSAIN"
@@ -573,6 +586,7 @@
       "answer_type": "written",
       "number": "149",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "INAUGURATION OF NEW HOSTEL BUILDING AT NSTI, BENGALURU",
       "members": [
         "IRANNA KADADI"
@@ -615,6 +629,7 @@
       "answer_type": "written",
       "number": "150",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Scholarships in IIT and IISER",
       "members": [
         "SAMIRUL ISLAM"
@@ -658,6 +673,7 @@
       "answer_type": "written",
       "number": "1441",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Primary Agricultural Credit Societies (PACS) plan for sale of Petroleum Products",
       "members": [
         "Shri Narhari Amin",
@@ -722,6 +738,7 @@
       "answer_type": "written",
       "number": "1442",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Inclusion of Cooperative Societies in National Database",
       "members": [
         "Shri Rambhai Harjibhai Mokariya"
@@ -758,6 +775,7 @@
       "answer_type": "written",
       "number": "1443",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "PRODUCTION OF QUALITY VEGETABLE SEEDS:",
       "members": [
         "SHRI NEERAJ SHEKHAR"
@@ -794,6 +812,7 @@
       "answer_type": "written",
       "number": "1444",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "COOPERATIVE SOCIETIES UNDER RTI",
       "members": [
         "SMT. SULATA DEO",
@@ -834,6 +853,7 @@
       "answer_type": "written",
       "number": "1445",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "10,000 newly established M-PACS along with Dairy and Fisheries Cooperatives",
       "members": [
         "Shri Banshilal Gurjar"
@@ -870,6 +890,7 @@
       "answer_type": "written",
       "number": "1446",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Sahkar se Samriddhi",
       "members": [
         "Shri Mayankbhai Jaydevbhai Nayak",
@@ -910,6 +931,7 @@
       "answer_type": "written",
       "number": "1447",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "MULTIPURPOSE DAIRY COOPERATIVES IN THE COUNTRY:",
       "members": [
         "SHRI YERRAM VENKATA SUBBA REDDY"
@@ -946,6 +968,7 @@
       "answer_type": "written",
       "number": "1448",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Dairy Sahakar Yojana",
       "members": [
         "Shri Sandosh Kumar P"
@@ -982,6 +1005,7 @@
       "answer_type": "written",
       "number": "1449",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "One PACS One Village",
       "members": [
         "Dr. Kanimozhi NVN Somu"
@@ -1018,6 +1042,7 @@
       "answer_type": "written",
       "number": "1450",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Status of digitisation of PACS",
       "members": [
         "Shri Sanjay Singh"
@@ -1054,6 +1079,7 @@
       "answer_type": "written",
       "number": "1451",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "University on Cooperatives to be Established Soon to Foster ‘Prosperity Through\nCooperation’",
       "members": [
         "Shri Kesridevsinh Jhala",
@@ -1118,6 +1144,7 @@
       "answer_type": "written",
       "number": "1452",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Computerization of Primary Co-operative Societies",
       "members": [
         "Shri Mahendra Bhatt"
@@ -1154,6 +1181,7 @@
       "answer_type": "written",
       "number": "1453",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Impact of the creation of the Ministry of Cooperation",
       "members": [
         "Shri Parimal Nathwani"
@@ -1190,6 +1218,7 @@
       "answer_type": "written",
       "number": "1454",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Status of National Cooperation Policy",
       "members": [
         "Shri Kunwar Ratanjeet Pratap Narayan Singh"
@@ -1226,6 +1255,7 @@
       "answer_type": "written",
       "number": "1455",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "NATIONAL COOPERATIVE ORGANIC LIMITED:",
       "members": [
         "SHRI BABURAM NISHAD",
@@ -1266,6 +1296,7 @@
       "answer_type": "written",
       "number": "1456",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "SDCFPO in Karnataka",
       "members": [
         "Shri G.C. Chandrashekhar"
@@ -1302,6 +1333,7 @@
       "answer_type": "written",
       "number": "1457",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Standardized assessment tools for children with learning disabilities",
       "members": [
         "Dr. Fauzia Khan"
@@ -1338,6 +1370,7 @@
       "answer_type": "written",
       "number": "1458",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "ISM University in Jharkhand",
       "members": [
         "Shri Khiru Mahto"
@@ -1374,6 +1407,7 @@
       "answer_type": "written",
       "number": "1459",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "PM YUVA 2.0",
       "members": [
         "Shri Iranna Kadadi",
@@ -1422,6 +1456,7 @@
       "answer_type": "written",
       "number": "1460",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Central University at Dooars and Terai, North Bengal",
       "members": [
         "Shri Prakash Chik Baraik"
@@ -1458,6 +1493,7 @@
       "answer_type": "written",
       "number": "1461",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "NEW KENDRIYA VIDYALAYA AROUND PATHERKANDI \nOF SRIBHUMI DISTRICT IN ASSAM",
       "members": [
         "SHRI MISSION RANJAN DAS"
@@ -1494,6 +1530,7 @@
       "answer_type": "written",
       "number": "1462",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Establishment of a Central University or Institution of Higher Learning in Konkan,\nMaharashtra",
       "members": [
         "Shri Dhairyashil Mohan Patil"
@@ -1530,6 +1567,7 @@
       "answer_type": "written",
       "number": "1463",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Heatwaves and School Disruptions",
       "members": [
         "Shri S Niranjan Reddy"
@@ -1566,6 +1604,7 @@
       "answer_type": "written",
       "number": "1464",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Effect of UGC Regulations",
       "members": [
         "Shri S Niranjan Reddy"
@@ -1602,6 +1641,7 @@
       "answer_type": "written",
       "number": "1465",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Shortage of Female teachers",
       "members": [
         "SHRI R. GIRIRAJAN"
@@ -1638,6 +1678,7 @@
       "answer_type": "written",
       "number": "1466",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Renaming of a school name",
       "members": [
         "Shri Ritabrata Banerjee"
@@ -1674,6 +1715,7 @@
       "answer_type": "written",
       "number": "1467",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "New Draft Regulations of UGC",
       "members": [
         "Shri Ritabrata Banerjee"
@@ -1710,6 +1752,7 @@
       "answer_type": "written",
       "number": "1468",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Teachers\" training and development in Odisha",
       "members": [
         "Shri Muzibulla Khan"
@@ -1746,6 +1789,7 @@
       "answer_type": "written",
       "number": "1469",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "UGC draft regulations on Vice-chancellor appointments",
       "members": [
         "Ms. Dola Sen"
@@ -1782,6 +1826,7 @@
       "answer_type": "written",
       "number": "1470",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "E-Samadhan Portal",
       "members": [
         "Shri Ashokrao Shankarrao Chavan"
@@ -1818,6 +1863,7 @@
       "answer_type": "written",
       "number": "1471",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Drop in enrolment of students in schools",
       "members": [
         "Shri Pramod Tiwari"
@@ -1854,6 +1900,7 @@
       "answer_type": "written",
       "number": "1472",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Mentorship and Collaboration Between Established and Newly Formed Institutions",
       "members": [
         "Shri Manoj Kumar Jha"
@@ -1890,6 +1937,7 @@
       "answer_type": "written",
       "number": "1473",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "BUDGET ALLOCATION FOR EDUCATION",
       "members": [
         "Shri Ryaga Krishnaiah"
@@ -1926,6 +1974,7 @@
       "answer_type": "written",
       "number": "1474",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Inquiry into Jadavpur University\"s exclusion from Institute of Eminence Status",
       "members": [
         "Shri Samik Bhattacharya"
@@ -1962,6 +2011,7 @@
       "answer_type": "written",
       "number": "1475",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "UGC regulations 2025",
       "members": [
         "Shri Javed Ali Khan"
@@ -1998,6 +2048,7 @@
       "answer_type": "written",
       "number": "1476",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Admission in Medical colleges",
       "members": [
         "Smt. Sagarika Ghose"
@@ -2034,6 +2085,7 @@
       "answer_type": "written",
       "number": "1477",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Revamping NTA",
       "members": [
         "Shri Rajeev Shukla"
@@ -2070,6 +2122,7 @@
       "answer_type": "written",
       "number": "1478",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Draft UGC Regulations, 2025",
       "members": [
         "Dr. John Brittas"
@@ -2106,6 +2159,7 @@
       "answer_type": "written",
       "number": "1479",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Implementation of the NEP in Uttar Pradesh",
       "members": [
         "Shri Sanjay Seth"
@@ -2142,6 +2196,7 @@
       "answer_type": "written",
       "number": "1480",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Rationale for proposing changes in the draft UGC Regulations-2025",
       "members": [
         "Shri Haris Beeran"
@@ -2178,6 +2233,7 @@
       "answer_type": "written",
       "number": "1481",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Teaching Faculty in Central Universities",
       "members": [
         "Smt. Jebi Mather Hisham"
@@ -2214,6 +2270,7 @@
       "answer_type": "written",
       "number": "1482",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "UGC Draft Regulations",
       "members": [
         "Smt. Renuka Chowdhury"
@@ -2250,6 +2307,7 @@
       "answer_type": "written",
       "number": "1483",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Implementation of Basic Support Life (BSL) Training in Schools",
       "members": [
         "Shri Sant Balbir Singh"
@@ -2286,6 +2344,7 @@
       "answer_type": "written",
       "number": "1484",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Collaboration between Universities and Higher Education Centres of\nNorth East States with the rest of the country",
       "members": [
         "Shri Bhubaneswar Kalita"
@@ -2322,6 +2381,7 @@
       "answer_type": "written",
       "number": "1485",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Quality of teachers",
       "members": [
         "DR. M. THAMBIDURAI"
@@ -2358,6 +2418,7 @@
       "answer_type": "written",
       "number": "1486",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Construction of new  campus at NIT Patna",
       "members": [
         "Dr. Bhim Singh"
@@ -2394,6 +2455,7 @@
       "answer_type": "written",
       "number": "1487",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "KENDRIYA VIDYALAYA IN ODISHA",
       "members": [
         "SMT. MAMATA MOHANTA"
@@ -2430,6 +2492,7 @@
       "answer_type": "written",
       "number": "1488",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "TEACHER STUDENT RATIO IN UNIVERSITIES",
       "members": [
         "Dr. Radha Mohan Das Agrawal"
@@ -2466,6 +2529,7 @@
       "answer_type": "written",
       "number": "1489",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Establishment of Women\"s University in Tripura",
       "members": [
         "Shri Rajib Bhattacharjee"
@@ -2502,6 +2566,7 @@
       "answer_type": "written",
       "number": "1490",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "One Nation One Subscription (ONOS)",
       "members": [
         "Shri Pradip Kumar Varma"
@@ -2538,6 +2603,7 @@
       "answer_type": "written",
       "number": "1491",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "VACANCIES IN TEACHING AND NON-TEACHING POSTS IN KVS",
       "members": [
         "SHRI RAMJI LAL SUMAN"
@@ -2574,6 +2640,7 @@
       "answer_type": "written",
       "number": "1492",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "SCHEMES FOR DAIRY FARMER",
       "members": [
         "SHRI BABUBHAI JESANGBHAI DESAI"
@@ -2610,6 +2677,7 @@
       "answer_type": "written",
       "number": "1493",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "DAIRYING AND ANIMAL HUSBANDRY IN THE MARATHWADA, MAHARASHTRA",
       "members": [
         "DR. AJEET MADHAVRAO GOPCHADE"
@@ -2646,6 +2714,7 @@
       "answer_type": "written",
       "number": "1494",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "VETERINARY LABORATORIES IN THE COUNTRY",
       "members": [
         "Shri Dhananjay Bhimrao Mahadik"
@@ -2682,6 +2751,7 @@
       "answer_type": "written",
       "number": "1495",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "NATIONAL DAIRY PLAN PHASE II",
       "members": [
         "SHRI DHANANJAY BHIMRAO MAHADIK"
@@ -2718,6 +2788,7 @@
       "answer_type": "written",
       "number": "1496",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "Insurance to the aquaculture farming",
       "members": [
         "Shri Masthan Rao Yadav Beedha"
@@ -2754,6 +2825,7 @@
       "answer_type": "written",
       "number": "1497",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "Intensive Aquaculture in Ponds and Tanks",
       "members": [
         "Shri Masthan Rao Yadav Beedha"
@@ -2790,6 +2862,7 @@
       "answer_type": "written",
       "number": "1498",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "Climate Resilient Coastal Fishermen Villages (CRCFV) in Andhra Pradesh",
       "members": [
         "Shri Sana Sathish Babu"
@@ -2826,6 +2899,7 @@
       "answer_type": "written",
       "number": "1499",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "INTEGRATED INDIGENOUS CATTLE DEVELOPMENT CENTRE (GOKUL GRAM)\nUNDER RGM",
       "members": [
         "SHRI NARAYANA KORAGAPPA"
@@ -2862,6 +2936,7 @@
       "answer_type": "written",
       "number": "1500",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "INCREASING DIGITAL ARREST SCAMS",
       "members": [
         "DR. FAUZIA KHAN"
@@ -2897,6 +2972,7 @@
       "answer_type": "written",
       "number": "1501",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "SVAMITVA SCHEME",
       "members": [
         "MS. DOLA SEN"
@@ -2933,6 +3009,7 @@
       "answer_type": "written",
       "number": "1502",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "CYBER CRIME PORTAL",
       "members": [
         "SHRI NEERAJ SHEKHAR"
@@ -2968,6 +3045,7 @@
       "answer_type": "written",
       "number": "1503",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "WHITE REVOLUTION 2.0",
       "members": [
         "SHRI NARAYANA KORAGAPPA"
@@ -3004,6 +3082,7 @@
       "answer_type": "written",
       "number": "1504",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "4TH ‘NO MONEY FOR TERROR’ CONFERENCE IN MUNICH",
       "members": [
         "DR. PARMAR JASHVANTSINH SALAMSINH"
@@ -3039,6 +3118,7 @@
       "answer_type": "written",
       "number": "1505",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "COMBATING DIGITAL ARREST, BLACKMAIL, AND CYBER IMPERSONATION OF LAW\nENFORCEMENT AGENCIES",
       "members": [
         "SHRI SUJEET KUMAR"
@@ -3075,6 +3155,7 @@
       "answer_type": "written",
       "number": "1506",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "WEB PORTAL CREATED UNDER INTER-OPERABLE CRIMINAL JUSTICE\nSYSTEM (ICJS)",
       "members": [
         "SHRI SHAMBHU SHARAN PATEL",
@@ -3114,6 +3195,7 @@
       "answer_type": "written",
       "number": "1507",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "DRUG TRAFFICKING",
       "members": [
         "SHRI SHAMBHU SHARAN PATEL",
@@ -3153,6 +3235,7 @@
       "answer_type": "written",
       "number": "1508",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "TACKLING DRUG TRAFFICKING",
       "members": [
         "SHRI RANDEEP SINGH SURJEWALA"
@@ -3189,6 +3272,7 @@
       "answer_type": "written",
       "number": "1509",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "STRAY CATTLE MENACE ON NATIONAL HIGHWAYS",
       "members": [
         "SHRI PRAMOD TIWARI"
@@ -3224,6 +3308,7 @@
       "answer_type": "written",
       "number": "1510",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "SUPPORT FOR CYCLONE RESILIENCE IN ODISHA",
       "members": [
         "SHRI MUZIBULLA KHAN"
@@ -3259,6 +3344,7 @@
       "answer_type": "written",
       "number": "1511",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "RELIEF AND REHABILITATION FOR MIGRANTS AND REPATRIATES SCHEME",
       "members": [
         "SMT. PRIYANKA CHATURVEDI"
@@ -3295,6 +3381,7 @@
       "answer_type": "written",
       "number": "1512",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Standard of Organic Products of National Cooperative Organics Limited",
       "members": [
         "Shri Aditya Prasad"
@@ -3331,6 +3418,7 @@
       "answer_type": "written",
       "number": "1513",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "CYBER CRIME CASES",
       "members": [
         "SHRI SANJAY KUMAR JHA"
@@ -3367,6 +3455,7 @@
       "answer_type": "written",
       "number": "1514",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "SOCIO-ECONOMIC DEVELOPMENT OF TRIBALS IN CHHATISGARH",
       "members": [
         "SMT. PHULO DEVI NETAM"
@@ -3403,6 +3492,7 @@
       "answer_type": "written",
       "number": "1515",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "DISABILITY CENSUS",
       "members": [
         "SHRI DEREK O' BRIEN"
@@ -3438,6 +3528,7 @@
       "answer_type": "written",
       "number": "1516",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "INTERNATIONAL CONFERENCE TO COMBAT TERRORISM",
       "members": [
         "DR. DINESH SHARMA"
@@ -3473,6 +3564,7 @@
       "answer_type": "written",
       "number": "1517",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "CYBER FRAUD AND AWARENESS",
       "members": [
         "SHRI SADANAND MHALU SHET TANAVADE"
@@ -3509,6 +3601,7 @@
       "answer_type": "written",
       "number": "1518",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "CASES REGISTERED UNDER UAPA, NSA, AND OTHER ACTS",
       "members": [
         "SHRI ABDUL WAHAB"
@@ -3545,6 +3638,7 @@
       "answer_type": "written",
       "number": "1519",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "ADDRESSING THE CHALLENGE OF MALNUTRITION",
       "members": [
         "SHRI JOSE K. MANI"
@@ -3581,6 +3675,7 @@
       "answer_type": "written",
       "number": "1520",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "FORENSIC SCIENCE LABORATORIES",
       "members": [
         "SHRI BRIJ LAL"
@@ -3616,6 +3711,7 @@
       "answer_type": "written",
       "number": "1521",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "ADDRESSING ILLEGAL MIGRATION AND BORDER SECURITY",
       "members": [
         "SHRI SANJAY RAUT"
@@ -3652,6 +3748,7 @@
       "answer_type": "written",
       "number": "1522",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "PREVENTING INFILTRATION AND IMPROVING SECURITY",
       "members": [
         "DR. SASMIT PATRA",
@@ -3696,6 +3793,7 @@
       "answer_type": "written",
       "number": "1523",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "RISE IN INSTANCES OF CYBER ARREST SCAMS",
       "members": [
         "SHRI TIRUCHI SIVA"
@@ -3731,6 +3829,7 @@
       "answer_type": "written",
       "number": "1524",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "HUGE INFRASTRUCTURE SHORTAGE IN PANCHAYATS",
       "members": [
         "SMT. SUNETRA AJIT PAWAR"
@@ -3767,6 +3866,7 @@
       "answer_type": "written",
       "number": "1525",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "AMOUNT ALLOCATED UNDER BACKWARD REGION GRANT FUND",
       "members": [
         "SHRI NEERAJ DANGI"
@@ -3803,6 +3903,7 @@
       "answer_type": "written",
       "number": "1526",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "MAJOR PANCHAYATS IN ANDHRA PRADESH",
       "members": [
         "SHRI GOLLA BABURAO"
@@ -3839,6 +3940,7 @@
       "answer_type": "written",
       "number": "1527",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "E-GRAMSWARAJ",
       "members": [
         "SHRI BANSHILAL GURJAR"
@@ -3875,6 +3977,7 @@
       "answer_type": "written",
       "number": "1528",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "CARBON NEUTRAL PANCHAYAT",
       "members": [
         "DR. SUMER SINGH SOLANKI"
@@ -3911,6 +4014,7 @@
       "answer_type": "written",
       "number": "1529",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "REPORT ON STATUS OF DEVOLUTION TO PANCHAYATS IN STATES",
       "members": [
         "SHRI JAGGESH",
@@ -3975,6 +4079,7 @@
       "answer_type": "written",
       "number": "1530",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "15TH FINANCE COMMISSION GRANTS FOR RURAL LOCAL BODIES",
       "members": [
         "DR. KALPANA SAINI",
@@ -4023,6 +4128,7 @@
       "answer_type": "written",
       "number": "1531",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "CANCELLATION OF DRIVING LICENCES",
       "members": [
         "DR. MEDHA VISHRAM KULKARNI"
@@ -4059,6 +4165,7 @@
       "answer_type": "written",
       "number": "1532",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "NEW FASTAG GUIDELINES",
       "members": [
         "Dr. Medha Vishram Kulkarni",
@@ -4098,6 +4205,7 @@
       "answer_type": "written",
       "number": "1533",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "ROAD ACCIDENTS ON ACCOUNT OF POTHOLES",
       "members": [
         "SHRI RAGHAV CHADHA"
@@ -4134,6 +4242,7 @@
       "answer_type": "written",
       "number": "1534",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "GUIDELINES FOR USING GOVERNMENT STICKERS ON PERSONAL VEHICLES",
       "members": [
         "SHRI AKHILESH PRASAD SINGH",
@@ -4173,6 +4282,7 @@
       "answer_type": "written",
       "number": "1535",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "CONSTRUCTION OF A CUT AND FOOT OVER BRIDGE ON NATIONAL HIGHWAY NO. 46 (GWALIOR-BETUL ROAD)",
       "members": [
         "SHRI DIGVIJAYA SINGH"
@@ -4208,6 +4318,7 @@
       "answer_type": "written",
       "number": "1536",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "UNREGISTERED E-RICKSHAWS",
       "members": [
         "DR. LAXMIKANT BAJPAYEE"
@@ -4244,6 +4355,7 @@
       "answer_type": "written",
       "number": "1537",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "ILLEGAL BATTERY CHARGING BY E-RICKSHAWS",
       "members": [
         "DR. LAXMIKANT BAJPAYEE"
@@ -4279,6 +4391,7 @@
       "answer_type": "written",
       "number": "1538",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "REDUCTION IN NUMBER OF BLIND SPOTS",
       "members": [
         "SHRI ARUN SINGH",
@@ -4326,6 +4439,7 @@
       "answer_type": "written",
       "number": "1539",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "GATI SHAKTI NATIONAL MASTER PLAN IN HARYANA",
       "members": [
         "SMT. REKHA SHARMA"
@@ -4361,6 +4475,7 @@
       "answer_type": "written",
       "number": "1540",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "INITIATIVES ON ROAD SAFETY",
       "members": [
         "SHRI SUJEET KUMAR"
@@ -4397,6 +4512,7 @@
       "answer_type": "written",
       "number": "1541",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "KADAPA–RENIGUNTA NATIONAL HIGHWAY 716",
       "members": [
         "SHRI MEDA RAGHUNADHA REDDY"
@@ -4432,6 +4548,7 @@
       "answer_type": "written",
       "number": "1542",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "IMPLEMENTATION OF STANDARD CODE/SOP UNDER SECTION 136A OF THE MV ACT, 1988",
       "members": [
         "SHRI SHAKTISINH GOHIL"
@@ -4467,6 +4584,7 @@
       "answer_type": "written",
       "number": "1543",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "NHAI PROJECTS IN HIMACHAL PRADESH",
       "members": [
         "SHRI HARSH MAHAJAN"
@@ -4503,6 +4621,7 @@
       "answer_type": "written",
       "number": "1544",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "POLICY FOR PLANTATION ALONG HIGHWAYS",
       "members": [
         "SMT. SUNETRA AJIT PAWAR"
@@ -4538,6 +4657,7 @@
       "answer_type": "written",
       "number": "1545",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "STATUS OF NATIONAL HIGHWAY PROJECTS IN KAKINADA",
       "members": [
         "SHRI SANA SATHISH BABU"
@@ -4574,6 +4694,7 @@
       "answer_type": "written",
       "number": "1546",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "STATUS OF ROAD SAFETY EDUCATION PROGRAMMES",
       "members": [
         "SHRI NEERAJ DANGI"
@@ -4610,6 +4731,7 @@
       "answer_type": "written",
       "number": "1547",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "MULTI MODAL LOGISTIC PARKS (MMLP)",
       "members": [
         "Shri R. Girirajan"
@@ -4646,6 +4768,7 @@
       "answer_type": "written",
       "number": "1548",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "EXPRESSWAY PROJECTS IN ODISHA",
       "members": [
         "SHRI DEBASHISH SAMANTARAY"
@@ -4681,6 +4804,7 @@
       "answer_type": "written",
       "number": "1549",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "UNDER CONSTRUCTION ROAD TRANSPORT PROJECTS IN JHARKHAND",
       "members": [
         "SHRI ADITYA PRASAD"
@@ -4717,6 +4841,7 @@
       "answer_type": "written",
       "number": "1550",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "BALANCED REGIONAL DEVELOPMENT UNDER PM GATI SHAKTI",
       "members": [
         "SMT. MAYA NAROLIYA",
@@ -4773,6 +4898,7 @@
       "answer_type": "written",
       "number": "1551",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "MULTI MODAL LOGISTICS PARK (MMLP) PROJECTS UNDER BHARATMALA\nPARIYOJANA IN ASSAM.",
       "members": [
         "Ms. Sushmita Dev"
@@ -4809,6 +4935,7 @@
       "answer_type": "written",
       "number": "1552",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "PENDING PROJECTS IN THE STATE OF TAMIL NADU",
       "members": [
         "Shri P. Wilson"
@@ -4849,6 +4976,7 @@
       "answer_type": "written",
       "number": "1553",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "PROGRESS OF GREEN HIGHWAY PROJECTS IN RAJASTHAN",
       "members": [
         "SHRI RAJENDRA GEHLOT"
@@ -4885,6 +5013,7 @@
       "answer_type": "written",
       "number": "1554",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "BHARATMALA PARIYOJANA",
       "members": [
         "MS. INDU BALA GOSWAMI"
@@ -4920,6 +5049,7 @@
       "answer_type": "written",
       "number": "1555",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "STATUS OF REGIONAL RING ROAD PROJECT IN HYDERABAD",
       "members": [
         "SHRI ANIL KUMAR YADAV MANDADI"
@@ -4955,6 +5085,7 @@
       "answer_type": "written",
       "number": "1556",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "FOUR-LANE HIGHWAY CONNECTIVITY TO COASTAL DISTRICTS OF ODISHA",
       "members": [
         "SHRI MANAS RANJAN MANGARAJ"
@@ -4990,6 +5121,7 @@
       "answer_type": "written",
       "number": "1557",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "HIGHWAY PROJECTS IN KARNATAKA",
       "members": [
         "SHRI LAHAR SINGH SIROYA"
@@ -5026,6 +5158,7 @@
       "answer_type": "written",
       "number": "1558",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "NATIONAL HIGHWAYS NO. 37",
       "members": [
         "SH. BIRENDRA PRASAD BAISHYA"
@@ -5061,6 +5194,7 @@
       "answer_type": "written",
       "number": "1559",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "PMKVY IN PUNJAB",
       "members": [
         "SHRI VIKRAMJIT SINGH SAHNEY"
@@ -5097,6 +5231,7 @@
       "answer_type": "written",
       "number": "1560",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "TRAINING PARTNERS OF PRADHANMANTRI KAUSHAL KENDRAS IN PUNJAB",
       "members": [
         "SHRI VIKRAMJIT SINGH SAHNEY"
@@ -5133,6 +5268,7 @@
       "answer_type": "written",
       "number": "1561",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "21ST NATIONAL LIVESTOCK CENSUS SURVEY",
       "members": [
         "SHRI ASHOKRAO SHANKARRAO CHAVAN"
@@ -5169,6 +5305,7 @@
       "answer_type": "written",
       "number": "1562",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "PROGRESS AND TARGETS UNDER THE SKILL INDIA MISSION",
       "members": [
         "SHRI MALLIKARJUN KHARGE"
@@ -5205,6 +5342,7 @@
       "answer_type": "written",
       "number": "1563",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "ESTABLISHMENT OF SKILL DEVELOPMENT CENTRES IN RAIGAD,\nMAHARASHTRA",
       "members": [
         "SHRI DHAIRYASHIL MOHAN PATIL"
@@ -5241,6 +5379,7 @@
       "answer_type": "written",
       "number": "1564",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "SKILL DEVELOPMENT AND VIKSIT BHARAT",
       "members": [
         "SMT. SANGEETA YADAV"
@@ -5276,6 +5415,7 @@
       "answer_type": "written",
       "number": "1565",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "IMPLEMENTATION OF PM KAUSHAL VIKAS YOJANA (PMKVY)",
       "members": [
         "SHRI VAIKO: SHRI M. SHANMUGAM"
@@ -5312,6 +5452,7 @@
       "answer_type": "written",
       "number": "1566",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "GREEN SKILLS DEVELOPMENT PROGRAM",
       "members": [
         "SHRI NARESH BANSAL"
@@ -5347,6 +5488,7 @@
       "answer_type": "written",
       "number": "1567",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "PRADHAN MANTRI KAUSHAL VIKAS YOJANA IN TAMIL NADU",
       "members": [
         "SHRI R. DHARMAR"
@@ -5382,6 +5524,7 @@
       "answer_type": "written",
       "number": "1568",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "SWAVALAMBINI PROGRAMME FOR THE NORTH EASTERN REGION",
       "members": [
         "SHRI MITHLESH KUMAR"
@@ -5417,6 +5560,7 @@
       "answer_type": "written",
       "number": "1569",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "SKILL DEVELOPMENT PROGRAMS",
       "members": [
         "DR. ASHOK KUMAR MITTAL"
@@ -5452,6 +5596,7 @@
       "answer_type": "written",
       "number": "1570",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "INTELLECTUAL DISABILITIES IN THE COUNTRY",
       "members": [
         "DR. AJEET MADHAVRAO GOPCHADE"
@@ -5487,6 +5632,7 @@
       "answer_type": "written",
       "number": "1571",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "ADMISSION OF SC AND ST STUDENTS IN IIM, BENGALURU",
       "members": [
         "AKHILESH PRASAD SINGH"
@@ -5525,6 +5671,7 @@
       "answer_type": "written",
       "number": "1572",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "NUMBER OF BENEFICIARIES OF THE NIRAMAYA SCHEME",
       "members": [
         "Shri Ajit Kumar Bhuyan"
@@ -5560,6 +5707,7 @@
       "answer_type": "written",
       "number": "1573",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "CONVERSION OF NBT BOOKS INTO INDIAN SIGN LANGUAGE",
       "members": [
         "DR. PARMAR JASHVANTSINH SALAMSINH",
@@ -5599,6 +5747,7 @@
       "answer_type": "written",
       "number": "1574",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "PMAGY IN ANDHRA PRADESH",
       "members": [
         "GOLLA BABURAO"
@@ -5637,6 +5786,7 @@
       "answer_type": "written",
       "number": "1575",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "INSTITUTION FOR PERSONS WITH DISABILITIES",
       "members": [
         "SMT. KIRAN CHOUDHRY"
@@ -5672,6 +5822,7 @@
       "answer_type": "written",
       "number": "1576",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "REHABILITATION SERVICES FOR CHILDREN AFFECTED BY DRUG ADDICTION",
       "members": [
         "MAHUA MAJI"
@@ -5710,6 +5861,7 @@
       "answer_type": "written",
       "number": "1577",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "COMPREHENSIVE HEALTH PLAN FOR SENIOR CITIZENS",
       "members": [
         "M. MOHAMED ABDULLA"
@@ -5748,6 +5900,7 @@
       "answer_type": "written",
       "number": "1578",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "RATIONALE FOR CUT IN BUDGETARY ALLOCATION FOR SCS AND OBCS",
       "members": [
         "NADIMUL HAQUE"
@@ -5786,6 +5939,7 @@
       "answer_type": "written",
       "number": "1579",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "INITIATIVES REGARDING WOMEN EMPOWERMENT",
       "members": [
         "DR. K. LAXMAN"
@@ -5822,6 +5976,7 @@
       "answer_type": "written",
       "number": "1580",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "MANUAL SCAVENGING IN THE COUNTRY",
       "members": [
         "SAKET GOKHALE"
@@ -5860,6 +6015,7 @@
       "answer_type": "written",
       "number": "1581",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "PRESERVATION AND PROMOTION OF GONDI LANGUAGE",
       "members": [
         "Shri Digvijaya Singh"
@@ -5895,6 +6051,7 @@
       "answer_type": "written",
       "number": "1582",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "NON-ADULT TRIBAL MOTHERS IN THE COUNTRY",
       "members": [
         "SHRI A.A. RAHIM"
@@ -5930,6 +6087,7 @@
       "answer_type": "written",
       "number": "1583",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "CREATION OF CAPITAL ASSET (CCA) IN HIMACHAL PRADESH",
       "members": [
         "Dr. Sikander Kumar"
@@ -5966,6 +6124,7 @@
       "answer_type": "written",
       "number": "1584",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "ST LIST OF CHHATTISGARH",
       "members": [
         "Smt. Phulo Devi Netam"
@@ -6006,6 +6165,7 @@
       "answer_type": "written",
       "number": "1585",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "SCHEMES FOR SINGLE MOTHERS AND WIDOWS",
       "members": [
         "SHRI BABUBHAI JESANGBHAI DESAI"
@@ -6041,6 +6201,7 @@
       "answer_type": "written",
       "number": "1586",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "NIRBHAYA FUNDS",
       "members": [
         "SHRI RAGHAV CHADHA"
@@ -6076,6 +6237,7 @@
       "answer_type": "written",
       "number": "1587",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "CHILD MORTALITY IN THE COUNTRY",
       "members": [
         "SHRI A. A. RAHIM"
@@ -6112,6 +6274,7 @@
       "answer_type": "written",
       "number": "1588",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "TAKE HOME RATION DISTRIBUTION UNDER ICDS",
       "members": [
         "SHRI M. SHANMUGAM",
@@ -6151,6 +6314,7 @@
       "answer_type": "written",
       "number": "1589",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "STATUS AND FUNCTIONALITY OF ONE STOP CENTRES (OSCS)",
       "members": [
         "MALLIKARJUN KHARGE"
@@ -6189,6 +6353,7 @@
       "answer_type": "written",
       "number": "1590",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "PROGRESS UNDER PRADHAN MANTRI MATRU VANDANA YOJANA",
       "members": [
         "SHRI SANJEEV ARORA"
@@ -6225,6 +6390,7 @@
       "answer_type": "written",
       "number": "1591",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "CHALLENGES IN ADOPTION PROCEDURE",
       "members": [
         "SHRI SANJEEV ARORA"
@@ -6261,6 +6427,7 @@
       "answer_type": "written",
       "number": "1592",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "FUNDS FOR ICDS TRAINING PROGRAMME",
       "members": [
         "SHRI AJIT KUMAR BHUYAN"
@@ -6296,6 +6463,7 @@
       "answer_type": "written",
       "number": "1593",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "SHAKTI SADAN SCHEME IN HIMACHAL PRADESH",
       "members": [
         "DR. SIKANDER KUMAR"
@@ -6331,6 +6499,7 @@
       "answer_type": "written",
       "number": "1594",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "PREVENTION OF CHILD MARRIAGE",
       "members": [
         "SMT. RAJANI ASHOKRAO PATIL"
@@ -6367,6 +6536,7 @@
       "answer_type": "written",
       "number": "1595",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "STATUS OF WOMEN\"S SAFETY INITIATIVES",
       "members": [
         "SHRI VIVEK K. TANKHA"
@@ -6403,6 +6573,7 @@
       "answer_type": "written",
       "number": "1596",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "ADEQUATE HONORARIUM AND OTHER BENEFITS TO ANGANWADI WORKERS",
       "members": [
         "MS. KAVITA PATIDAR",
@@ -6443,6 +6614,7 @@
       "answer_type": "written",
       "number": "1597",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "VACANCIES AND INFRASTRUCTURE DEFICIENCIES IN ANGANWADI CENTRES",
       "members": [
         "DR. SYED NASEER HUSSAIN"
@@ -6479,6 +6651,7 @@
       "answer_type": "written",
       "number": "1598",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "EMPOWERMENT OF YOUNG WOMEN",
       "members": [
         "SHRI SATNAM SINGH SANDHU"
@@ -6514,6 +6687,7 @@
       "answer_type": "written",
       "number": "1599",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "PM CARES FOR CHILDREN SCHEME",
       "members": [
         "DR. V. SIVADASAN"
@@ -6554,6 +6728,7 @@
       "answer_type": "written",
       "number": "1600",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "STEPS TO CONTROL MALNUTRITION AMONG CHILDREN",
       "members": [
         "SHRI S. SELVAGANABATHY"

@@ -18,6 +18,7 @@ from civic_ingest.rajya_sabha import (
     clean,
     credit,
     glued_words,
+    ministry_from_sheet,
     page_body,
     page_number,
     parse_cover,
@@ -211,7 +212,8 @@ def _from_fixture(rid):
     pages = (FIXTURES / f"{rid}.txt").read_text(encoding="utf-8").split("\f")
     first = int(fx["index"]["pageNoFromTo"].split("-")[0])
     text = clean("\n".join(page_body(t, first + k) for k, t in enumerate(pages)))
-    return build_record(fx["index"], text, fx["report"], fx["flags"])
+    known = sorted({r["ministry_index"] for r in _committed()[1].values()})
+    return build_record(fx["index"], text, fx["report"], fx["flags"], known)
 
 
 def _committed():
@@ -255,3 +257,40 @@ def test_committed_data_matches_index_and_credit_rules():
     assert meta["meta"]["record_count"] == meta["meta"]["index_rows_count"] == len(records)
     assert sum(s["record_count"] for s in meta["shards"]) == len(records)
     check(list(records.values()), meta["meta"]["record_count"])
+
+
+SHEET = """GOVERNMENT OF INDIA
+MINISTRY OF {header}
+RAJYA SABHA
+UNSTARRED QUESTION NO. 595
+
+595 SHRI PRAMOD TIWARI:
+
+Will the Minister of {will} be pleased to state:
+
+(a) whether..."""
+KNOWN = ["ELECTRONICS AND INFORMATION TECHNOLOGY", "RAILWAYS", "SCIENCE AND TECHNOLOGY",
+         "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY"]
+
+
+@pytest.mark.parametrize(
+    "header, will, number, expected",
+    [
+        ("RAILWAYS", "RAILWAYS", "595", "RAILWAYS"),  # header and Will agree: printed wins
+        ("SCIENCE & TECHNOLOGY", "Science and Technology", "595", "SCIENCE AND TECHNOLOGY"),  # index spelling
+        ("AYUSH", "AYUSH", "595", KNOWN[3]),
+        ("RAILWAYS", "SCIENCE AND TECHNOLOGY", "595", KNOWN[0]),  # they disagree: index kept
+        ("RAILWAYS", "FOOD", "595", KNOWN[0]),  # Will names no known ministry: index kept
+        ("RAILWAYS", "RAILWAYS", "596", KNOWN[0]),  # another question's sheet: index kept
+    ],
+)
+def test_ministry_from_sheet(header, will, number, expected):
+    assert ministry_from_sheet(KNOWN[0], SHEET.format(header=header, will=will), number, KNOWN) == expected
+    assert ministry_from_sheet(KNOWN[0], "no sheet here", number, KNOWN) == KNOWN[0]
+
+
+def test_committed_ministry_is_the_sheet_rule_applied_to_the_index_value():
+    _, records = _committed()
+    known = sorted({r["ministry_index"] for r in records.values()})
+    for r in records.values():
+        assert r["ministry"] == ministry_from_sheet(r["ministry_index"], r["question_text"], r["number"], known), r["id"]

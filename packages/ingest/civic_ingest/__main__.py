@@ -1,9 +1,13 @@
 """python -m civic_ingest rajya-sabha [--session N] [--cache DIR] [--out DIR]
 python -m civic_ingest member-ids [--out DIR]
+python -m civic_ingest ministry [--out DIR]
 
 Run from the repo root. Downloads go to --cache (gitignored); output to --out.
 member-ids re-applies data/parliament/member-aliases.json to the records in
 --out without downloading anything; every other field is kept as it is.
+ministry does the same for `ministry`: the index's value is kept as
+`ministry_index`, and `ministry` is the printed one where the answer sheet's
+header and its "Will the Minister of …" line agree (see ministry_from_sheet).
 """
 
 import argparse
@@ -13,7 +17,7 @@ import json
 from pathlib import Path
 
 from .members import load_aliases, member_ids
-from .rajya_sabha import ingest
+from .rajya_sabha import ingest, ministry_from_sheet
 
 MAX_BYTES = 20_000_000  # above this, one file per sitting date
 
@@ -75,9 +79,29 @@ def apply_member_ids(data: dict) -> dict:
     return {"meta": data["meta"], "records": records}
 
 
+def apply_ministry(data: dict) -> dict:
+    """ministry_index (the index's value) placed after `ministry`, and
+    `ministry` from the answer sheet where it agrees with itself; nothing else
+    changes."""
+    known = sorted({r.get("ministry_index", r["ministry"]) for r in data["records"]})
+    records = []
+    for r in data["records"]:
+        index = r.get("ministry_index", r["ministry"])
+        out = {}
+        for k, v in r.items():
+            if k == "ministry_index":
+                continue
+            out[k] = v
+            if k == "ministry":
+                out["ministry"] = ministry_from_sheet(index, r["question_text"], r["number"], known)
+                out["ministry_index"] = index
+        records.append(out)
+    return {"meta": data["meta"], "records": records}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(prog="civic_ingest")
-    ap.add_argument("dataset", choices=["rajya-sabha", "member-ids"])
+    ap.add_argument("dataset", choices=["rajya-sabha", "member-ids", "ministry"])
     ap.add_argument("--session", type=int, default=267)
     ap.add_argument("--cache", default=".cache/rs")
     ap.add_argument("--out", default="data/parliament")
@@ -87,6 +111,12 @@ def main() -> None:
         write(data, Path(a.out))
         n = sum("members_unmatched" in r for r in data["records"])
         print(f"{a.out}: member_ids on {len(data['records'])} records; {n} with an unmatched spelling")
+        return
+    if a.dataset == "ministry":
+        data = apply_ministry(read(Path(a.out)))
+        write(data, Path(a.out))
+        n = sum(r["ministry"] != r["ministry_index"] for r in data["records"])
+        print(f"{a.out}: ministry on {len(data['records'])} records; {n} differ from the index")
         return
     data = ingest(a.session, Path(a.cache), datetime.date.today().isoformat())
     write(data, Path(a.out))
