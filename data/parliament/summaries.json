@@ -546,20 +546,20 @@
    "en": "Asked: What are the challenges faced by traditional media outlets due to the rise of digital media, and what steps are being taken to ensure media pluralism and diversity in the digital age?\nAnswered: India has a robust and diverse media with over 1,45,000 printed publications and numerous digital media entities adapting to technological development, with the government taking policy initiatives to create an enabling environment.\nNot answered: Whether the challenges faced by traditional media outlets are significant enough to impact their ability to operate effectively in the digital age."
   },
   "RS-267-U3716": {
-   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
-   "prompt_version": "en-v3",
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
    "generated_on": "2026-12-24",
-   "source_sha256": "4671859b37d5de40e0849cc7896a57d14373d33e89df7243bd01ef0de317269c",
+   "source_sha256": "e931e14ebfae37639b773b81f5f55900b38fe8178cd8212a3277b1e11277c28f",
    "usage": {
-    "prompt_tokens": 703,
-    "completion_tokens": 106,
-    "total_tokens": 809,
+    "prompt_tokens": 973,
+    "completion_tokens": 135,
+    "total_tokens": 1108,
     "prompt_tokens_details": {
      "cached_tokens": 0
     },
-    "neurons": 6.59
+    "neurons": 12.53
    },
-   "en": "Asked: What are the financial allotment and amount spent for the PRITHVI Vigyan scheme as of February 2025, and what are the timeline and phases of its implementation?\nAnswered: The financial allocation for the Prithvi Vigyan scheme during FY 2024-25 is Rs. 685 Crores, and Rs. 567.33 Crores were spent as of February 2025. The scheme is approved for 5 years (2021-2026).\nNot answered: Nothing obvious."
+   "en": "Asked: Information regarding the financial allotment, expenditure, implementation timeline, and sub-schemes under the PRITHVI Vigyan scheme was requested.\nAnswered: The financial allocation for FY 2024-25 is Rs. 685 Crores with Rs. 567.33 Crores spent as of February 2025. The scheme is approved for 5 years (2021-2026) and includes five sub-schemes, though ACROSS has merged into Mission Mausam.\nNot answered: Nothing obvious."
   },
   "RS-267-U42": {
    "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
@@ -610,20 +610,20 @@
    "en": "Asked: How does the government's training programme in chemical and petrochemical industrial safety help small and medium enterprises improve their safety standards?\nAnswered: The programme imparts training to workforce of Major Accident Hazardous units on safe handling of hazardous chemicals and reducing associated risks, covering all such units in the country over five years.\nNot answered: Nothing obvious."
   },
   "RS-267-U786": {
-   "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
-   "prompt_version": "en-v3",
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
    "generated_on": "2026-12-24",
-   "source_sha256": "667ad3ed29405a19651fc7701d8988a04a14c320addba80bb64dfd7e7d0df9a3",
+   "source_sha256": "39f9853941d9e94924a26a9db649beb575496c619457bbe6c90ff317774a50f8",
    "usage": {
-    "prompt_tokens": 855,
-    "completion_tokens": 73,
-    "total_tokens": 928,
+    "prompt_tokens": 1139,
+    "completion_tokens": 105,
+    "total_tokens": 1244,
     "prompt_tokens_details": {
      "cached_tokens": 0
     },
-    "neurons": 6.07
+    "neurons": 13.22
    },
-   "en": "Asked: What is the number of Atal Tinkering Laboratories established in West Bengal and the reasons for this limited number.\nAnswered: The Ministry is aware that 242 Atal Tinkering Laboratories have been established in West Bengal out of 10,000 across the country, due to limited applications meeting the selection criteria.\nNot answered: Nothing obvious."
+   "en": "Asked: The member wanted to know the reasons for the low number of Atal Tinkering Laboratories in West Bengal, application details, eligibility for new labs, and student subject preferences.\nAnswered: West Bengal has 242 ATLs because only 242 applications met the selection criteria. Out of 325 shortlisted applications, 73 were rejected for not meeting criteria like space or student strength.\nNot answered: (d) only partly: whether Ministry has observed a preference for Arts…."
   },
   "RS-267-U2241": {
    "model": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
@@ -640,6 +640,450 @@
     "neurons": 5.84
    },
    "en": "Asked: What challenges the government is aware of in inter-ministerial coordination affecting the timely implementation of key policies and schemes.\nAnswered: The government has adopted a 'Whole of the Government' approach to facilitate cross-sectoral coordination and integration, with ten Sectoral Groups of Secretaries examining issues in a holistic manner.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U787": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "0b206c80245483867bf23362ef546d9ecd031b2e40148908a1c54d602aae6aad",
+   "usage": {
+    "prompt_tokens": 1108,
+    "completion_tokens": 95,
+    "neurons": 12.66
+   },
+   "en": "Asked: whether the government plans to assist women entrepreneurs through the EmpowHER Biz – Sapno Ki Udaan scheme and its specific details, target states, and objectives.\nAnswered: New Shop launched EmpowHER Biz - Sapno Ki Udaan as part of the WEP's Award to Reward program to provide training and mentorship to 50 participants in the organized retail sector.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U2076": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "2617e9728cbab9a65341363fb186835bf5be51829e4ced633d6128976646e0b8",
+   "usage": {
+    "prompt_tokens": 940,
+    "completion_tokens": 155,
+    "neurons": 12.77
+   },
+   "en": "Asked: Information regarding whether IPRCL conducted studies for a rail route connecting Jaisalmer, Barmer, Sanchore, Kandla and Patan to improve vessel transport and transhipment.\nAnswered: IPRCL conducted a feasibility study in January, 2018 for a rail connectivity from Jaisalmer to Bhabhar via Barmer with a connection to Deendayal Port, Kandla. The estimated cost was Rs. 2177.01 Cr. for diesel traction and Rs. 2555.71 Cr. for electric traction.\nNot answered: (b) the detailed roadmap and project execution steps; (c) the amount to be spent under the scheme."
+  },
+  "RS-267-U2602": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "2d9f957a645409d313d2662c58c4921193b99aa07dd392187d2056904a31b7bb",
+   "usage": {
+    "prompt_tokens": 1186,
+    "completion_tokens": 150,
+    "neurons": 14.87
+   },
+   "en": "Asked: The member wanted to know about compliance with earthquake-resistant standards in urban houses, collaboration for preparedness, retrofitting initiatives, insurance accessibility, and government incentives for homeowners.\nAnswered: The Ministry published Model Building Bye-Laws- 2016 and the National Building Code 2016 containing structural safety provisions, but state-wise and year-wise compliance data is not available.\nNot answered: (a) the state-wise and year-wise compliance data; (b) details of collaboration with local bodies and builders; (c) initiatives to retrofit existing urban houses; (d) steps to make earthquake insurance more accessible; (e) government schemes or incentives for homeowners."
+  },
+  "RS-267-U3661": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "dcf79cb05716de7e4d8f856774a1d184df345c408787418347035deb2631a7c5",
+   "usage": {
+    "prompt_tokens": 980,
+    "completion_tokens": 123,
+    "neurons": 12.26
+   },
+   "en": "Asked: whether Nannari plant cultivation in Nallamalla hills is under the Prime Minister Van Dhan Yojana Scheme and the details regarding beneficiaries and funds.\nAnswered: The schemes do not specifically promote Nannari cultivation, but Rs.180 Lakhs have been sanctioned to Andhra Pradesh, including 12 VDVKs with 3601 members engaged in Nannari-related value-added products.\nNot answered: (a) only partly: whether it is a fact that the cultivation…; (b) the specific details of the scheme; (c) details of people identified for training and employment."
+  },
+  "RS-267-U3945": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "d55a24f0c49be5554e7e862c03c35a9f1cbfd4cbaa9699852f1f2ae5dd829f97",
+   "usage": {
+    "prompt_tokens": 957,
+    "completion_tokens": 115,
+    "neurons": 9.22
+   },
+   "en": "Asked: The member wanted to know the status, sanctioned numbers, routes, timelines, and maintenance measures for Vande Bharat trains in Tamil Nadu.\nAnswered: As of 2nd April, 2025, 16 Vande Bharat trains are catering to various stations in Tamil Nadu. Maintenance is carried out as per prescribed schedules at nominated Depots/Sheds.\nNot answered: (b) the number of sanctioned trains and their routes; (c) the expected timeline and delay details."
+  },
+  "RS-267-U977": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "36c44047a8848e10d169b1f7f29c4d2a5b20879696c9e030ae1e600f6810ccf8",
+   "usage": {
+    "prompt_tokens": 978,
+    "completion_tokens": 110,
+    "neurons": 11.89
+   },
+   "en": "Asked: what steps are being taken to improve digital connectivity in rural and remote areas and how many villages in Bihar have been connected?\nAnswered: The government is implementing the 4G saturation project and BharatNet project. In Bihar, 44,752 villages out of 44,888 have mobile connectivity, and 175 villages have been covered with 4G mobile services till December 2024.\nNot answered: (b) the manner challenges are being addressed."
+  },
+  "RS-267-U1": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "0546d98c1bef524798e1c1c819fc128758c0cc01a3f66a94027fe8650e22151d",
+   "usage": {
+    "prompt_tokens": 1122,
+    "completion_tokens": 98,
+    "neurons": 10.25
+   },
+   "en": "Asked: what challenges passengers like senior citizens and persons with disabilities face and what initiatives exist for better airport access and connectivity.\nAnswered: The Government has published Accessibility Standards and Guidelines for Civil Aviation. Key facilities for Persons with Reduced Mobility include wheelchair assistance, buggy services, accessible restrooms, and dedicated counters.\nNot answered: (b) implementation of transport corridors, parking, and last-mile connectivity; (c) details of future plans to expand access."
+  },
+  "RS-267-U2288": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "305221187c0c3ddb9e0ca511cf4a00959ea597568a22e39479932c433faf0330",
+   "usage": {
+    "prompt_tokens": 1512,
+    "completion_tokens": 107,
+    "neurons": 14.05
+   },
+   "en": "Asked: The member wanted to know about studies on extreme weather in Karnataka, the existence of nationwide records for disaster mitigation, and a national strategy for urban flood management.\nAnswered: The India Meteorological Department maintains nationwide records through annual summaries, disaster publications, and a climate hazard atlas. The Ministry of Home Affairs has developed a national strategy for urban floods, including early warning system guidelines and projects for 7 cities.\nNot answered: (a) details of any commissioned study for Karnataka."
+  },
+  "RS-267-U2448": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "791557e833e11b4a9d0760183852ec4cd150a84ff9bb0d0606da086a33f27003",
+   "usage": {
+    "prompt_tokens": 1356,
+    "completion_tokens": 137,
+    "neurons": 16.06
+   },
+   "en": "Asked: what the details of India's agricultural export performance over the last five years were, including Maharashtra's role, and whether the government plans incentives or new export clusters in Maharashtra.\nAnswered: India's agricultural exports in the last five years was 229,597.8 USD million, with Maharashtra's share being 35,595.89 USD million. APEDA provides financial assistance and capacity building, while the Horticulture Cluster Development Programme has identified clusters in Nashik, Solapur, and Jalgaon.\nNot answered: (c) only partly: details of new export processing zones."
+  },
+  "RS-267-U2368": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "cc582fff91efbaf9cdb963bd705b4c07e6a33f57f467ac923e307052904e7f9c",
+   "usage": {
+    "prompt_tokens": 1143,
+    "completion_tokens": 115,
+    "neurons": 13.53
+   },
+   "en": "Asked: Information regarding measures to maintain grievance redressal quality despite faster timelines, steps to prevent repetitive grievances, and the assessment of AI and ML integration.\nAnswered: The government monitors effectiveness through feedback calls, the Grievance Redressal Assessment Index, and Secretary-level reviews. AI/ML is used for data analytics and identifying repetitive grievances, while monthly filing limits help control habitual complaints.\nNot answered: (c) the assessment of progress, benefits, risks, and challenges."
+  },
+  "RS-267-U2667": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "22c2453dd1bf76c337a74aeb89dfa5af5962f43962060fd4c932b685d5512415",
+   "usage": {
+    "prompt_tokens": 774,
+    "completion_tokens": 93,
+    "neurons": 6.95
+   },
+   "en": "Asked: The member wanted to know the number of beneficiaries who received concessional credit from NMDFC during the last financial year and the percentage of women among them.\nAnswered: During the Financial Year 2023-24, 1,84,865 beneficiaries availed concessional credit under NMDFC schemes, and the percentage of women beneficiaries is 90.57%.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U2539": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "c98260c303228285bb4cc6301c317ebc30abb3242ad723d6dc4d7148dd608e97",
+   "usage": {
+    "prompt_tokens": 2649,
+    "completion_tokens": 84,
+    "neurons": 26.37
+   },
+   "en": "Asked: what is the percentage of tribal beneficiaries in rural development schemes and what special initiatives are being taken to include tribal and marginalized communities?\nAnswered: The Ministry provides various percentages for tribal beneficiaries across different schemes and outlines several special initiatives, including PM-JANMAN, DA JGUA, and specific strategies within MGNREGS and DAY-NRLM.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U3350": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "d1da70ff61925676f2e44df736f4c7c8a18397c7ad3499f8fe85feb6543be16b",
+   "usage": {
+    "prompt_tokens": 1099,
+    "completion_tokens": 126,
+    "neurons": 10.81
+   },
+   "en": "Asked: Information regarding the Cotton Mission's strategies to increase Tamil Nadu's cotton productivity, reducing ELS cotton imports, and strengthening the apparel industry's supply chain.\nAnswered: The Mission for Cotton Productivity aims to enhance quality and yield through science and technology support, including developing high-yielding and ELS cotton varieties. The government also approved the Rs 10,683 crore Production Linked Incentive Scheme for Textiles.\nNot answered: (b) the steps to reduce reliance on imported ELS cotton; (c) measures to strengthen the supply chain and their expected impact."
+  },
+  "RS-267-U1537": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "4c252b14c36e1462bfe105ef5471d513ace71071d4ac7972942fc467c07bc8a7",
+   "usage": {
+    "prompt_tokens": 813,
+    "completion_tokens": 75,
+    "neurons": 6.82
+   },
+   "en": "Asked: whether e-rickshaws illegally charge batteries through electricity theft and if the government plans to set up charging stations and prevent such activities and safety hazards.\nAnswered: No such information is available with the Government. Energy pilferage and unauthorized electricity consumption are regulated by the respective State Government/UT administration.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U1151": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "3abd83bf0a9e2468a38ad9a7da719f6d17e0374e0c1eb9786be6eecec2a6dde5",
+   "usage": {
+    "prompt_tokens": 1643,
+    "completion_tokens": 111,
+    "neurons": 15.35
+   },
+   "en": "Asked: The member wanted to know about the frequency of safety audits, modernization efforts to protect workers, environmental impact studies in accident-prone areas, and worker welfare and skill development initiatives.\nAnswered: Safety audits are conducted annually per December, 2023 guidelines. The government has implemented various mechanization technologies, environmental monitoring, and welfare and training programs under existing mining rules and acts.\nNot answered: (c) studies on environmental impact in areas with frequent accidents."
+  },
+  "RS-267-U991": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "1a6864a965f7748df4db995c723aa45b7b960417eb8eaacf4f359afa7af6cc98",
+   "usage": {
+    "prompt_tokens": 1067,
+    "completion_tokens": 107,
+    "neurons": 12.62
+   },
+   "en": "Asked: The member wanted to know about safeguards for project quality, selection criteria and funding for state and university collaborations, and how transparency is ensured under the \"Adopt a Heritage\" scheme.\nAnswered: The Adopt A Heritage 2.0 Program engages private/public sector companies and NGOs/ Trusts/ Societies to provide amenities using their own funds under Archaeological Survey of India supervision. No funds are allocated by the Government.\nNot answered: (b) the selection criteria and funding details."
+  },
+  "RS-267-U3205": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "93e2c40645d38fedb48e3c9c84206dc942d1e097fa7b6e1b82884c8c247ad69b",
+   "usage": {
+    "prompt_tokens": 1775,
+    "completion_tokens": 100,
+    "neurons": 16.25
+   },
+   "en": "Asked: what measures are being taken to help farmers deal with the increasing costs of agricultural inputs like seeds, fertilizers, fuel, and electricity.\nAnswered: The government fixes Minimum Support Prices for 22 mandated crops at least 50 percent over the weighted average cost of production. It also provides subsidies for seeds and promotes efficient input use to lower production costs.\nNot answered: (b) plans to introduce new subsidies to stabilize input costs."
+  },
+  "RS-267-U3831": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "88e6b21a6c2f3961fdf1a69d19fc351550e6934566dc57954fb971131ccb8952",
+   "usage": {
+    "prompt_tokens": 779,
+    "completion_tokens": 86,
+    "neurons": 9.43
+   },
+   "en": "Asked: whether the Ministry of Youth Affairs and Sports uses Artificial Intelligence, its future incorporation, and if it will lead to staff layoffs.\nAnswered: Artificial Intelligence is not being used in the Ministry presently, and there is no proposal under consideration for incorporating more tools or addressing potential layoffs.\nNot answered: (b) the reasons for not using AI."
+  },
+  "RS-267-U3446": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "be1d00de28bc13a40ec91a65b2fc0c0f438784b1ca80e69afa043f772827c129",
+   "usage": {
+    "prompt_tokens": 938,
+    "completion_tokens": 96,
+    "neurons": 8.53
+   },
+   "en": "Asked: whether the Government plans to impose a 5 per cent GST without input credit on food delivery apps and the resulting annual burden on consumers.\nAnswered: GST on restaurant services, other than those at specified premises, is leviable at 5% without input tax credit. A proposal to clarify GST rates for food delivery services was placed before the 55th GST Council, which recommended further examination.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U771": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "f0556b477334383059e9dc4ded0cf370a23ed31d951db6ec58f48135041f4f51",
+   "usage": {
+    "prompt_tokens": 903,
+    "completion_tokens": 160,
+    "neurons": 12.57
+   },
+   "en": "Asked: The member wanted to know the current capacity of public sector refineries, plans to increase this capacity, and if such expansion has boosted export earnings.\nAnswered: Public sector refinery capacity is 158.6 Million Metric Tonne Per Annum (MMTPA) and is projected to reach 210.00 MMTPA by 2030. Export earnings from petroleum products increased from Rs.76775 Crs. to Rs. 79154 Crs. between 2021-22 and 2023-24.\nNot answered: (c) the details of the action plan."
+  },
+  "RS-267-U3399": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "1ae0950bc9a6e9bf37b73338f7764fd46861a701c070f3bf70280cca2d295fa4",
+   "usage": {
+    "prompt_tokens": 899,
+    "completion_tokens": 125,
+    "neurons": 11.58
+   },
+   "en": "Asked: The member wanted to know which crops were converted for retail sale under the Bharat Dal brand and the role of NAFED and Kendriya Bhandar outlets.\nAnswered: As of February, 2025, Chana, Moong and Masur stocks from the buffer have been converted to dals for retail sale under the Bharat Dal brand. Bharat dals are available through NAFED, Kendriya Bhandar, NCCF, mobile vans, organized retail chains and e-commerce platforms.\nNot answered: (a) only partly: the crops converted for retail disposal under Bharat…; (c) the specific details of their contribution."
+  },
+  "RS-267-U1921": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "dbe1264dacff4339fb82a01f002c6a99ed2d0206500901fc6abcb82b0aec0b81",
+   "usage": {
+    "prompt_tokens": 1128,
+    "completion_tokens": 142,
+    "neurons": 14.13
+   },
+   "en": "Asked: Information regarding bridging Ayurveda with modern medicine through the \"Desh Ka Prakriti Parikshan Abhiyan\" and its integration with public health programmes.\nAnswered: The campaign used a mobile app to assess the Prakriti of 1,39,62,239 Indian citizens. Prakriti Parikshan is a component of the 12,463 functional Ayushman Arogya Mandir (Ayush) under the National Ayush Mission.\nNot answered: (a) the plans to bridge the gap; (d) the roadmap for the second phase."
+  },
+  "RS-267-U1846": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "cd066537859770c15181419f0460cacfe9883cd5eaf047bfb72aaa15d06b8e07",
+   "usage": {
+    "prompt_tokens": 1055,
+    "completion_tokens": 115,
+    "neurons": 12.73
+   },
+   "en": "Asked: The member wanted to know about the water quality data, specific pollutant levels, and safety for bathing and consumption at various ghats in Prayagraj.\nAnswered: The CPCB monitors water quality at seven locations between Shringverpur ghat and Deehaghat. A report submitted to the NGT states median values for pH, Dissolved Oxygen, BOD, and Faecal Coliform were within permissible limits for bathing water.\nNot answered: (a) only partly: whether Government has any data regarding the quality…; (b) the BOD, E Coli level and TDS."
+  },
+  "RS-267-U1520": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "8df8787f624e4417d4714eebaba363e33e065825269f6da543b66d9f190b8fcb",
+   "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 92,
+    "neurons": 20.48
+   },
+   "en": "Asked: the member wanted to know about expanding Central Forensic Science Laboratories, enhancing forensic capabilities under the Nirbhaya Fund, and managing forensic data electronically under new criminal laws.\nAnswered: The government is setting up additional CFSLs and has approved the National Forensic Infrastructure Enhancement Scheme. It is also enhancing capabilities through the Nirbhaya Fund and establishing a National Forensic Data Centre.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U3727": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "814dd39173f545777173c21225a14cbf635306d0db096fa56e15203befecbfeb",
+   "usage": {
+    "prompt_tokens": 1308,
+    "completion_tokens": 118,
+    "neurons": 15.11
+   },
+   "en": "Asked: what the total lithium-ion battery waste from electric vehicles is, how it is used, available recycling incentives, and if environmental impacts have been assessed.\nAnswered: Recyclers have procured 2570.26 Metric Tonnes of lithium-ion waste batteries from electric vehicles from the year 2022 till date. Recovered materials are used in various industries, including manufacture of battery precursor materials.\nNot answered: (d) the assessment of environmental impacts and steps taken."
+  },
+  "RS-267-S368": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "e9b6904465d0c224a1231ee36daa5f3e1165b93850841b745ec82456dfc08908",
+   "usage": {
+    "prompt_tokens": 1146,
+    "completion_tokens": 104,
+    "neurons": 10.64
+   },
+   "en": "Asked: whether the government has issued guidelines for broadcasters to telecast at least 30 minutes of public service programmes daily and the details regarding objectives, themes, and exemptions.\nAnswered: Para 35 of the 2022 Policy Guidelines requires companies to undertake public service broadcasting for a minimum period of 30 minutes in a day to spread awareness through voluntary compliance.\nNot answered: (d) only partly: the reasons for exemptions."
+  },
+  "RS-267-U109": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "b478df5cd42216676c262fa5bf952ddbe9ff27b2902fea878270c49797d3ae91",
+   "usage": {
+    "prompt_tokens": 1255,
+    "completion_tokens": 101,
+    "neurons": 11.55
+   },
+   "en": "Asked: What are the objectives of the Advanced E-SDP and MDP programmes with IIM Raipur, how will weaker sections be reached, and will these be integrated with other initiatives?\nAnswered: The programmes aim to motivate various societal sections toward entrepreneurship, build MSME capacity, and provide advanced training in high-end domains. Outreach is ensured through MSME-DFOs, Technology Centres, and local collaborations.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U1762": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "f8bc87250014d079995870bd8171da6cf363e1ab2a0c8d58655d1e336524076c",
+   "usage": {
+    "prompt_tokens": 1002,
+    "completion_tokens": 130,
+    "neurons": 12.65
+   },
+   "en": "Asked: The member wanted to know about plans to connect Amarda Road Airfield to Bhubaneswar and Kolkata, steps for remote connectivity, and upgrading Dandpose Airstrip for chartered flights.\nAnswered: Amarda Airport has been identified for UDAN scheme flights with Rs. 45.00 Crores allocated, pending land acquisition. Rairangpur Airport is also identified under UDAN with Rs. 45.00 Crores sanctioned for small aircraft operations.\nNot answered: (b) the expected commencement dates for flights; (d) only partly: plans for chartered plane operations."
+  },
+  "RS-267-U699": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "8187a3cf11090867e9734c2a645efb1f3bbb967622f5a58886ca51e8840a69a4",
+   "usage": {
+    "prompt_tokens": 1071,
+    "completion_tokens": 119,
+    "neurons": 12.98
+   },
+   "en": "Asked: The member wanted to know the selection criteria for metro projects in Tier 2 and 3 cities, ongoing feasibility studies, financial viability measures, and best practice recommendations for last-mile connectivity.\nAnswered: The Central Government considers proposals based on feasibility and resource availability, noting that cities with a population of two million and more may plan mass transit. Financial viability is addressed through Transit Oriented Development, Non Fare Box, and Value Capture Finance.\nNot answered: (b) the number of cities with ongoing studies."
+  },
+  "RS-267-U1644": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "dc19e555b57cecf8b43f1761d026eea7c57c8f1981b383c0bd68b3559aea3ac9",
+   "usage": {
+    "prompt_tokens": 893,
+    "completion_tokens": 89,
+    "neurons": 7.93
+   },
+   "en": "Asked: The member wanted to know when the Forest Fire Management Project was implemented and if any specific provisions exist for forest fire incidents in Uttarakhand.\nAnswered: The Forest Fire Prevention and Management Scheme has been implemented since financial year 2017-18. The Ministry provides financial assistance to Uttarakhand for various prevention and management measures like fire lines, firefighting equipment, and fire watchers.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U997": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "8fa1f5c2d81ff2d11b34f0ce93f9c988b12472ad99e21c1c91092c5cff247b1e",
+   "usage": {
+    "prompt_tokens": 1440,
+    "completion_tokens": 99,
+    "neurons": 15.79
+   },
+   "en": "Asked: what information is sought regarding scientific research in the Arctic, its impact on the Third pole, related funding, and government responses.\nAnswered: The Ministry conducts expeditions through NCPOR and manages the Himadri station, studying Arctic ice melt's link to the Indian monsoon. About Rs. 39.00 Crores was allocated and utilized over the last five years.\nNot answered: Nothing obvious."
+  },
+  "RS-267-U2461": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "c62b7504dd5be03bbbf05faf17cb702d6f85241d2baf552f843a46de5735e835",
+   "usage": {
+    "prompt_tokens": 934,
+    "completion_tokens": 123,
+    "neurons": 9.23
+   },
+   "en": "Asked: The member wanted to know about semiconductor manufacturing production in Assam, its impact on youth employment, and the number of plants established or planned in the state.\nAnswered: The government has approved five semiconductor manufacturing projects under the Semicon India programme, which are expected to generate more than 26,000 direct jobs. In Assam, Tata Electronics Private Limited's proposal for an Outsourced Semiconductor Assembly and Test facility in Morigaon has been approved.\nNot answered: (a) the updated production details; (c) only partly: the number of plants planned in Assam."
+  },
+  "RS-267-U1237": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "00cf7ae1041e69de8509ac8ae15137fbd7b7a36bfe1c9f9a229e44c97c5f78bb",
+   "usage": {
+    "prompt_tokens": 1490,
+    "completion_tokens": 118,
+    "neurons": 16.76
+   },
+   "en": "Asked: what steps are being taken to explore manganese reserves in West Bengal and whether there are plans for collaboration, MOIL proposals, and establishing processing units.\nAnswered: GSI carried out one G4 stage exploration for manganese in West Medinipur during field season 2020-21. Collaboration is deliberated through CGPB and SGPB platforms, and MOIL has held meetings and submitted proposals to WBMDTCL.\nNot answered: (c) only partly: the number of letters written."
+  },
+  "RS-267-U2725": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "0e62bb09260a3d06b06905d6e03509ae6364f741eef09c27d71ed8482f797b3b",
+   "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 103,
+    "neurons": 14.34
+   },
+   "en": "Asked: what schemes the Ministry is running in Jharkhand and Bihar, and whether the Government plans to open yoga centres there.\nAnswered: The Ministry implements the National Ayush Mission providing financial assistance for various activities. While opening yoga centres is a State subject, the Mission provides assistance for integrated Ayush hospitals including yoga and has approved 12500 Ayushman Arogya Mandir (Ayush) nationwide.\nNot answered: (b) only partly: whether Government proposes to open yoga centres in…."
+  },
+  "RS-267-U2673": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "57ad171de45323ebaad7f62b39cb463adae94f2d8f5472fe460594ab777dc835",
+   "usage": {
+    "prompt_tokens": 1467,
+    "completion_tokens": 105,
+    "neurons": 16.2
+   },
+   "en": "Asked: what are the features, progress, funding details, and women's participation levels in the Atal Bhujal Yojana.\nAnswered: The scheme focuses on community-based groundwater management and conservation. It involves 8,203 Gram Panchayats across 7 States, with INR 2,658.16 crore received from the World Bank.\nNot answered: (b) the state-wise progress details."
+  },
+  "RS-267-S195": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "ff914f3b8014d89277ab6db96ed234190ad31ff87cdf8a922c0299bcb15c7e4d",
+   "usage": {
+    "prompt_tokens": 1813,
+    "completion_tokens": 132,
+    "neurons": 20.08
+   },
+   "en": "Asked: what the member wanted to know regarding stakeholder consultations, the current status and implementation timeline of the eMaap portal, and measures taken to ensure its user-friendliness.\nAnswered: The government conducted extensive consultations through virtual and in-person meetings. The portal launched on 24th December, 2024, and has 12 States viz. Andhra Pradesh, Bihar, Chandigarh, Chhattisgarh, Gujarat, Haryana, Karnataka, Maharashtra, Puducherry, Punjab, Rajasthan and Uttar Pradesh on-boarded.\nNot answered: (b) only partly: the timeline for its full implementation."
+  },
+  "RS-267-U2992": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "prompt_version": "en-v4",
+   "generated_on": "2026-12-24",
+   "source_sha256": "c097820a475114343d95ea738d6d3a0924d4355fc1536bca1f60dc9cc16f7948",
+   "usage": {
+    "prompt_tokens": 1008,
+    "completion_tokens": 101,
+    "neurons": 11.92
+   },
+   "en": "Asked: whether toll charges are continuously increasing and how the government intends to mitigate the burden on common people and if there are plans to revise the toll policy.\nAnswered: User fee rates are revised annually linked to the wholesale price index or when tolling length increases. The government provides discounts and monthly passes and is working on an Annual Pass system.\nNot answered: (b) the manner to mitigate adverse effects; (c) plans to review or revise the policy."
   }
  }
 }

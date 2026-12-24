@@ -70,5 +70,83 @@
   "source_sha256": "cc59d8c5f16d010c4b6a2d061db07c57160d6323dfb5a96833ef5f1ef3bb79f6",
   "reason": "'Not answered' is wrong: the answer gives the reason, no proposal has been received from SCCL",
   "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3661",
+  "source_sha256": "dcf79cb05716de7e4d8f856774a1d184df345c408787418347035deb2631a7c5",
+  "reason": "(a) is answered: the scheme does not specifically promote Nannari cultivation",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U977",
+  "source_sha256": "36c44047a8848e10d169b1f7f29c4d2a5b20879696c9e030ae1e600f6810ccf8",
+  "reason": "(b) is answered: the RoW rules and GatiShakti portal are how challenges are addressed",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3350",
+  "source_sha256": "d1da70ff61925676f2e44df736f4c7c8a18397c7ad3499f8fe85feb6543be16b",
+  "reason": "(b) is answered: ELS varieties and the ICAR-CICR ELS project",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1537",
+  "source_sha256": "4c252b14c36e1462bfe105ef5471d513ace71071d4ac7972942fc467c07bc8a7",
+  "reason": "'Nothing obvious' is wrong: charging stations (a) and measures (b) are not addressed",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U991",
+  "source_sha256": "1a6864a965f7748df4db995c723aa45b7b960417eb8eaacf4f359afa7af6cc98",
+  "reason": "(b) is answered: no provision for states or universities, no funds allocated",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3205",
+  "source_sha256": "93e2c40645d38fedb48e3c9c84206dc942d1e097fa7b6e1b82884c8c247ad69b",
+  "reason": "(b) is answered: seed subsidies of 50% and 60%, urea MRP",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U771",
+  "source_sha256": "f0556b477334383059e9dc4ded0cf370a23ed31d951db6ec58f48135041f4f51",
+  "reason": "(c) is answered: capacity projected to 210.00 MMTPA by 2030",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3399",
+  "source_sha256": "1ae0950bc9a6e9bf37b73338f7764fd46861a701c070f3bf70280cca2d295fa4",
+  "reason": "(a) is answered: Chana, Moong and Masur",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1846",
+  "source_sha256": "cd066537859770c15181419f0460cacfe9883cd5eaf047bfb72aaa15d06b8e07",
+  "reason": "misses drinking safety (c): only bathing limits are given",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-S368",
+  "source_sha256": "e9b6904465d0c224a1231ee36daa5f3e1165b93850841b745ec82456dfc08908",
+  "reason": "says the guidelines require 30 minutes; source: 'may undertake', voluntary compliance; the reason for exemptions is given",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2725",
+  "source_sha256": "0e62bb09260a3d06b06905d6e03509ae6364f741eef09c27d71ed8482f797b3b",
+  "reason": "(b) is answered: opening yoga centres is the State's call",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2992",
+  "source_sha256": "c097820a475114343d95ea738d6d3a0924d4355fc1536bca1f60dc9cc16f7948",
+  "reason": "(b) is answered: discounts, monthly passes, an Annual Pass",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U786",
+  "source_sha256": "39f9853941d9e94924a26a9db649beb575496c619457bbe6c90ff317774a50f8",
+  "reason": "misses (c): the answer is only 'Yes Sir', no steps to raise West Bengal's participation",
+  "reviewed": "2026-12-24"
  }
 ]
