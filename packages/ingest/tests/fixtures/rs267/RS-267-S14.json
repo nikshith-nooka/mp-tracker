@@ -1,0 +1,43 @@
+{
+ "index": {
+  "sessionNo": 267,
+  "questionType": "Starred",
+  "questionNo": "14",
+  "date": "2025-02-03",
+  "pageNoFromTo": "107-108",
+  "title": "EXCELLENT RATING ACHIEVED BY AAI IN FY 2023-24",
+  "ministry": [
+   "CIVIL AVIATION"
+  ],
+  "questionerName": [
+   "MAYANKBHAI JAYDEVBHAI NAYAK"
+  ],
+  "debateTitleSubject": "WRITTEN ANSWERS TO STARRED QUESTIONS",
+  "files": [
+   "https://bucketapi.rajyasabha.digital/public-bucket/rsdebate/assetstore/12/39/14/123914777288487186809215386576233984826?response-content-type=application%2Fpdf&response-content-disposition=inline%3B+filename%3D%22IQ_267_03022025_S14_p107-108.pdf%22"
+  ]
+ },
+ "report": {
+  "pdf_url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Part-1QuestionAnswers/267/322025/20250203.pdf",
+  "pdf_sha256": "9d6ca661290c82e76bee8a37ff35eacd4ab98eed8257af160c466437c56f950b",
+  "vol": 267,
+  "no": 1,
+  "date": "2025-02-03"
+ },
+ "flags": [
+  {
+   "table": false,
+   "no_text": false,
+   "garbled": false,
+   "ocr": false,
+   "plain": false
+  },
+  {
+   "table": false,
+   "no_text": false,
+   "garbled": false,
+   "ocr": false,
+   "plain": false
+  }
+ ]
+}

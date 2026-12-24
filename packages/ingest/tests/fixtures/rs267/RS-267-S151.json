@@ -1,0 +1,50 @@
+{
+ "index": {
+  "sessionNo": 267,
+  "questionType": "Starred",
+  "questionNo": "151",
+  "date": "2025-03-13",
+  "pageNoFromTo": "863-865",
+  "title": "5G SERVICES IN THE COUNTRY",
+  "ministry": [
+   "COMMUNICATIONS"
+  ],
+  "questionerName": [
+   "SANJAY SETH"
+  ],
+  "debateTitleSubject": "WRITTEN ANSWERS TO STARRED QUESTIONS",
+  "files": [
+   "https://bucketapi.rajyasabha.digital/public-bucket/rsdebate/assetstore/11/05/57/110557837794191446604230560768459685070?response-content-type=application%2Fpdf&response-content-disposition=inline%3B+filename%3D%22IQ_267_13032025_S151_p863-865.pdf%22"
+  ]
+ },
+ "report": {
+  "pdf_url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Part-1QuestionAnswers/267/1732025/20250317.pdf",
+  "pdf_sha256": "a06fba236049e74c3601f28143b6c147f71903d501d81995c5cd188843a7d618",
+  "vol": 267,
+  "no": 11,
+  "date": "2025-03-17"
+ },
+ "flags": [
+  {
+   "table": true,
+   "no_text": true,
+   "garbled": false,
+   "ocr": false,
+   "plain": false
+  },
+  {
+   "table": true,
+   "no_text": false,
+   "garbled": false,
+   "ocr": false,
+   "plain": false
+  },
+  {
+   "table": true,
+   "no_text": false,
+   "garbled": false,
+   "ocr": false,
+   "plain": false
+  }
+ ]
+}

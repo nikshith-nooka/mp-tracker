@@ -1,0 +1,50 @@
+{
+ "index": {
+  "sessionNo": 267,
+  "questionType": "Unstarred",
+  "questionNo": "344",
+  "date": "2025-02-06",
+  "pageNoFromTo": "154-156",
+  "title": "CONSERVATION OF PROTECTED MONUMENTS IN UTTAR PRADESH",
+  "ministry": [
+   "CULTURE"
+  ],
+  "questionerName": [
+   "SANJAY SETH"
+  ],
+  "debateTitleSubject": "WRITTEN ANSWERS TO UNSTARRED QUESTIONS",
+  "files": [
+   "https://bucketapi.rajyasabha.digital/public-bucket/rsdebate/assetstore/29/71/20/29712095388467374048128277393465650057?response-content-type=application%2Fpdf&response-content-disposition=inline%3B+filename%3D%22IQ_267_06022025_U344_p154-156.pdf%22"
+  ]
+ },
+ "report": {
+  "pdf_url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Part-1QuestionAnswers/267/622025/20250206.pdf",
+  "pdf_sha256": "c126ef168040a43aef12234cfe763457a635b45442365fbd361d77af04766bd9",
+  "vol": 267,
+  "no": 3,
+  "date": "2025-02-06"
+ },
+ "flags": [
+  {
+   "table": true,
+   "no_text": false,
+   "garbled": false,
+   "ocr": false,
+   "plain": false
+  },
+  {
+   "table": false,
+   "no_text": false,
+   "garbled": false,
+   "ocr": false,
+   "plain": false
+  },
+  {
+   "table": true,
+   "no_text": false,
+   "garbled": false,
+   "ocr": false,
+   "plain": false
+  }
+ ]
+}
