@@ -14,6 +14,7 @@
       "answer_type": "written",
       "number": "151",
       "ministry": "COMMUNICATIONS",
+      "ministry_index": "COMMUNICATIONS",
       "subject": "5G SERVICES IN THE COUNTRY",
       "members": [
         "SHRI SANJAY SETH"
@@ -51,6 +52,7 @@
       "answer_type": "written",
       "number": "152",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Funds allocated to wildlife sanctuaries and national parks in Tamil Nadu",
       "members": [
         "DR. KANIMOZHI NVN SOMU"
@@ -87,6 +89,7 @@
       "answer_type": "written",
       "number": "153",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "DEPORTATION OF INDIANS FROM THE USA",
       "members": [
         "DR. JOHN BRITTAS"
@@ -122,6 +125,7 @@
       "answer_type": "written",
       "number": "154",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "COMPREHENSIVE TOURISM DEVELOPMENT PLAN FOR PUNE",
       "members": [
         "DR. MEDHA VISHRAM KULKARNI"
@@ -158,6 +162,7 @@
       "answer_type": "written",
       "number": "155",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "DEPORTATION OF INDIAN CITIZENS FROM UNITED STATES OF AMERICA",
       "members": [
         "SHRI ABDUL WAHAB"
@@ -194,6 +199,7 @@
       "answer_type": "written",
       "number": "156",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "DEVELOPMENT OF RURAL TOURISM IN KUSHINAGAR",
       "members": [
         "SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
@@ -230,6 +236,7 @@
       "answer_type": "written",
       "number": "157",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "MEMORIALS OF BHAGAT SINGH, RAJGURU AND SUKHDEV",
       "members": [
         "SHRI SANDEEP KUMAR PATHAK"
@@ -266,6 +273,7 @@
       "answer_type": "written",
       "number": "158",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "Promoting advocates from SC/ST/OBC categories",
       "members": [
         "Shri Masthan Rao Yadav Beedha"
@@ -301,7 +309,8 @@
       "kind": "starred",
       "answer_type": "written",
       "number": "159",
-      "ministry": "EARTH SCIENCES",
+      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "GOVERNMENT FUNDING ON INNOVATION AND RESEARCH IN EMERGING\nTECHNOLOGIES",
       "members": [
         "SHRI S NIRANJAN REDDY"
@@ -338,6 +347,7 @@
       "answer_type": "written",
       "number": "160",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "RIGHTS OF DOMESTIC WORKERS",
       "members": [
         "SHRI MAHENDRA BHATT"
@@ -374,6 +384,7 @@
       "answer_type": "written",
       "number": "161",
       "ministry": "CULTURE",
+      "ministry_index": "CULTURE",
       "subject": "INITIATIVES REGARDING NATIONAL LIBRARY MISSION",
       "members": [
         "DR. K. LAXMAN"
@@ -409,6 +420,7 @@
       "answer_type": "written",
       "number": "162",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "SUPPORT FOR ATHLETES WITH DISABILITIES",
       "members": [
         "SHRI HARBHAJAN SINGH"
@@ -444,6 +456,7 @@
       "answer_type": "written",
       "number": "163",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Indian State of Forest Report (ISFR) 2023",
       "members": [
         "SHRI SAKET GOKHALE"
@@ -479,6 +492,7 @@
       "answer_type": "written",
       "number": "164",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "FINANCIAL SUPPORT TO TAMIL NADU FOR TOURISM PROMOTION",
       "members": [
         "SHRI R. GIRIRAJAN"
@@ -515,6 +529,7 @@
       "answer_type": "written",
       "number": "165",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "PILGRIMAGE SITES IDENTIFIED UNDER PRASHAD SCHEME IN RAJASTHAN",
       "members": [
         "SHRI NEERAJ DANGI"
@@ -551,6 +566,7 @@
       "answer_type": "written",
       "number": "1601",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "DAE’S CONTRIBUTIONS TO AGRICULTURE",
       "members": [
         "SHRI SUBHASH BARALA",
@@ -595,6 +611,7 @@
       "answer_type": "written",
       "number": "1602",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "NUCLEAR POWER PRODUCTION",
       "members": [
         "SHRI NARAYANA KORAGAPPA"
@@ -631,6 +648,7 @@
       "answer_type": "written",
       "number": "1603",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "DAE TECHNOLOGIES FOR FOOD PRESERVATION",
       "members": [
         "SHRI MADAN RATHORE",
@@ -671,6 +689,7 @@
       "answer_type": "written",
       "number": "1604",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "DAE CONTRIBUTION IN CANCER CARE",
       "members": [
         "SHRI KESRIDEVSINH JHALA"
@@ -707,6 +726,7 @@
       "answer_type": "written",
       "number": "1605",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "DAE’S CONTRIBUTIONS BEYOND NUCLEAR POWER",
       "members": [
         "SHRI DHANANJAY BHIMRAO MAHADIK",
@@ -751,6 +771,7 @@
       "answer_type": "written",
       "number": "1606",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "EXPANSION OF NUCLEAR POWER CAPACITY",
       "members": [
         "SHRI AYODHYA RAMI REDDY ALLA"
@@ -787,6 +808,7 @@
       "answer_type": "written",
       "number": "1607",
       "ministry": "COMMUNICATIONS",
+      "ministry_index": "COMMUNICATIONS",
       "subject": "AI-DRIVEN INFRASTRUCTURE PLANNING",
       "members": [
         "DR. PARMAR JASHVANTSINH SALAMSINH",
@@ -831,6 +853,7 @@
       "answer_type": "written",
       "number": "1608",
       "ministry": "COMMUNICATIONS",
+      "ministry_index": "COMMUNICATIONS",
       "subject": "CONSOLIDATED FINANCIAL PERFORMANCE DATA OF BSNL",
       "members": [
         "SHRI BRIJ LAL",
@@ -895,6 +918,7 @@
       "answer_type": "written",
       "number": "1609",
       "ministry": "COMMUNICATIONS",
+      "ministry_index": "COMMUNICATIONS",
       "subject": "UTILIZATION OF DIGITAL BHARAT NIDHI",
       "members": [
         "SHRI S NIRANJAN REDDY"
@@ -931,6 +955,7 @@
       "answer_type": "written",
       "number": "1610",
       "ministry": "COMMUNICATIONS",
+      "ministry_index": "COMMUNICATIONS",
       "subject": "BHARATNET PROJECT IN TAMIL NADU",
       "members": [
         "SHRI R. DHARMAR"
@@ -967,6 +992,7 @@
       "answer_type": "written",
       "number": "1611",
       "ministry": "COMMUNICATIONS",
+      "ministry_index": "COMMUNICATIONS",
       "subject": "TELECOMMUNICATION FACILITIES IN ANDHRA PRADESH",
       "members": [
         "SHRI YERRAM VENKATA SUBBA REDDY"
@@ -1003,6 +1029,7 @@
       "answer_type": "written",
       "number": "1612",
       "ministry": "COMMUNICATIONS",
+      "ministry_index": "COMMUNICATIONS",
       "subject": "INSTALLATION OF MOBILE TOWERS IN RURAL AREAS",
       "members": [
         "SHRI BABUBHAI JESANGBHAI DESAI"
@@ -1039,6 +1066,7 @@
       "answer_type": "written",
       "number": "1613",
       "ministry": "COMMUNICATIONS",
+      "ministry_index": "COMMUNICATIONS",
       "subject": "GRAMIN DAK SEVAKS IN GOA\"S VILLAGE POST OFFICES",
       "members": [
         "SHRI SADANAND MHALU SHET TANAVADE"
@@ -1075,6 +1103,7 @@
       "answer_type": "written",
       "number": "1614",
       "ministry": "COMMUNICATIONS",
+      "ministry_index": "COMMUNICATIONS",
       "subject": "BSNL SERVICES IN KARNATAKA",
       "members": [
         "SHRI G.C. CHANDRASHEKHAR"
@@ -1111,6 +1140,7 @@
       "answer_type": "written",
       "number": "1615",
       "ministry": "CULTURE",
+      "ministry_index": "CULTURE",
       "subject": "UNDERWATER EXPLORATIONS IN DWARKA",
       "members": [
         "DR. PARMAR JASHVANTSINH SALAMSINH",
@@ -1154,6 +1184,7 @@
       "answer_type": "written",
       "number": "1616",
       "ministry": "CULTURE",
+      "ministry_index": "CULTURE",
       "subject": "CONSERVING ARCHAEOLOGICAL SITES",
       "members": [
         "SHRI BRIJ LAL",
@@ -1209,7 +1240,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1617",
-      "ministry": "TOURISM",
+      "ministry": "CULTURE",
+      "ministry_index": "TOURISM",
       "subject": "KALAGRAM",
       "members": [
         "SHRI PRADIP KUMAR VARMA",
@@ -1249,6 +1281,7 @@
       "answer_type": "written",
       "number": "1618",
       "ministry": "CULTURE",
+      "ministry_index": "CULTURE",
       "subject": "PRESERVATION AND PUBLIC DISPLAY OF CHANDRAKETUGARH ARTEFACTS",
       "members": [
         "SHRI SAMIK BHATTACHARYA"
@@ -1284,6 +1317,7 @@
       "answer_type": "written",
       "number": "1619",
       "ministry": "CULTURE",
+      "ministry_index": "CULTURE",
       "subject": "GLOBAL ENGAGEMENT SCHEME TO PROMOTE CULTURAL HERITAGE",
       "members": [
         "Shri Madan Rathore",
@@ -1323,6 +1357,7 @@
       "answer_type": "written",
       "number": "1620",
       "ministry": "CULTURE",
+      "ministry_index": "CULTURE",
       "subject": "SCIENCE CENTRES AND INNOVATION HUBS",
       "members": [
         "SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
@@ -1363,6 +1398,7 @@
       "answer_type": "written",
       "number": "1621",
       "ministry": "CULTURE",
+      "ministry_index": "CULTURE",
       "subject": "46TH WORLD HERITAGE COMMITTEE MEETING",
       "members": [
         "SHRI KESRIDEVSINH JHALA"
@@ -1399,6 +1435,7 @@
       "answer_type": "written",
       "number": "1622",
       "ministry": "CULTURE",
+      "ministry_index": "CULTURE",
       "subject": "GLOBAL COMMEMORATION OF THE 650TH BIRTH ANNIVERSARY OF SHRI\nGURU RAVIDAS",
       "members": [
         "SHRI SANT BALBIR SINGH"
@@ -1433,7 +1470,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1623",
-      "ministry": "TOURISM",
+      "ministry": "CULTURE",
+      "ministry_index": "TOURISM",
       "subject": "HARAPPAN SCRIPT",
       "members": [
         "SMT. RAJANI ASHOKRAO PATIL"
@@ -1469,6 +1507,7 @@
       "answer_type": "written",
       "number": "1624",
       "ministry": "CULTURE",
+      "ministry_index": "CULTURE",
       "subject": "NATIONAL MONUMENT STATUS OF ANDAMAN CELLULAR JAIL",
       "members": [
         "SHRI RITABRATA BANERJEE"
@@ -1503,7 +1542,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1625",
-      "ministry": "TOURISM",
+      "ministry": "CULTURE",
+      "ministry_index": "TOURISM",
       "subject": "CIVIL DEPOSIT WORKS AT RENUKAMBA TEMPLE",
       "members": [
         "SHRI JAGGESH"
@@ -1539,6 +1579,7 @@
       "answer_type": "written",
       "number": "1626",
       "ministry": "DEVELOPMENT OF NORTH EASTERN REGION",
+      "ministry_index": "DEVELOPMENT OF NORTH EASTERN REGION",
       "subject": "Startups in North Eastern Region",
       "members": [
         "Smt. S. Phangnon Konyak",
@@ -1587,6 +1628,7 @@
       "answer_type": "written",
       "number": "1627",
       "ministry": "DEVELOPMENT OF NORTH EASTERN REGION",
+      "ministry_index": "DEVELOPMENT OF NORTH EASTERN REGION",
       "subject": "Timely execution and quality control of the projects under PM-DevINE",
       "members": [
         "Smt. Rekha Sharma",
@@ -1631,6 +1673,7 @@
       "answer_type": "written",
       "number": "1628",
       "ministry": "DEVELOPMENT OF NORTH EASTERN REGION",
+      "ministry_index": "DEVELOPMENT OF NORTH EASTERN REGION",
       "subject": "EFFORTS TO MAKE INDIA A DEVELOPED NATION BY 2047",
       "members": [
         "Smt. Sangeeta Yadav"
@@ -1666,7 +1709,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1629",
-      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry": "EARTH SCIENCES",
+      "ministry_index": "SCIENCE AND TECHNOLOGY",
       "subject": "INAUGURATION OF INDIA\"S FIRST \"OPEN-AIR ART WALL MUSEUM\" AT\nMAUSAM BHAWAN",
       "members": [
         "SHRI SUBHASH BARALA",
@@ -1710,6 +1754,7 @@
       "answer_type": "written",
       "number": "1630",
       "ministry": "EARTH SCIENCES",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "GRAM PANCHAYAT LEVEL WEATHER FORECASTING (GPLWF)",
       "members": [
         "SHRI NARAYANA KORAGAPPA"
@@ -1745,6 +1790,7 @@
       "answer_type": "written",
       "number": "1631",
       "ministry": "EARTH SCIENCES",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "RAISING PUBLIC AWARENESS REGARDING METEOROLOGY AND\nCLIMATOLOGY",
       "members": [
         "SMT. MAYA NAROLIYA",
@@ -1784,6 +1830,7 @@
       "answer_type": "written",
       "number": "1632",
       "ministry": "EARTH SCIENCES",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "EXTREME WEATHER EVENTS",
       "members": [
         "SHRI PRAMOD TIWARI"
@@ -1818,7 +1865,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1633",
-      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry": "EARTH SCIENCES",
+      "ministry_index": "SCIENCE AND TECHNOLOGY",
       "subject": "DEEP OCEAN MISSION",
       "members": [
         "SHRI K.R.N. RAJESHKUMAR"
@@ -1855,6 +1903,7 @@
       "answer_type": "written",
       "number": "1634",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Cleaning of rivers",
       "members": [
         "SHRI VIKRAMJIT SINGH SAHNEY"
@@ -1895,6 +1944,7 @@
       "answer_type": "written",
       "number": "1635",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Illegal rat hole mining in Assam",
       "members": [
         "SHRI AJIT KUMAR BHUYAN"
@@ -1930,6 +1980,7 @@
       "answer_type": "written",
       "number": "1636",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Deep sea mining in Kerala coastal areas",
       "members": [
         "SHRI HARIS BEERAN"
@@ -1965,6 +2016,7 @@
       "answer_type": "written",
       "number": "1637",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "National Clean Air Programme",
       "members": [
         "SHRI SANJAY SETH"
@@ -2001,6 +2053,7 @@
       "answer_type": "written",
       "number": "1638",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Forest area in the country",
       "members": [
         "MS. INDU BALA GOSWAMI"
@@ -2036,6 +2089,7 @@
       "answer_type": "written",
       "number": "1639",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Expansion of PM-eBus Sewa Scheme in Pune",
       "members": [
         "DR. MEDHA VISHRAM KULKARNI"
@@ -2071,6 +2125,7 @@
       "answer_type": "written",
       "number": "1640",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Forest fires",
       "members": [
         "SMT. PRIYANKA CHATURVEDI"
@@ -2111,6 +2166,7 @@
       "answer_type": "written",
       "number": "1641",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "DEVELOPMENTS IN SPACE TECHNOLOGY",
       "members": [
         "SHRI. HARBHAJAN SINGH"
@@ -2147,6 +2203,7 @@
       "answer_type": "written",
       "number": "1642",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Status and delays in environmental clearances",
       "members": [
         "SHRI SANJAY RAUT"
@@ -2182,6 +2239,7 @@
       "answer_type": "written",
       "number": "1643",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Permanent solution to prevent sea erosion",
       "members": [
         "SHRI S. SELVAGANABATHY"
@@ -2217,6 +2275,7 @@
       "answer_type": "written",
       "number": "1644",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Forest fire management project",
       "members": [
         "SHRI MAHENDRA BHATT"
@@ -2252,6 +2311,7 @@
       "answer_type": "written",
       "number": "1645",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Comprehensive National Climate Law",
       "members": [
         "Dr. ANBUMANI RAMADOSS"
@@ -2288,6 +2348,7 @@
       "answer_type": "written",
       "number": "1646",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Indian State of Forest Report, 2023",
       "members": [
         "SHRI DEREK O' BRIEN"
@@ -2323,6 +2384,7 @@
       "answer_type": "written",
       "number": "1647",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "XDG 2045 Ministerial Roundtable Conference",
       "members": [
         "SMT. SUNETRA AJIT PAWAR",
@@ -2373,6 +2435,7 @@
       "answer_type": "written",
       "number": "1648",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "System of Air Quality Forecasting and Research",
       "members": [
         "SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
@@ -2408,6 +2471,7 @@
       "answer_type": "written",
       "number": "1649",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Establishment of Environmental Health Regulatory Agency",
       "members": [
         "SHRI MALLIKARJUN KHARGE"
@@ -2444,6 +2508,7 @@
       "answer_type": "written",
       "number": "1650",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Increase in ground-level Ozone pollution",
       "members": [
         "SHRI PRAMOD TIWARI"
@@ -2479,6 +2544,7 @@
       "answer_type": "written",
       "number": "1651",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Unclassified forests",
       "members": [
         "MS. SUSHMITA DEV"
@@ -2514,6 +2580,7 @@
       "answer_type": "written",
       "number": "1652",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Studies on the prey-predator ratios for lions and tigers",
       "members": [
         "SHRI PARIMAL NATHWANI"
@@ -2549,6 +2616,7 @@
       "answer_type": "written",
       "number": "1653",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Green manufacturing practices for vehicle manufacturers",
       "members": [
         "DR. BHIM SINGH"
@@ -2584,6 +2652,7 @@
       "answer_type": "written",
       "number": "1654",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Word Wetlands Day 2025",
       "members": [
         "SHRI NARHARI AMIN",
@@ -2628,6 +2697,7 @@
       "answer_type": "written",
       "number": "1655",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Conservation of Olive Ridley turtles at Velas Sea beach",
       "members": [
         "SHRI DHAIRYASHIL MOHAN PATIL"
@@ -2663,6 +2733,7 @@
       "answer_type": "written",
       "number": "1656",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Alarming faecal level in Ganga at Sangam",
       "members": [
         "SHRI JAVED ALI KHAN"
@@ -2699,6 +2770,7 @@
       "answer_type": "written",
       "number": "1657",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Activities under Green India Mission in the State of Telangana",
       "members": [
         "SHRI ANIL KUMAR YADAV MANDADI"
@@ -2735,6 +2807,7 @@
       "answer_type": "written",
       "number": "1658",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Impact of Sea level rise",
       "members": [
         "SHRI SANJAY KUMAR JHA"
@@ -2770,6 +2843,7 @@
       "answer_type": "written",
       "number": "1659",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "FUNDING BY USAID TO INDIA",
       "members": [
         "DR. JOHN BRITTAS"
@@ -2805,6 +2879,7 @@
       "answer_type": "written",
       "number": "1660",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Plastic Pollution",
       "members": [
         "SHRI MASTHAN RAO YADAV BEEDHA"
@@ -2840,6 +2915,7 @@
       "answer_type": "written",
       "number": "1661",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Translocation of African Cheetahs",
       "members": [
         "SHRI MOHAMMED NADIMUL HAQUE"
@@ -2875,6 +2951,7 @@
       "answer_type": "written",
       "number": "1662",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Captive elephants in Arunachal Pradesh",
       "members": [
         "SHRI SAKET GOKHALE"
@@ -2911,6 +2988,7 @@
       "answer_type": "written",
       "number": "1663",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Pollution of Rivers due to Sewage and Industrial Waste",
       "members": [
         "DR. LAXMIKANT BAJPAYEE"
@@ -2947,6 +3025,7 @@
       "answer_type": "written",
       "number": "1664",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Green Credit Programme",
       "members": [
         "SHRI NEERAJ DANGI",
@@ -2988,6 +3067,7 @@
       "answer_type": "written",
       "number": "1665",
       "ministry": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
+      "ministry_index": "ENVIRONMENT, FOREST AND CLIMATE CHANGE",
       "subject": "Encroachment of forest land",
       "members": [
         "DR. SIKANDER KUMAR"
@@ -3023,6 +3103,7 @@
       "answer_type": "written",
       "number": "1666",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "TRANSCONTINENTAL INDIA-MIDDLE EAST-EUROPE ECONOMIC CORRIDOR",
       "members": [
         "SHRI A. D. SINGH"
@@ -3058,6 +3139,7 @@
       "answer_type": "written",
       "number": "1667",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "DEATH OF INDIANS IN RUSSIAN ARMY",
       "members": [
         "SMT. PRIYANKA CHATURVEDI"
@@ -3093,6 +3175,7 @@
       "answer_type": "written",
       "number": "1668",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "AGREEMENT BETWEEN INDIA AND AFGHANISTAN",
       "members": [
         "SHRI SANDOSH KUMAR P"
@@ -3128,6 +3211,7 @@
       "answer_type": "written",
       "number": "1669",
       "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "SCIENCE AND TECHNOLOGY",
       "subject": "STRATEGIC TECHNOLOGY PARTNERSHIPS",
       "members": [
         "SHRI S NIRANJAN REDDY"
@@ -3164,6 +3248,7 @@
       "answer_type": "written",
       "number": "1670",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "REPATRIATION OF INDIAN FISHERMEN FROM SRI LANKA",
       "members": [
         "DR. ANBUMANI RAMADOSS"
@@ -3200,6 +3285,7 @@
       "answer_type": "written",
       "number": "1671",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "INDIAN DEPORTED FROM FOREIGN COUNTRIES",
       "members": [
         "SANDEEP KUMAR PATHAK"
@@ -3236,6 +3322,7 @@
       "answer_type": "written",
       "number": "1672",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "BILATERAL RELATIONS WITH BANGLADESH",
       "members": [
         "SHRI DEREK O’ BRIEN"
@@ -3271,6 +3358,7 @@
       "answer_type": "written",
       "number": "1673",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "DEPORTATION OF INDIANS FROM US",
       "members": [
         "SHRI RAJEEV SHUKLA"
@@ -3306,6 +3394,7 @@
       "answer_type": "written",
       "number": "1674",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "STRATEGIC PARTNERSHIPS SIGNED BY INDIA",
       "members": [
         "MADAN RATHORE"
@@ -3342,6 +3431,7 @@
       "answer_type": "written",
       "number": "1675",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "LINE OF CREDIT",
       "members": [
         "SHRI RAGHAV CHADHA"
@@ -3377,6 +3467,7 @@
       "answer_type": "written",
       "number": "1676",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "ASSISTANCE TO INDIAN WOMEN STRANDED IN ARAB COUNTRIES",
       "members": [
         "SHRI SANT BALBIR SINGH"
@@ -3413,6 +3504,7 @@
       "answer_type": "written",
       "number": "1677",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "MOUs AND AGREEMENTS BETWEEN INDIA AND QATAR",
       "members": [
         "SHRI ABDUL WAHAB"
@@ -3449,6 +3541,7 @@
       "answer_type": "written",
       "number": "1678",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "INDIAN FISHERMEN IMPRISONED IN PAKISTAN",
       "members": [
         "SHRI PARIMAL NATHWANI"
@@ -3484,6 +3577,7 @@
       "answer_type": "written",
       "number": "1679",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "US-INDIA PARTNERSHIP IN TECHNOLOGY AND DEFENCE",
       "members": [
         "ANIL SUKHDEORAO BONDE"
@@ -3520,6 +3614,7 @@
       "answer_type": "written",
       "number": "1680",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "US POLICY OF DEPORTING INDIAN CITIZENS",
       "members": [
         "RAMJI LAL SUMAN"
@@ -3557,6 +3652,7 @@
       "answer_type": "written",
       "number": "1681",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "RESUMPTION OF KAILASH MANSAROVAR YATRA",
       "members": [
         "SMT. KIRAN CHOUDHRY",
@@ -3616,6 +3712,7 @@
       "answer_type": "written",
       "number": "1682",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "ODISHA’S ENGAGEMENT WITH DIASPORA COMMUNITIES",
       "members": [
         "SHRI MANAS RANJAN MANGARAJ"
@@ -3652,6 +3749,7 @@
       "answer_type": "written",
       "number": "1683",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "LIVELIHOOD OPPORTUNITIES FOR INDIANS DEPORTED FROM THE US",
       "members": [
         "SMT. JEBI MATHER HISHAM"
@@ -3687,6 +3785,7 @@
       "answer_type": "written",
       "number": "1684",
       "ministry": "EXTERNAL AFFAIRS",
+      "ministry_index": "EXTERNAL AFFAIRS",
       "subject": "INDIA-US RELATIONS",
       "members": [
         "SHRI JOSE K. MANI",
@@ -3730,6 +3829,7 @@
       "answer_type": "written",
       "number": "1685",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "CENTRALLY SPONSORED SCHEMES IN PUNJAB",
       "members": [
         "SHRI VIKRAMJIT SINGH SAHNEY"
@@ -3766,6 +3866,7 @@
       "answer_type": "written",
       "number": "1686",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "DELAY IN IMPLEMENTATION OF LABOUR CODE",
       "members": [
         "SHRI A. D. SINGH"
@@ -3802,6 +3903,7 @@
       "answer_type": "written",
       "number": "1687",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "VIOLATION OF LABOUR LAWS",
       "members": [
         "SHRI RYAGA KRISHNAIAH"
@@ -3838,6 +3940,7 @@
       "answer_type": "written",
       "number": "1688",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "EMPLOYEMENT AND JOB CREATION",
       "members": [
         "DR.MEDHA VISHRAM KULKARNI",
@@ -3878,6 +3981,7 @@
       "answer_type": "written",
       "number": "1689",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "SOP FOR CONSTRUCTION AND SANITATION WORKERS",
       "members": [
         "SHRI C. VE. SHANMUGAM"
@@ -3914,6 +4018,7 @@
       "answer_type": "written",
       "number": "1690",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "ALGORITHMIC WAGE DETERMINATION ON GIG WORKERS",
       "members": [
         "SHRI MALLIKARJUN KHARGE"
@@ -3950,6 +4055,7 @@
       "answer_type": "written",
       "number": "1691",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "MPACT OF AI ON JOBS",
       "members": [
         "SHRI A.A.RAHIM"
@@ -3986,6 +4092,7 @@
       "answer_type": "written",
       "number": "1692",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "YOUTH EMPLOYEMENT PROGRAMME",
       "members": [
         "SHRI UPENDRA KUSHWAHA"
@@ -4022,6 +4129,7 @@
       "answer_type": "written",
       "number": "1693",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "URBAN AND RURAL UNEMPLOYEMENT",
       "members": [
         "SHRI PRAKASH CHIK BARAIK"
@@ -4058,6 +4166,7 @@
       "answer_type": "written",
       "number": "1694",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "WELFARE OF TEA AND CINCHONA PLANTATION WORKERS",
       "members": [
         "SHRI PRAKASH CHIK BARAIK"
@@ -4094,6 +4203,7 @@
       "answer_type": "written",
       "number": "1695",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "MOU BETWEEN THE MINISTRY AND FOUNDIT",
       "members": [
         "SHRI MITHLESH KUMAR",
@@ -4134,6 +4244,7 @@
       "answer_type": "written",
       "number": "1696",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "SOCIO-ECONOMIC CHALLENGES FOR INTERNAL MIGRANTS",
       "members": [
         "MS. DOLA SEN"
@@ -4170,6 +4281,7 @@
       "answer_type": "written",
       "number": "1697",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "PENSION BENEFITS TO GIG AND PLATFORM WORKERS",
       "members": [
         "SHRI ASHOKRAO SHANKARRAO CHAVAN"
@@ -4206,6 +4318,7 @@
       "answer_type": "written",
       "number": "1698",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "UNEMPLOYMENT CRISIS IN THE COUNTRY",
       "members": [
         "DR. M. THAMBIDURAI"
@@ -4242,6 +4355,7 @@
       "answer_type": "written",
       "number": "1699",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "ASSISTANCE TO DIAMOND POLISHING WORKERS UNDER ESIS",
       "members": [
         "SHRI SHAKTISINH GOHIL"
@@ -4278,6 +4392,7 @@
       "answer_type": "written",
       "number": "1700",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "ONE-STEP SOLUTION FOR UNORGANISED WORKERS",
       "members": [
         "SHRI IRANNA KADADI",
@@ -4330,6 +4445,7 @@
       "answer_type": "written",
       "number": "1701",
       "ministry": "LABOUR AND EMPLOYMENT",
+      "ministry_index": "LABOUR AND EMPLOYMENT",
       "subject": "EMPLOYMENT-LINKED INCENTIVE SCHEME IN MANUFACTURING",
       "members": [
         "SHRI RANDEEP SINGH SURJEWALA"
@@ -4366,6 +4482,7 @@
       "answer_type": "written",
       "number": "1702",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "LEGAL OR JUDICIAL PROCEEDINGS AGAINST PUBLIC OFFICIALS\nOR AGENCIES",
       "members": [
         "SHRI HARIS BEERAN"
@@ -4402,6 +4519,7 @@
       "answer_type": "written",
       "number": "1703",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "RASHTRIYA KARMYOGI JAN SEVA PROGRAMME",
       "members": [
         "Shri Sanjay Seth"
@@ -4437,6 +4555,7 @@
       "answer_type": "written",
       "number": "1704",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "DISHA SCHEME",
       "members": [
         "Dr. K. Laxman"
@@ -4473,6 +4592,7 @@
       "answer_type": "written",
       "number": "1705",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "STEPS TAKEN TO IMPLEMENT THE FTSC SCHEME",
       "members": [
         "Dr. Kanimozhi NVN Somu"
@@ -4509,6 +4629,7 @@
       "answer_type": "written",
       "number": "1706",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "PENDING CASES AGAINST WOMEN AND CHILDREN",
       "members": [
         "SHRI RAJEEV SHUKLA"
@@ -4544,7 +4665,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1707",
-      "ministry": "PARLIAMENTARY AFFAIRS",
+      "ministry": "LAW AND JUSTICE",
+      "ministry_index": "PARLIAMENTARY AFFAIRS",
       "subject": "TELE- LAW SCHEME",
       "members": [
         "Shri Sujeet Kumar"
@@ -4581,6 +4703,7 @@
       "answer_type": "written",
       "number": "1708",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "PERFORMANCE ASSESSMENT OF COURTS",
       "members": [
         "DR. SASMIT PATRA"
@@ -4617,6 +4740,7 @@
       "answer_type": "written",
       "number": "1709",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "LEGAL INFRASTRUCTURE",
       "members": [
         "Shri Raghav Chadha"
@@ -4653,6 +4777,7 @@
       "answer_type": "written",
       "number": "1710",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "STAFF STRENGTH IN NALSA",
       "members": [
         "SHRI MANOJ KUMAR JHA"
@@ -4689,6 +4814,7 @@
       "answer_type": "written",
       "number": "1711",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "FAST TRACK SPECIAL COURT FOR POCSO",
       "members": [
         "SHRI LAHAR SINGH SIROYA"
@@ -4725,6 +4851,7 @@
       "answer_type": "written",
       "number": "1712",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "PENDING CASES IN THE COURTS",
       "members": [
         "DR. V. SIVADASAN"
@@ -4760,7 +4887,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1713",
-      "ministry": "PARLIAMENTARY AFFAIRS",
+      "ministry": "LAW AND JUSTICE",
+      "ministry_index": "PARLIAMENTARY AFFAIRS",
       "subject": "Delimitation",
       "members": [
         "Shri M. Shanmugam"
@@ -4796,7 +4924,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1714",
-      "ministry": "PARLIAMENTARY AFFAIRS",
+      "ministry": "LAW AND JUSTICE",
+      "ministry_index": "PARLIAMENTARY AFFAIRS",
       "subject": "AI IN THE JUDICIAL SYSTEM",
       "members": [
         "DR. FAUZIA KHAN"
@@ -4832,7 +4961,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1715",
-      "ministry": "PARLIAMENTARY AFFAIRS",
+      "ministry": "LAW AND JUSTICE",
+      "ministry_index": "PARLIAMENTARY AFFAIRS",
       "subject": "ADDRESSING PENDENCY IN INDIAN COURTS",
       "members": [
         "SHRI VIVEK K. TANKHA"
@@ -4869,6 +4999,7 @@
       "answer_type": "written",
       "number": "1716",
       "ministry": "LAW AND JUSTICE",
+      "ministry_index": "LAW AND JUSTICE",
       "subject": "CASES FILED AND DISPOSED OFF IN VARIOUS HIGH COURTS",
       "members": [
         "SHRI NEERAJ SHEKHAR"
@@ -4904,7 +5035,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1717",
-      "ministry": "PARLIAMENTARY AFFAIRS",
+      "ministry": "LAW AND JUSTICE",
+      "ministry_index": "PARLIAMENTARY AFFAIRS",
       "subject": "Improving Infrastructure of Courts for Speedy Justice",
       "members": [
         "Smt. Renuka Chowdhury"
@@ -4945,6 +5077,7 @@
       "answer_type": "written",
       "number": "1718",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "MEASURES TAKEN TO FILL VACANT POSTS IN GROUP A SERVICES",
       "members": [
         "SHRI RYAGA KRISHNAIAH"
@@ -4981,6 +5114,7 @@
       "answer_type": "written",
       "number": "1719",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "CENTRAL GOVERNMENT JOBS FOR WEST BENGAL",
       "members": [
         "SHRI SAMIK BHATTACHARYA"
@@ -5016,6 +5150,7 @@
       "answer_type": "written",
       "number": "1720",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "SC EMPLOYEES IN GOVERNMENT POSTS",
       "members": [
         "SHRI CHANDRAKANT HANDORE"
@@ -5052,6 +5187,7 @@
       "answer_type": "written",
       "number": "1721",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "VERIFICATION PROCESS FOR OBC CANDIDATES",
       "members": [
         "SHRI M. MOHAMED ABDULLA"
@@ -5086,7 +5222,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1722",
-      "ministry": "EARTH SCIENCES",
+      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "INDIGENOUS MANUFACTURING OF HYDRAZINE HYDRATE",
       "members": [
         "Shri Rambhai Harjibhai Mokariya",
@@ -5127,6 +5264,7 @@
       "answer_type": "written",
       "number": "1723",
       "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "SCIENCE AND TECHNOLOGY",
       "subject": "SCHEMES TO ATTRACT INDIAN RESEARCHERS WORKING IN FOREIGN\nCOUNTRIES",
       "members": [
         "SHRI S. SELVAGANABATHY"
@@ -5162,7 +5300,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1724",
-      "ministry": "EARTH SCIENCES",
+      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "TRADITIONAL KNOWLEDGE DIGITAL LIBRARY",
       "members": [
         "Dr. Dharmasthala Veerendra Heggade"
@@ -5198,7 +5337,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1725",
-      "ministry": "EARTH SCIENCES",
+      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "SCIENCE POLICY",
       "members": [
         "SHRI SANDOSH KUMAR P"
@@ -5234,7 +5374,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1726",
-      "ministry": "EARTH SCIENCES",
+      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "BIO-MEDICAL WASTE",
       "members": [
         "Shri Banshilal Gurjar"
@@ -5271,6 +5412,7 @@
       "answer_type": "written",
       "number": "1727",
       "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "SCIENCE AND TECHNOLOGY",
       "subject": "E-TRACTOR",
       "members": [
         "Shri Banshilal Gurjar"
@@ -5306,7 +5448,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1728",
-      "ministry": "EARTH SCIENCES",
+      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "Promotion and impact of the BIO-E3 policy on country’s bio-economy sector",
       "members": [
         "Shri Sanjeev Arora"
@@ -5341,7 +5484,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1729",
-      "ministry": "EARTH SCIENCES",
+      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "GOVERNMENT INITIATIVES FOR WOMEN SCIENTISTS",
       "members": [
         "SHRI BABURAM NISHAD",
@@ -5381,7 +5525,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1730",
-      "ministry": "EARTH SCIENCES",
+      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "SCIENTIFIC STUDY BY CENTRAL ROAD RESEARCH INSTITUTE",
       "members": [
         "Dr. Ajeet Madhavrao Gopchade"
@@ -5417,7 +5562,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1731",
-      "ministry": "EARTH SCIENCES",
+      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "SCIENTIFIC INNOVATIONS FOR AGRICULTURE AND RURAL DEVELOPMENT\nIN ODISHA",
       "members": [
         "SHRI DEBASHISH SAMANTARAY"
@@ -5453,7 +5599,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "1732",
-      "ministry": "EARTH SCIENCES",
+      "ministry": "SCIENCE AND TECHNOLOGY",
+      "ministry_index": "EARTH SCIENCES",
       "subject": "BioE3 Policy",
       "members": [
         "Dr. Kalpana Saini"
@@ -5493,6 +5640,7 @@
       "answer_type": "written",
       "number": "1733",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "IMPROVISED DISTRESS ALERT TRANSMITTER",
       "members": [
         "DR. KANIMOZHI NVN SOMU"
@@ -5529,6 +5677,7 @@
       "answer_type": "written",
       "number": "1734",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "ISRO MISSIONS",
       "members": [
         "SMT. REKHA SHARMA"
@@ -5565,6 +5714,7 @@
       "answer_type": "written",
       "number": "1735",
       "ministry": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
+      "ministry_index": "PERSONNEL, PUBLIC GRIEVANCES AND PENSIONS",
       "subject": "GAGANYAAN SPACE MISSION",
       "members": [
         "SMT. SAGARIKA GHOSE"
@@ -5601,6 +5751,7 @@
       "answer_type": "written",
       "number": "1736",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "BHARAT RANBHOOMI DARSHAN",
       "members": [
         "MS. INDU BALA GOSWAMI"
@@ -5637,6 +5788,7 @@
       "answer_type": "written",
       "number": "1737",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "IMPACT OF SWADESH DARSHAN SCHEME",
       "members": [
         "DR. K. LAXMAN"
@@ -5673,6 +5825,7 @@
       "answer_type": "written",
       "number": "1738",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "PROMOTING MAHA KUMBH 2025 AS A GLOBAL TOURISM HUB",
       "members": [
         "SHRI PRADIP KUMAR VARMA"
@@ -5709,6 +5862,7 @@
       "answer_type": "written",
       "number": "1739",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "PROMOTION OF TEA AND GOLF TOURISM IN NORTH EAST AND ASSAM",
       "members": [
         "SHRI BHUBANESWAR KALITA"
@@ -5745,6 +5899,7 @@
       "answer_type": "written",
       "number": "1740",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "SPECIAL ASSISTANCE TO STATE FOR CAPITAL INVESTMENT SCHEME",
       "members": [
         "SMT. SUNETRA AJIT PAWAR",
@@ -5797,6 +5952,7 @@
       "answer_type": "written",
       "number": "1741",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "PROMOTION OF ODISHA\"S RICH CULTURAL HERITAGE",
       "members": [
         "SHRI SUBHASISH KHUNTIA"
@@ -5833,6 +5989,7 @@
       "answer_type": "written",
       "number": "1742",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "ADVENTURE TOURISM",
       "members": [
         "SMT. RAJANI ASHOKRAO PATIL"
@@ -5869,6 +6026,7 @@
       "answer_type": "written",
       "number": "1743",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "PROMOTING TOURISM IN TRIPURA",
       "members": [
         "SHRI RAJIB BHATTACHARJEE"
@@ -5905,6 +6063,7 @@
       "answer_type": "written",
       "number": "1744",
       "ministry": "TOURISM",
+      "ministry_index": "TOURISM",
       "subject": "PRASHAD SCHEME",
       "members": [
         "SHRI SANJAY SINGH"
@@ -5941,6 +6100,7 @@
       "answer_type": "written",
       "number": "1745",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "INTEGRATION OF SPORTS INTO NATIONAL EDUCATION CURRICULUM",
       "members": [
         "DR. ASHOK KUMAR MITTAL"
@@ -5976,6 +6136,7 @@
       "answer_type": "written",
       "number": "1746",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "GOOD GOVERNANCE GUIDELINES FOR 2028 OLYMPICS",
       "members": [
         "DR. ASHOK KUMAR MITTAL"
@@ -6011,6 +6172,7 @@
       "answer_type": "written",
       "number": "1747",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "PROMOTION OF GRASSROOTS SPORTS",
       "members": [
         "SHRI HARBHAJAN SINGH"
@@ -6050,6 +6212,7 @@
       "answer_type": "written",
       "number": "1748",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "NATIONAL POLICY FOR CONSTRUCTION OF PLAYGROUNDS IN RURAL AREAS",
       "members": [
         "SHRI SANJAY RAUT"
@@ -6086,6 +6249,7 @@
       "answer_type": "written",
       "number": "1749",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "ROMOTION OF SPORTS ACTIVITIES IN THE COUNTRY",
       "members": [
         "SHRI C. VE. SHANMUGAM"
@@ -6125,6 +6289,7 @@
       "answer_type": "written",
       "number": "1750",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "Harnessing \"Yuva Shakti\"",
       "members": [
         "Smt. S. Phangnon Konyak",
@@ -6173,6 +6338,7 @@
       "answer_type": "written",
       "number": "1751",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "IMPLEMENTATION OF KHELO INDIA SCHEME IN TAMIL NADU",
       "members": [
         "SHRI R. DHARMAR"
@@ -6208,6 +6374,7 @@
       "answer_type": "written",
       "number": "1752",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "PARTICIPATION OF ATHLETES IN OLYMPICS",
       "members": [
         "SHRI SANDEEP KUMAR PATHAK"
@@ -6243,6 +6410,7 @@
       "answer_type": "written",
       "number": "1753",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "EXPANSION, INCLUSION AND SUPPORT FOR KHELO INDIA ATHLETES",
       "members": [
         "SHRI SUJEET KUMAR"
@@ -6278,6 +6446,7 @@
       "answer_type": "written",
       "number": "1754",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "National Youth Policy",
       "members": [
         "Shri Ghanshyam Tiwari"
@@ -6313,6 +6482,7 @@
       "answer_type": "written",
       "number": "1755",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "FUND ALLOCATION FOR SPORTS DEVELOPMENT",
       "members": [
         "SHRI A. A. RAHIM"
@@ -6349,6 +6519,7 @@
       "answer_type": "written",
       "number": "1756",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "CONSTRUCTION OF YOUTH HOSTELS",
       "members": [
         "SHRI UPENDRA KUSHWAHA"
@@ -6385,6 +6556,7 @@
       "answer_type": "written",
       "number": "1757",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "EMPLOYMENT PROVISIONS AND SUPPORT FOR MEDAL-WINNING\nATHLETES",
       "members": [
         "SHRI SANJEEV ARORA"
@@ -6421,6 +6593,7 @@
       "answer_type": "written",
       "number": "1758",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "Development of NYKs as District Youth Resource Centres",
       "members": [
         "SHRI MANOJ KUMAR JHA"
@@ -6457,6 +6630,7 @@
       "answer_type": "written",
       "number": "1759",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "DEVELOPMENT OF MOTOR SPORTS AND CAR RACING CIRCUITS",
       "members": [
         "SHRI R. GIRIRAJAN"
@@ -6493,6 +6667,7 @@
       "answer_type": "written",
       "number": "1760",
       "ministry": "YOUTH AFFAIRS AND SPORTS",
+      "ministry_index": "YOUTH AFFAIRS AND SPORTS",
       "subject": "DEVELOPMENT OF SPORTS INFRASTRUCTURE UNDER KHELO INDIA SCHEME",
       "members": [
         "SHRI P. WILSON"

@@ -14,6 +14,7 @@
       "answer_type": "written",
       "number": "361",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "ELECTRONICS MANUFACTURING UNITS ESTABLISHED \nUNDER PLI SCHEME",
       "members": [
         "SHRI P. WILSON"
@@ -48,7 +49,8 @@
       "kind": "starred",
       "answer_type": "written",
       "number": "362",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "COMPLAINTS AND ARRESTS FOR CRIMINAL TAMPERING WITH RAILWAY\nTRACKS",
       "members": [
         "SHRI IRANNA KADADI"
@@ -85,6 +87,7 @@
       "answer_type": "written",
       "number": "363",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "SHGs and Village Organisations formed by Ministry of Rural Development",
       "members": [
         "SMT. REKHA SHARMA"
@@ -120,6 +123,7 @@
       "answer_type": "written",
       "number": "364",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "CONSULTATION BEFORE FINALISING THE DATE TO STOP PLUCKING OF TEA\n LEAVES",
       "members": [
         "SHRI RITABRATA BANERJEE"
@@ -155,6 +159,7 @@
       "answer_type": "written",
       "number": "365",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "MULTILINGUAL ACCESSIBILITY DURING MAHAKUMBH",
       "members": [
         "SHRI SATNAM SINGH SANDHU"
@@ -191,6 +196,7 @@
       "answer_type": "written",
       "number": "366",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "19MEASURES TO BOOST DOMESTIC MANUFACTURING AND REDUCE CHINESE IMPORTS",
       "members": [
         "SHRI RAGHAV CHADHA"
@@ -226,6 +232,7 @@
       "answer_type": "written",
       "number": "367",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "PRICE SUPPORT MEASURES UNDER PM-AASHA",
       "members": [
         "SHRI MASTHAN RAO YADAV BEEDHA"
@@ -262,6 +269,7 @@
       "answer_type": "written",
       "number": "368",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "MANDATORY TELECAST OF PUBLIC SERVICE PROGRAMMES",
       "members": [
         "SHRI ASHOKRAO SHANKARRAO CHAVAN"
@@ -296,7 +304,8 @@
       "kind": "starred",
       "answer_type": "written",
       "number": "369",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "SAFETY AND SECURITY OF WOMEN PASSENGERS IN TRAINS",
       "members": [
         "SHRI VAIKO"
@@ -337,6 +346,7 @@
       "answer_type": "written",
       "number": "370",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "IMPACT OF PLISFPI ON FOOD PROCESSING SECTOR",
       "members": [
         "SHRI SANJAY SETH"
@@ -372,7 +382,8 @@
       "kind": "starred",
       "answer_type": "written",
       "number": "371",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "STATUS OF RAILWAY BRIDGES",
       "members": [
         "SHRI ANIL KUMAR YADAV MANDADI"
@@ -409,6 +420,7 @@
       "answer_type": "written",
       "number": "372",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "INITIATIVES TO SAFEGUARD INDIA’S ECONOMIC INTERESTS",
       "members": [
         "SHRI JOSE K. MANI"
@@ -445,6 +457,7 @@
       "answer_type": "written",
       "number": "373",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "STATUS OF NATIONAL MISSION ON HIGH YIELDING SEEDS",
       "members": [
         "SMT. DARSHANA SINGH"
@@ -481,6 +494,7 @@
       "answer_type": "written",
       "number": "374",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "SUBSIDY TO FARMERS FOR PLANTING CASHEW TREES",
       "members": [
         "SHRI DHAIRYASHIL MOHAN PATIL"
@@ -517,6 +531,7 @@
       "answer_type": "written",
       "number": "375",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "INCENTIVES/SUBISIDIES TO FARMERS TO ADOPT BIO-PESTICIDES",
       "members": [
         "SHRI MOKARIYA RAMBHAI"
@@ -553,6 +568,7 @@
       "answer_type": "written",
       "number": "3841",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "PROMOTION OF DRONES IN AGRICULTURE",
       "members": [
         "SHRI RAJEEV SHUKLA"
@@ -589,6 +605,7 @@
       "answer_type": "written",
       "number": "3842",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "AVAILABILITY OF QUALITY SEEDS UNDER NMEO-OILSEEDS",
       "members": [
         "SHRI PRAMOD TIWARI"
@@ -625,6 +642,7 @@
       "answer_type": "written",
       "number": "3843",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "DISPUTES BETWEEN FARMERS AND INSURANCE COMPANIES REGARDING CLAIM REALIZATIONS",
       "members": [
         "SMT JEBI MATHER HISHAM"
@@ -661,6 +679,7 @@
       "answer_type": "written",
       "number": "3844",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "SETTING UP OF NEW KVKS IN KERALA",
       "members": [
         "SHRI SANDOSH KUMAR P"
@@ -697,6 +716,7 @@
       "answer_type": "written",
       "number": "3845",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "RATIONALISATION OF MSP BASED ON COST OF CULTIVATION",
       "members": [
         "SHRI SANDOSH KUMAR P"
@@ -732,6 +752,7 @@
       "answer_type": "written",
       "number": "3846",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "INCLUSION OF SHARE-CROPPERS, TENANTS AND LANDLESS FARMERS\nUNDER PM-KISAN",
       "members": [
         "SHRI SANJAY YADAV"
@@ -767,6 +788,7 @@
       "answer_type": "written",
       "number": "3847",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "FINANCIAL AID UNDER PM-KISAN AND ITS IMPACT ON FARMERS",
       "members": [
         "SHRI JAGGESH"
@@ -803,6 +825,7 @@
       "answer_type": "written",
       "number": "3848",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "IMPLEMENTATION OF PM-KISAN",
       "members": [
         "SHRI BABURAM NISHAD",
@@ -863,6 +886,7 @@
       "answer_type": "written",
       "number": "3849",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "IMPLEMENTATION OF PMFBY",
       "members": [
         "SHRI BABURAM NISHAD",
@@ -914,6 +938,7 @@
       "answer_type": "written",
       "number": "3850",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "DECLINE IN NUMBER OF BENEFICIARIES AND AMOUNT DISBURSED UNDER 95PM-KISAN",
       "members": [
         "SHRI A. D. SINGH"
@@ -950,6 +975,7 @@
       "answer_type": "written",
       "number": "3851",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "INCLUSION OF ELIGIBLE FARMER UNDER PM-KISAN",
       "members": [
         "SHRI VAIKO",
@@ -990,6 +1016,7 @@
       "answer_type": "written",
       "number": "3852",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "BUDGETARY ALLOCATION FOR AGRICULTURE SECTOR",
       "members": [
         "SHRI RAMJI LAL SUMAN"
@@ -1026,6 +1053,7 @@
       "answer_type": "written",
       "number": "3853",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "RELOCATION OF HEADQUARTER OF INDIAN INSTITUTE OF MILLETS RESEARCH",
       "members": [
         "SHRI RAMJI LAL SUMAN"
@@ -1062,6 +1090,7 @@
       "answer_type": "written",
       "number": "3854",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "PROMOTION OF NEW TECHNOLOGIES IN AGRICULTURE",
       "members": [
         "SHRI GHANSHYAM TIWARI"
@@ -1097,6 +1126,7 @@
       "answer_type": "written",
       "number": "3855",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "IMPLEMENTATION OF DIGITAL AGRICULTURE MISSION IN TAMIL NADU",
       "members": [
         "SHRI R. DHARMAR"
@@ -1132,6 +1162,7 @@
       "answer_type": "written",
       "number": "3856",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "NEW SCHEMES TO INCREASE FARMERS\" INCOME",
       "members": [
         "DR. M. THAMBIDURAI"
@@ -1167,6 +1198,7 @@
       "answer_type": "written",
       "number": "3857",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "REMUNERATIVE PRICE OF PERISHABLE AGRICULTURE PRODUCES",
       "members": [
         "SHRI JAVED ALI KHAN"
@@ -1203,6 +1235,7 @@
       "answer_type": "written",
       "number": "3858",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "INCREASING THE INCOME OF FARMERS",
       "members": [
         "MS. KAVITA PATIDAR"
@@ -1239,6 +1272,7 @@
       "answer_type": "written",
       "number": "3859",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "PAYMENT OF INSURANCE AMOUNT UNDER PMFBY",
       "members": [
         "SHRI NEERAJ DANGI"
@@ -1275,6 +1309,7 @@
       "answer_type": "written",
       "number": "3860",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "IMPLEMENTATION OF NMNF AND PKVY",
       "members": [
         "DR. VIKRAMJIT SINGH SAHNEY"
@@ -1311,6 +1346,7 @@
       "answer_type": "written",
       "number": "3861",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "PROMOTION OF ORGANIC FARMING IN UTTAR PRADESH",
       "members": [
         "DR. LAXMIKANT BAJPAYEE"
@@ -1347,6 +1383,7 @@
       "answer_type": "written",
       "number": "3862",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "IMPACT OF RISING TEMPERATURE ON WHEAT PRODUCTION",
       "members": [
         "SHRI MOHAMMED NADIMUL HAQUE"
@@ -1383,6 +1420,7 @@
       "answer_type": "written",
       "number": "3863",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "SPECIAL PROGRAM TO PROMOTE CULTIVATION OF COARSE GRAINS",
       "members": [
         "SMT. GEETA ALIAS CHANDRAPRABHA"
@@ -1418,6 +1456,7 @@
       "answer_type": "written",
       "number": "3864",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "SELF-SUFFICIENCY IN EDIBLE OIL PRODUCTION",
       "members": [
         "SHRI RANDEEP SINGH SURJEWALA"
@@ -1454,6 +1493,7 @@
       "answer_type": "written",
       "number": "3865",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "RESEARCH AND DEVELOPMENT IN AGRICULTURE",
       "members": [
         "SHRI RANDEEP SINGH SURJEWALA"
@@ -1490,6 +1530,7 @@
       "answer_type": "written",
       "number": "3866",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "INCREASING WHEAT PRODUCTION",
       "members": [
         "SHRI ASHOKRAO SHANKARRAO CHAVAN"
@@ -1526,6 +1567,7 @@
       "answer_type": "written",
       "number": "3867",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "PREMIUM COLLECTION AND DISBURSAL OF COMPENSATION UNDER PMFBY",
       "members": [
         "SHRI A. A. RAHIM"
@@ -1562,6 +1604,7 @@
       "answer_type": "written",
       "number": "3868",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "REASONS IDENTIFIED FOR FARMERS\" SUICIDE",
       "members": [
         "SHRI MALLIKARJUN KHARGE"
@@ -1598,6 +1641,7 @@
       "answer_type": "written",
       "number": "3869",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "DISTRIBUTION OF CROP INSURANCE POLICIES",
       "members": [
         "MS. INDU BALA GOSWAMI"
@@ -1633,6 +1677,7 @@
       "answer_type": "written",
       "number": "3870",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "ADOPTION AND YIELD PERFORMANCE OF PUSA 2090 RICE VARIETY",
       "members": [
         "SHRI SANJEEV ARORA"
@@ -1669,6 +1714,7 @@
       "answer_type": "written",
       "number": "3871",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "ESTABLISHMENT OF GRAMIN HAATS",
       "members": [
         "SHRI PARIMAL NATHWANI"
@@ -1705,6 +1751,7 @@
       "answer_type": "written",
       "number": "3872",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "FARMERS ENGAGED IN FARMING ON SHARECROPPING AND MORTGAGESHARING BASIS",
       "members": [
         "Shri Neeraj Shekhar"
@@ -1740,6 +1787,7 @@
       "answer_type": "written",
       "number": "3873",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "VACANT POSITIONS IN ICAR INSTITUTES",
       "members": [
         "SHRI MANOJ KUMAR JHA"
@@ -1780,6 +1828,7 @@
       "answer_type": "written",
       "number": "3874",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "MONITORING OF IMPLEMENTATION OF PM-KISAN",
       "members": [
         "Dr. Kalpana Saini"
@@ -1816,6 +1865,7 @@
       "answer_type": "written",
       "number": "3875",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "IMPLEMENTATION OF PKVY",
       "members": [
         "SHRI SUJEET KUMAR"
@@ -1851,6 +1901,7 @@
       "answer_type": "written",
       "number": "3876",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "Compensation under PMFBY to farmers affected by weather events",
       "members": [
         "Shri Sujeet Kumar"
@@ -1886,6 +1937,7 @@
       "answer_type": "written",
       "number": "3877",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "INCREASE IN SHARE OF PREMIUM SUBSIDY UNDER PMFBY",
       "members": [
         "Shri Masthan Rao Yadav Beedha"
@@ -1921,6 +1973,7 @@
       "answer_type": "written",
       "number": "3878",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "INEFFICIENCIES IN TOP VALUE CHAINS AND FARMER EARNINGS",
       "members": [
         "Dr. Fauzia Khan"
@@ -1956,6 +2009,7 @@
       "answer_type": "written",
       "number": "3879",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "MEASURES TO ADDRESS ISSUES OF SOIL EROSION",
       "members": [
         "DR. FAUZIA KHAN"
@@ -1992,6 +2046,7 @@
       "answer_type": "written",
       "number": "3880",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "PLANS TO SET UP PADDY RESEARCH CENTRES",
       "members": [
         "SHRI SAMIRUL ISLAM"
@@ -2028,6 +2083,7 @@
       "answer_type": "written",
       "number": "3881",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "BOOSTING INTELLECTUAL PROPERTY RIGHTS IN INDIA",
       "members": [
         "SHRI SATNAM SINGH SANDHU"
@@ -2064,6 +2120,7 @@
       "answer_type": "written",
       "number": "3882",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "R&D IN TURMERIC TO ASSESS CURCUMIN LEVELS",
       "members": [
         "SHRI PRAMOD TIWARI"
@@ -2099,6 +2156,7 @@
       "answer_type": "written",
       "number": "3883",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "STEEP SURGE IN IMPORT OF SOYABEAN OIL FROM NEPAL",
       "members": [
         "SHRI A. D. SINGH"
@@ -2135,6 +2193,7 @@
       "answer_type": "written",
       "number": "3884",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "IMPOSITION OF ANTI-DUMPING DUTY ON IMPORT OF TITANIUM DIOXIDE",
       "members": [
         "DR. JOHN BRITTAS"
@@ -2170,6 +2229,7 @@
       "answer_type": "written",
       "number": "3885",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "CLASSIFICATION OF BASMATI AND NON-BASMATI RICE",
       "members": [
         "SHRI R. GIRIRAJAN",
@@ -2209,6 +2269,7 @@
       "answer_type": "written",
       "number": "3886",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "STAGNATION OF BUDGET FOR APEDA",
       "members": [
         "SHRI R. GIRIRAJAN"
@@ -2245,6 +2306,7 @@
       "answer_type": "written",
       "number": "3887",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "TRADE POLICY AND TARIFF REDUCTIONS",
       "members": [
         "SHRI DIGVIJAYA SINGH",
@@ -2284,6 +2346,7 @@
       "answer_type": "written",
       "number": "3888",
       "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "ministry_index": "AGRICULTURE AND FARMERS WELFARE",
       "subject": "PROMOTION OF ORGANIC FARMING IN MAHARASHTRA",
       "members": [
         "DR. MEDHA VISHRAM KULKARNI"
@@ -2319,6 +2382,7 @@
       "answer_type": "written",
       "number": "3889",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "STARTUP ECOSYSTEM IN HIMACHAL PRADESH",
       "members": [
         "DR. SIKANDER KUMAR"
@@ -2355,6 +2419,7 @@
       "answer_type": "written",
       "number": "3890",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "STRATEGIES TO COUNTER NON-TARIFF BARRIERS IN MAJOR EXPORT\nMARKETS",
       "members": [
         "SHRI SANJEEV ARORA"
@@ -2390,6 +2455,7 @@
       "answer_type": "written",
       "number": "3891",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "FTA WITH EUROPEAN FREE TRADE ASSOCIATION",
       "members": [
         "SMT. SUNETRA AJIT PAWAR"
@@ -2425,6 +2491,7 @@
       "answer_type": "written",
       "number": "3892",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "IMPORT OF DENT CORN AND ITS IMPACT ON CORN FARMERS",
       "members": [
         "SHRI SANJAY SINGH"
@@ -2460,6 +2527,7 @@
       "answer_type": "written",
       "number": "3893",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "CENTRALIZED RESOURCE ACCESS FOR STARTUPS",
       "members": [
         "SHRI MASTHAN RAO YADAV BEEDHA"
@@ -2496,6 +2564,7 @@
       "answer_type": "written",
       "number": "3894",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "IMPACT OF QUICK COMMERCE ON TRADITIONAL RETAILERS",
       "members": [
         "SHRI K.R. SURESH REDDY"
@@ -2532,6 +2601,7 @@
       "answer_type": "written",
       "number": "3895",
       "ministry": "COMMERCE AND INDUSTRY",
+      "ministry_index": "COMMERCE AND INDUSTRY",
       "subject": "DOMESTIC AND INTERNATIONAL INVESTMENT IN THE COUNTRY\nINCLUDING ASSAM",
       "members": [
         "MS. SUSHMITA DEV"
@@ -2568,6 +2638,7 @@
       "answer_type": "written",
       "number": "3896",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "IMPLEMENTATION OF AI SOLUTIONS PRESENTED AT\nINDIA AI INNOVATION CHALLENGE",
       "members": [
         "SHRIIRANNAKADADI"
@@ -2608,6 +2679,7 @@
       "answer_type": "written",
       "number": "3897",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "MANDATORY RE-REGISTRATION OF AADHAAR CARDS",
       "members": [
         "DR.AJEETMADHAVRAO GOPCHADE"
@@ -2643,6 +2715,7 @@
       "answer_type": "written",
       "number": "3898",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "LEGISLATION TO TACKLE DEEP FAKE VIDEOS",
       "members": [
         "DR.M. THAMBIDURAI"
@@ -2682,6 +2755,7 @@
       "answer_type": "written",
       "number": "3899",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "EXPANSION OF DIGITAL PUBLIC INFRASTRUCTURE IN RURAL AREAS",
       "members": [
         "SHRINEERAJDANGI"
@@ -2721,6 +2795,7 @@
       "answer_type": "written",
       "number": "3900",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "PLAN TO PROTECT CHILDREN FROM ONLINE GAMING ADDICTION",
       "members": [
         "SMT.GEETAALIASCHANDRAPRABHA"
@@ -2760,6 +2835,7 @@
       "answer_type": "written",
       "number": "3901",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "REGULATION OF AI INDUSTRY",
       "members": [
         "DR.KANIMOZHINVNSOMU"
@@ -2800,6 +2876,7 @@
       "answer_type": "written",
       "number": "3902",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "INITIATIVES FOR ESTABLISHMENT OF DATA CENTRES",
       "members": [
         "SHRIPARIMALNATHWANI"
@@ -2839,6 +2916,7 @@
       "answer_type": "written",
       "number": "3903",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "IMPLEMENTATION OF INDIA AI MISSION",
       "members": [
         "SMT.SUNETRAAJIT PAWAR",
@@ -2891,6 +2969,7 @@
       "answer_type": "written",
       "number": "3904",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "CYBER SECURITY RESEARCH AND DIGITAL INFRASTRUCTURE\nDEVELOPMENT IN ODISHA",
       "members": [
         "SHRIDEBASHISHSAMANTARAY"
@@ -2930,6 +3009,7 @@
       "answer_type": "written",
       "number": "3905",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "STATUS OF THE NATIONAL SUPER COMPUTING MISSION",
       "members": [
         "DR.KALPANASAINI"
@@ -2970,6 +3050,7 @@
       "answer_type": "written",
       "number": "3906",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "INTEGRATION OF AI INTO SCHEMES AND\nGOVERNMENT MANAGEMENT SERVICES",
       "members": [
         "SHRISANJAY SINGH"
@@ -3010,6 +3091,7 @@
       "answer_type": "written",
       "number": "3907",
       "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "INDIA-EU COLLABORATION IN EMERGING TECHNOLOGIES",
       "members": [
         "SHRIBABUBHAIJESANGBHAIDESAI"
@@ -3050,6 +3132,7 @@
       "answer_type": "written",
       "number": "3908",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "FDI INFLOW IN FOOD PROCESSING SECTOR",
       "members": [
         "SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
@@ -3086,6 +3169,7 @@
       "answer_type": "written",
       "number": "3909",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "INFRASTRUCTURE SUPPORT FOR AGRI-EXPORTS",
       "members": [
         "SHRI JAGGESH"
@@ -3122,6 +3206,7 @@
       "answer_type": "written",
       "number": "3910",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "PROMOTION MILLET-BASED FOOD PRODUCTS",
       "members": [
         "DR. DHARMASTHALA VEERENDRA HEGGADE"
@@ -3158,6 +3243,7 @@
       "answer_type": "written",
       "number": "3911",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "NEW CAMPUS OF NIFTEM",
       "members": [
         "MS. KAVITA PATIDAR"
@@ -3194,6 +3280,7 @@
       "answer_type": "written",
       "number": "3912",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "COMPETITIVENESS OF INDIA\"S FOOD PROCESSING SECTOR IN GLOBAL\nMARKET",
       "members": [
         "SHRI LAHAR SINGH SIROYA"
@@ -3230,6 +3317,7 @@
       "answer_type": "written",
       "number": "3913",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "ADOPTION OF TECHNOLOGY AND R&D IN FOOD PROCESSING",
       "members": [
         "SHRI RYAGA KRISHNAIAH",
@@ -3274,6 +3362,7 @@
       "answer_type": "written",
       "number": "3914",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "ACTION TO REDUCE THE WASTE IN FOOD PROCESSING UNITS",
       "members": [
         "SHRI S. SELVAGANABATHY"
@@ -3314,6 +3403,7 @@
       "answer_type": "written",
       "number": "3915",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "SCHEMES/MEASURES FOR PROMOTION OF LOCAL PRODUCTS IN FOOD PROCESSING SECTOR IN HIMACHAL PRADESH",
       "members": [
         "DR. SIKANDER KUMAR"
@@ -3350,6 +3440,7 @@
       "answer_type": "written",
       "number": "3916",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "PROJECTS APPROVED FOR SHRIMP UNDER OPERATION GREENS",
       "members": [
         "SHRI YERRAM VENKATA SUBBA REDDY"
@@ -3386,6 +3477,7 @@
       "answer_type": "written",
       "number": "3917",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "STEPS TO MODERNIZE SUPPLY CHAIN OF PERISHABLES",
       "members": [
         "SHRI AKHILESH PRASAD SINGH"
@@ -3422,6 +3514,7 @@
       "answer_type": "written",
       "number": "3918",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "ALLOCATION AND UTILIZATION OF FUNDS FOR RESEARCH AND\nDEVELOPMENT IN FOOD PROCESSING SECTOR",
       "members": [
         "SHRI AKHILESH PRASAD SINGH"
@@ -3458,6 +3551,7 @@
       "answer_type": "written",
       "number": "3919",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "FOOD TESTING LABORATORIES",
       "members": [
         "DR. BHIM SINGH"
@@ -3494,6 +3588,7 @@
       "answer_type": "written",
       "number": "3920",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "FUNDS SANCTIONED UNDER PMFME SCHEME",
       "members": [
         "SHRI SADANAND MHALU SHET TANAVADE"
@@ -3530,6 +3625,7 @@
       "answer_type": "written",
       "number": "3921",
       "ministry": "FOOD PROCESSING INDUSTRIES",
+      "ministry_index": "FOOD PROCESSING INDUSTRIES",
       "subject": "UNUTILIZATION OF ALLOCATED FUNDS FOR FOOD PROCESSING SCHEMES",
       "members": [
         "SHRI K.R. SURESH REDDY"
@@ -3566,6 +3662,7 @@
       "answer_type": "written",
       "number": "3922",
       "ministry": "HEAVY INDUSTRIES",
+      "ministry_index": "HEAVY INDUSTRIES",
       "subject": "PM E-DRIVE SCHEME",
       "members": [
         "SMT. REKHA SHARMA",
@@ -3618,6 +3715,7 @@
       "answer_type": "written",
       "number": "3923",
       "ministry": "HEAVY INDUSTRIES",
+      "ministry_index": "HEAVY INDUSTRIES",
       "subject": "PLI SCHEME FOR AUTOMOBILE AND AUTO COMPONENT INDUSTRY",
       "members": [
         "SMT. MAYA NAROLIYA"
@@ -3654,6 +3752,7 @@
       "answer_type": "written",
       "number": "3924",
       "ministry": "HEAVY INDUSTRIES",
+      "ministry_index": "HEAVY INDUSTRIES",
       "subject": "VEHICLES COVERED UNDER PME-DRIVE SCHEME",
       "members": [
         "SHRI IRANNA KADADI"
@@ -3690,6 +3789,7 @@
       "answer_type": "written",
       "number": "3925",
       "ministry": "HEAVY INDUSTRIES",
+      "ministry_index": "HEAVY INDUSTRIES",
       "subject": "TAKING OVER OF INSTRUMENTATION LIMITED, PALAKKAD",
       "members": [
         "DR. JOHN BRITTAS"
@@ -3726,6 +3826,7 @@
       "answer_type": "written",
       "number": "3926",
       "ministry": "HEAVY INDUSTRIES",
+      "ministry_index": "HEAVY INDUSTRIES",
       "subject": "MODERNISATION OF HEAVY INDUSTRIES IN PUNJAB",
       "members": [
         "SHRI RAGHAV CHADHA"
@@ -3762,6 +3863,7 @@
       "answer_type": "written",
       "number": "3927",
       "ministry": "HEAVY INDUSTRIES",
+      "ministry_index": "HEAVY INDUSTRIES",
       "subject": "SUBSIDY FOR PROMOTING E-VEHICLES",
       "members": [
         "DR. MEDHA VISHRAM KULKARNI"
@@ -3798,6 +3900,7 @@
       "answer_type": "written",
       "number": "3928",
       "ministry": "HEAVY INDUSTRIES",
+      "ministry_index": "HEAVY INDUSTRIES",
       "subject": "SUBSIDY AND TAXES ON ELECTRIC VEHICLES",
       "members": [
         "SMT. SAGARIKA GHOSE"
@@ -3834,6 +3937,7 @@
       "answer_type": "written",
       "number": "3929",
       "ministry": "HEAVY INDUSTRIES",
+      "ministry_index": "HEAVY INDUSTRIES",
       "subject": "TARGET SET FOR INSTALLING OF EV CHARGING STATIONS AND\nIMPLEMENTATION OF FAME-III",
       "members": [
         "SMT. PRIYANKA CHATURVEDI"
@@ -3870,6 +3974,7 @@
       "answer_type": "written",
       "number": "3930",
       "ministry": "INFORMATION AND BROADCASTING",
+      "ministry_index": "INFORMATION AND BROADCASTING",
       "subject": "BLOCKING SOCIAL MEDIA ACCOUNTS LINKED TO PROSCRIBED\nTERRORIST ORGANISATIONS",
       "members": [
         "SHRI SATNAM SINGH SANDHU"
@@ -3905,6 +4010,7 @@
       "answer_type": "written",
       "number": "3931",
       "ministry": "INFORMATION AND BROADCASTING",
+      "ministry_index": "INFORMATION AND BROADCASTING",
       "subject": "GUIDELINES FOR OTT PLATFORMS",
       "members": [
         "SHRI NARAIN DASS GUPTA"
@@ -3940,6 +4046,7 @@
       "answer_type": "written",
       "number": "3932",
       "ministry": "INFORMATION AND BROADCASTING",
+      "ministry_index": "INFORMATION AND BROADCASTING",
       "subject": "CURBING PORNOGRAPHIC CONTENT ON OTT",
       "members": [
         "SHRI RAJIB BHATTACHARJEE",
@@ -3987,6 +4094,7 @@
       "answer_type": "written",
       "number": "3933",
       "ministry": "INFORMATION AND BROADCASTING",
+      "ministry_index": "INFORMATION AND BROADCASTING",
       "subject": "PRASAR BHARATI ON OTT PLATFORMS",
       "members": [
         "Shri Rajib Bhattacharjee",
@@ -4031,6 +4139,7 @@
       "answer_type": "written",
       "number": "3934",
       "ministry": "INFORMATION AND BROADCASTING",
+      "ministry_index": "INFORMATION AND BROADCASTING",
       "subject": "CONSTITUTIONAL VALIDITY FACT CHECK UNIT",
       "members": [
         "SHRI RAGHAV CHADHA"
@@ -4067,6 +4176,7 @@
       "answer_type": "written",
       "number": "3935",
       "ministry": "INFORMATION AND BROADCASTING",
+      "ministry_index": "INFORMATION AND BROADCASTING",
       "subject": "DECLINING RANK IN GLOBAL PRESS FREEDOM INDEX",
       "members": [
         "SHRI DIGVIJAYA SINGH",
@@ -4106,7 +4216,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3936",
-      "ministry": "PARLIAMENTARY AFFAIRS",
+      "ministry": "INFORMATION AND BROADCASTING",
+      "ministry_index": "PARLIAMENTARY AFFAIRS",
       "subject": "ALLOCATION OF FUNDS FOR CREATORS ECONOMY",
       "members": [
         "SHRI S NIRANJAN REDDY"
@@ -4142,6 +4253,7 @@
       "answer_type": "written",
       "number": "3937",
       "ministry": "INFORMATION AND BROADCASTING",
+      "ministry_index": "INFORMATION AND BROADCASTING",
       "subject": "STEPS TO CURB SPREAD OF FAKE NEWS",
       "members": [
         "DR. KANIMOZHI NVN SOMU"
@@ -4178,6 +4290,7 @@
       "answer_type": "written",
       "number": "3938",
       "ministry": "INFORMATION AND BROADCASTING",
+      "ministry_index": "INFORMATION AND BROADCASTING",
       "subject": "STEPS TO ENSURE MEDIA PLURALISM AND DIVERSITY",
       "members": [
         "SMT. RAJANI ASHOKRAO PATIL"
@@ -4213,6 +4326,7 @@
       "answer_type": "written",
       "number": "3939",
       "ministry": "INFORMATION AND BROADCASTING",
+      "ministry_index": "INFORMATION AND BROADCASTING",
       "subject": "COMMUNITY RADIO CONTENT CHALLENGE",
       "members": [
         "AMAR PAL MAURYA"
@@ -4249,7 +4363,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3940",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "FUNDS FOR DEDICATED FREIGHT CORRIDORS",
       "members": [
         "SMT. REKHA SHARMA",
@@ -4305,7 +4420,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3941",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "MEASURES TO COMPLETE BULLET TRAIN PROJECT",
       "members": [
         "SHRI RAJEEV SHUKLA"
@@ -4341,7 +4457,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3942",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "TRACK RENEWAL PROJECTS",
       "members": [
         "SMT. MAYA NAROLIYA",
@@ -4401,7 +4518,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3943",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "SLOWDOWN IN AVERAGE SPEED OF VANDE BHARAT EXPRESS TRAINS",
       "members": [
         "SMT. RANJEET RANJAN"
@@ -4437,7 +4555,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3944",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "REVENUE OF RAILWAYS FROM GOODS WAGON OPERATIONS",
       "members": [
         "DR. AJEET MADHAVRAO GOPCHADE"
@@ -4473,7 +4592,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3945",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "VANDE BHARAT TRAINS IN TAMIL NADU",
       "members": [
         "SHRI R. DHARMAR"
@@ -4508,7 +4628,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3946",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "MONITORING AND EVALUATION OF \"KAVACH\" SYSTEM PERFORMANCE",
       "members": [
         "Dr. SYED NASEER HUSSAIN"
@@ -4544,7 +4665,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3947",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "LOSS OF LIVES IN STAMPEDES AT RAILWAY STATIONS",
       "members": [
         "DR. V. SIVADASAN"
@@ -4580,7 +4702,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3948",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "PLAN TO MITIGATE SERVICE DISRUPTIONS DURING MONSOON ON KONKAN RAILWAYS",
       "members": [
         "SHRI DHAIRYASHIL MOHAN PATIL"
@@ -4616,6 +4739,7 @@
       "answer_type": "written",
       "number": "3949",
       "ministry": "RAILWAYS",
+      "ministry_index": "RAILWAYS",
       "subject": "DETAILS OF TRAIN ACCIDENTS AND THEIR INVESTIGATION",
       "members": [
         "SHRI SANDEEP KUMAR PATHAK",
@@ -4659,7 +4783,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3950",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "GROWING DEMAND OF RAILWAY PASSENGERS IN VARIOUS SECTORS",
       "members": [
         "SHRI ABDUL WAHAB"
@@ -4695,7 +4820,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3951",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "FUNCTIONING OF NAIR, VADODARA",
       "members": [
         "SHRI SHAKTISINH GOHIL"
@@ -4731,7 +4857,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3952",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "OPTIMUM UTILIZATION OF NAIR’S RESOURCES",
       "members": [
         "SHRI SHAKTISINH GOHIL"
@@ -4767,7 +4894,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3953",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "MEDICAL SERVICES AT RAILWAY STATIONS AND TRAINS",
       "members": [
         "SHRI RYAGA KRISHNAIAH"
@@ -4802,7 +4930,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3954",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "NEW HIGH-SPEED (BULLET TRAIN) RAIL CORRIDOR FROM AHMEDABAD TO DELHI",
       "members": [
         "SHRI RAJENDRA GEHLOT"
@@ -4838,6 +4967,7 @@
       "answer_type": "written",
       "number": "3955",
       "ministry": "RAILWAYS",
+      "ministry_index": "RAILWAYS",
       "subject": "RAIL NETWORK TO CONNECT PARADIP, DHAMRA AND KOLKATA PORTS",
       "members": [
         "SHRI NIRANJAN BISHI",
@@ -4880,7 +5010,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3956",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "FREIGHT COMPETITIVENESS AND CONTAINER TRAFFIC",
       "members": [
         "SHRI TIRUCHI SIVA"
@@ -4916,7 +5047,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3957",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "RAILWAY LINE FROM LATUR AND BIDAR TO NANDED",
       "members": [
         "SHRI ASHOKRAO SHANKARRAO CHAVAN"
@@ -4951,7 +5083,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3958",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "IMPLEMENTATION AND EXPANSION OF KAVACH TRAIN COLLISION\nAVOIDANCE SYSTEM",
       "members": [
         "SHRI MALLIKARJUN KHARGE"
@@ -4987,7 +5120,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3959",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "EXPANSION AND UPGRADATION OF PLATFORM AT HOWRAH RAILWAY\nSTATION",
       "members": [
         "SHRI SAMIK BHATTACHARYA"
@@ -5023,7 +5157,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3960",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "BHANUPALLI-BILASPUR-BERI RAILWAY LINE",
       "members": [
         "MS. INDU BALA GOSWAMI"
@@ -5058,7 +5193,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3961",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "RAILWAY CONNECTIVITY BETWEEN SULTANPUR LODHI AND GOINDWAL \nSAHIB",
       "members": [
         "SHRI SANT BALBIR SINGH"
@@ -5094,7 +5230,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3962",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "ONGOING AND PLANNED RAILWAY PROJECTS IN PUNJAB",
       "members": [
         "SHRI SANT BALBIR SINGH"
@@ -5130,7 +5267,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3963",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "KEY FACTORS IN RAIL ACCIDENTS",
       "members": [
         "SMT. RAJANI ASHOKRAO PATIL"
@@ -5170,7 +5308,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3964",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "PROPOSAL FOR RAILWAY OVERBRIDGES IN BARIPADA AND GOODS\nTRAIN FROM BANGIRIPOSHI",
       "members": [
         "DR. SASMIT PATRA",
@@ -5210,7 +5349,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3965",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "SHISHU AAHAR KAKSH FACILITIES AT RAILWAY STATIONS",
       "members": [
         "SHRI RAVI CHANDRA VADDIRAJU"
@@ -5245,7 +5385,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3966",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "REVIVAL OF OLD RAILWAY STATIONS IN ASSAM",
       "members": [
         "SHRI BIRENDRA PRASAD BAISHYA"
@@ -5285,7 +5426,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "3967",
-      "ministry": "ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "ministry": "RAILWAYS",
+      "ministry_index": "ELECTRONICS AND INFORMATION TECHNOLOGY",
       "subject": "PLAN AND PROJECTS FOR UPGRADING NJP INTO A DIVISION",
       "members": [
         "SHRI PRAKASH CHIK BARAIK"
@@ -5321,6 +5463,7 @@
       "answer_type": "written",
       "number": "3968",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "CONSTRUCTION OF HOUSES UNDER PM AWAAS YOJANA-GRAMIN",
       "members": [
         "SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
@@ -5356,6 +5499,7 @@
       "answer_type": "written",
       "number": "3969",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "GROWTH OF VILLAGE e-COMMERCE FOR STRENGTHENING RURAL\nECONOMY",
       "members": [
         "SMT. JEBI MATHER HISHAM"
@@ -5392,6 +5536,7 @@
       "answer_type": "written",
       "number": "3970",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "COVERAGE UNDER IGNDPS",
       "members": [
         "SMT. RANJEET RANJAN"
@@ -5428,6 +5573,7 @@
       "answer_type": "written",
       "number": "3971",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "PRADHAN MANTRI GRAM SADAK YOJANA -IV",
       "members": [
         "SHRI BRIJ LAL",
@@ -5479,6 +5625,7 @@
       "answer_type": "written",
       "number": "3972",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "WORKING OF MGNREGS",
       "members": [
         "DR. V. SIVADASAN"
@@ -5515,6 +5662,7 @@
       "answer_type": "written",
       "number": "3973",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "PLAN TO INCLUDE RAIGAD UNDER SPRM",
       "members": [
         "SHRI DHAIRYASHIL MOHAN PATIL"
@@ -5551,6 +5699,7 @@
       "answer_type": "written",
       "number": "3974",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "FAKE RECRUITMENT DRIVE BY NATIONAL RURAL DEVELOPMENT AND\nRECREATION MISSION",
       "members": [
         "SHRI MITHLESH KUMAR"
@@ -5586,6 +5735,7 @@
       "answer_type": "written",
       "number": "3975",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "UNDERUTILISATION OF FUNDS UNDER RURAL DEVELOPMENT SCHEMES",
       "members": [
         "SHRI TIRUCHI SIVA"
@@ -5622,6 +5772,7 @@
       "answer_type": "written",
       "number": "3976",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "FUNDS FOR RURAL INFRASTRUCTURE PROJECTS UNDER SPMRM IN TAMIL NADU",
       "members": [
         "SHRI M. MOHAMED ABDULLA"
@@ -5658,6 +5809,7 @@
       "answer_type": "written",
       "number": "3977",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "RENAMING OF NATIONAL SOCIAL ASSISTANCE PROGRAMME (NSAP) AS JAI BANGLA IN WEST BENGAL",
       "members": [
         "SHRI SAMIK BHATTACHARYA"
@@ -5693,6 +5845,7 @@
       "answer_type": "written",
       "number": "3978",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "CONSTRUCTION OF RURAL ROADS IN TAMIL NADU UNDER PMGSY",
       "members": [
         "SHRI C. VE. SHANMUGAM"
@@ -5729,6 +5882,7 @@
       "answer_type": "written",
       "number": "3979",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "Implementation of Rehabilitation and Resettlement under RFCTLARR Act, 2013",
       "members": [
         "Shri Manoj Kumar Jha"
@@ -5764,6 +5918,7 @@
       "answer_type": "written",
       "number": "3980",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "RURAL ROAD DEVELOPMENT UNDER PMGSY IN ODISHA",
       "members": [
         "SHRI MANAS RANJAN MANGARAJ"
@@ -5800,6 +5955,7 @@
       "answer_type": "written",
       "number": "3981",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "PRADHAN MANTRI AWAAS YOJANA- GRAMIN (PMAY-G) IN ASSAM",
       "members": [
         "MS. SUSHMITA DEV"
@@ -5836,6 +5992,7 @@
       "answer_type": "written",
       "number": "3982",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "IRREGULARITIES IN IDENTIFYING BENEFICIARIES UNDER PMAY – G",
       "members": [
         "SHRI ANIL KUMAR YADAV MANDADI"
@@ -5872,6 +6029,7 @@
       "answer_type": "written",
       "number": "3983",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "SEEKING LOAN THROUGH GRAMEEN CREDIT SCORE",
       "members": [
         "SMT. DARSHANA SINGH"
@@ -5907,6 +6065,7 @@
       "answer_type": "written",
       "number": "3984",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "AMRIT SAROVAR PROJECT IN KARNATAKA",
       "members": [
         "SHRI G.C. CHANDRASHEKHAR"
@@ -5943,6 +6102,7 @@
       "answer_type": "written",
       "number": "3985",
       "ministry": "RURAL DEVELOPMENT",
+      "ministry_index": "RURAL DEVELOPMENT",
       "subject": "ESTABLISHMENT OF RSETI IN UTTAR PRADESH",
       "members": [
         "SHRI SANJAY SETH"
@@ -5979,6 +6139,7 @@
       "answer_type": "written",
       "number": "3986",
       "ministry": "STEEL",
+      "ministry_index": "STEEL",
       "subject": "QUALITY CONTROL MEASURES FOR IMPORTED STEEL PRODUCTS",
       "members": [
         "DR. SYED NASEER HUSSAIN",
@@ -6026,6 +6187,7 @@
       "answer_type": "written",
       "number": "3987",
       "ministry": "STEEL",
+      "ministry_index": "STEEL",
       "subject": "VACANT POSTS IN PSUS",
       "members": [
         "DR. VIKRAMJIT SINGH SAHNEY"
@@ -6062,6 +6224,7 @@
       "answer_type": "written",
       "number": "3988",
       "ministry": "STEEL",
+      "ministry_index": "STEEL",
       "subject": "STEEL PRODUCTION IN THE COUNTRY",
       "members": [
         "SHRI SAMIRUL ISLAM"
@@ -6098,6 +6261,7 @@
       "answer_type": "written",
       "number": "3989",
       "ministry": "STEEL",
+      "ministry_index": "STEEL",
       "subject": "IMPORT OF STEEL AND ITS DOMESTIC PRODUCTION",
       "members": [
         "DR. ASHOK KUMAR MITTAL"
@@ -6134,6 +6298,7 @@
       "answer_type": "written",
       "number": "3990",
       "ministry": "TEXTILES",
+      "ministry_index": "TEXTILES",
       "subject": "BRANDING OF KASTURI COTTON",
       "members": [
         "SHRI BRIJ LAL",
@@ -6173,6 +6338,7 @@
       "answer_type": "written",
       "number": "3991",
       "ministry": "TEXTILES",
+      "ministry_index": "TEXTILES",
       "subject": "PURCHASE OF COTTON BY CCI",
       "members": [
         "SHRI SANDEEP KUMAR PATHAK"
@@ -6209,6 +6375,7 @@
       "answer_type": "written",
       "number": "3992",
       "ministry": "TEXTILES",
+      "ministry_index": "TEXTILES",
       "subject": "PM MITRA TEXTILE PARKS IN UTTAR PRADESH",
       "members": [
         "DR. LAXMIKANT BAJPAYEE"
@@ -6244,6 +6411,7 @@
       "answer_type": "written",
       "number": "3993",
       "ministry": "TEXTILES",
+      "ministry_index": "TEXTILES",
       "subject": "WELFARE OF WEAVERS THROUGH VARIOUS SCHEME",
       "members": [
         "SHRI S. SELVAGANABATHY"
@@ -6279,6 +6447,7 @@
       "answer_type": "written",
       "number": "3994",
       "ministry": "TEXTILES",
+      "ministry_index": "TEXTILES",
       "subject": "SCHEME/PROJECTS FOR DEVELOPMENT OF HANDLOOM AND HANDICRAFT SECTORS  IN ODISHA",
       "members": [
         "SHRI NIRANJAN BISHI",
@@ -6323,6 +6492,7 @@
       "answer_type": "written",
       "number": "3995",
       "ministry": "TEXTILES",
+      "ministry_index": "TEXTILES",
       "subject": "MANDATORY USE OF JUTE BAGS UNDER JPMA",
       "members": [
         "SHRI RITABRATA BANERJEE"
@@ -6358,6 +6528,7 @@
       "answer_type": "written",
       "number": "3996",
       "ministry": "TEXTILES",
+      "ministry_index": "TEXTILES",
       "subject": "POLICY FRAMEWORK IN JUTE SECTOR",
       "members": [
         "SHRI RITABRATA BANERJEE"
@@ -6393,6 +6564,7 @@
       "answer_type": "written",
       "number": "3997",
       "ministry": "TEXTILES",
+      "ministry_index": "TEXTILES",
       "subject": "APPROVAL OF 4 STARTUPS IN TECHNICAL TEXTILE",
       "members": [
         "SHRI DHANANJAY BHIMRAO MAHADIK",
@@ -6432,6 +6604,7 @@
       "answer_type": "written",
       "number": "3998",
       "ministry": "TEXTILES",
+      "ministry_index": "TEXTILES",
       "subject": "TEXTILE TRAINING CENTRES",
       "members": [
         "SMT. SULATA DEO"
@@ -6468,6 +6641,7 @@
       "answer_type": "written",
       "number": "3999",
       "ministry": "TEXTILES",
+      "ministry_index": "TEXTILES",
       "subject": "INITIATIVE TO PROMOTE WOMEN-RUN HANDLOOM COOPERATIVE SOCIETIES",
       "members": [
         "SHRI M. MOHAMED ABDULLA"
@@ -6504,6 +6678,7 @@
       "answer_type": "written",
       "number": "4000",
       "ministry": "TEXTILES",
+      "ministry_index": "TEXTILES",
       "subject": "PEHCHAN CARDS FOR HANDICRAFT ARTISANS IN ANDHRA PRADESH",
       "members": [
         "SHRI YERRAM VENKATA SUBBA REDDY"

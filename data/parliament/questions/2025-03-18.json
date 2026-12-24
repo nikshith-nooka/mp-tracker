@@ -14,6 +14,7 @@
       "answer_type": "oral",
       "number": "181",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "CANCER CARE ACCESSIBILITY IN RURAL AREAS",
       "members": [
         "SHRI SANJEEV ARORA"
@@ -55,6 +56,7 @@
       "answer_type": "oral",
       "number": "182",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "FOOD STORAGE INFRASTRUCTURE",
       "members": [
         "SMT. SUNETRA AJIT PAWAR"
@@ -98,6 +100,7 @@
       "answer_type": "oral",
       "number": "183",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "JANANI SHISHU SURAKSHA KARYAKRAM",
       "members": [
         "SHRI SAKET GOKHALE"
@@ -139,6 +142,7 @@
       "answer_type": "oral",
       "number": "184",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "CGHS WELLNESS CENTRE IN NORTH EASTERN REGION",
       "members": [
         "SHRI BHUBANESWAR KALITA"
@@ -180,6 +184,7 @@
       "answer_type": "oral",
       "number": "185",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "RECOVERY OF LOANS BY NATIONALISED BANKS",
       "members": [
         "SHRI RITABRATA BANERJEE"
@@ -221,6 +226,7 @@
       "answer_type": "oral",
       "number": "186",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "PROCUREMENT AND STORAGE OF FOOD GRAINS",
       "members": [
         "SHRI NEERAJ SHEKHAR"
@@ -264,6 +270,7 @@
       "answer_type": "written",
       "number": "187",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "RESOLUTION OF TAX LITIGATIONS",
       "members": [
         "ShriVivek K. Tankha"
@@ -304,6 +311,7 @@
       "answer_type": "written",
       "number": "188",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "MATERNAL HEALTHCARE",
       "members": [
         "DR. K. LAXMAN"
@@ -340,6 +348,7 @@
       "answer_type": "written",
       "number": "189",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "“ICD-11 update on traditional medicine”",
       "members": [
         "Dr. Kalpana Saini"
@@ -375,6 +384,7 @@
       "answer_type": "written",
       "number": "190",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Cooperative Agriculture and Rural Development Banks",
       "members": [
         "Dr. Dinesh Sharma"
@@ -411,6 +421,7 @@
       "answer_type": "written",
       "number": "191",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "TESTING FOR TOXIC ELEMENTS IN PDS FOOD GRAINS",
       "members": [
         "SHRI SANJAY RAUT"
@@ -452,6 +463,7 @@
       "answer_type": "written",
       "number": "192",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Bank Sakhi Yojana",
       "members": [
         "Smt. Geeta alias Chandraprabha"
@@ -488,6 +500,7 @@
       "answer_type": "written",
       "number": "193",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "‘DIFFICULTIES FACED BY TAX PAYERS IN GOA’",
       "members": [
         "SHRI SADANAND MHALU SHET TANAVADE"
@@ -528,6 +541,7 @@
       "answer_type": "written",
       "number": "194",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "NURSING COLLEGES IN THE COUNTRY",
       "members": [
         "SHRI NIRANJAN BISHI"
@@ -564,6 +578,7 @@
       "answer_type": "written",
       "number": "195",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "DEVELOPMENT OF E-MAAP",
       "members": [
         "SHRI SUJEET KUMAR"
@@ -599,6 +614,7 @@
       "answer_type": "written",
       "number": "1921",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "Bridging the gap between traditional Ayurveda and modern medicine",
       "members": [
         "Smt. Dharmshila Gupta",
@@ -658,6 +674,7 @@
       "answer_type": "written",
       "number": "1922",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "“NATIONAL DHANWANTARI AYURVEDA AWARDS”",
       "members": [
         "SMT MAYA NAROLIYA",
@@ -706,6 +723,7 @@
       "answer_type": "written",
       "number": "1923",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "AYUSH institutes in Maharashtra",
       "members": [
         "Shri Chandrakant Handore"
@@ -742,6 +760,7 @@
       "answer_type": "written",
       "number": "1924",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "Status of AYUSH institutes in the country",
       "members": [
         "Shri Yerram Venkata Subba Reddy"
@@ -778,6 +797,7 @@
       "answer_type": "written",
       "number": "1925",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "International recognition of Ayurvedic practices",
       "members": [
         "Shri Sandeep Kumar Pathak"
@@ -814,6 +834,7 @@
       "answer_type": "written",
       "number": "1926",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "Ayush Health and wellness Centre in Tamil Nadu",
       "members": [
         "Shri P. Wilson"
@@ -850,6 +871,7 @@
       "answer_type": "written",
       "number": "1927",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "MoU between India and Indonesia in the field of traditional medicine",
       "members": [
         "Dr. Sikander Kumar",
@@ -890,6 +912,7 @@
       "answer_type": "written",
       "number": "1928",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "Ayush infrastructure in Punjab",
       "members": [
         "Shri Vikramjit Singh Sahney"
@@ -926,6 +949,7 @@
       "answer_type": "written",
       "number": "1929",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "Establishment of AYUSH hospitals in Bihar under NAM",
       "members": [
         "Shri Upendra Kushwaha"
@@ -962,6 +986,7 @@
       "answer_type": "written",
       "number": "1930",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "Training and capacity building for AYUSH practitioners in Odisha",
       "members": [
         "Shri Debashish Samantaray"
@@ -998,6 +1023,7 @@
       "answer_type": "written",
       "number": "1931",
       "ministry": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
+      "ministry_index": "AYURVEDA, YOGA AND NATUROPATHY, UNANI, SIDDHA AND HOMOEOPATHY",
       "subject": "“Preservation of traditional knowledge and practices”",
       "members": [
         "Shri Ayodhya Rami Reddy Alla"
@@ -1034,6 +1060,7 @@
       "answer_type": "written",
       "number": "1932",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "TRAINING PROGRAMME IN CHEMICAL AND PETROCHEMICAL SECTOR",
       "members": [
         "SMT. DHARMSHILA GUPTA",
@@ -1077,6 +1104,7 @@
       "answer_type": "written",
       "number": "1933",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "Efficiency of Nano Urea",
       "members": [
         "DR. V. SIVADASAN"
@@ -1112,6 +1140,7 @@
       "answer_type": "written",
       "number": "1934",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "Affordable fertilizers for farmers",
       "members": [
         "SHRI NIRAJAN BISHI",
@@ -1152,6 +1181,7 @@
       "answer_type": "written",
       "number": "1935",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "Malpractices in Jan Aushadhi Kendras",
       "members": [
         "Dr. Fauzia Khan"
@@ -1188,6 +1218,7 @@
       "answer_type": "written",
       "number": "1936",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "Promotion of domestic production of APIs and fertilizers",
       "members": [
         "Smt. Kiran Choudhry",
@@ -1236,6 +1267,7 @@
       "answer_type": "written",
       "number": "1937",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "Public procurement of chemical and fertilizer under Make in India Programme",
       "members": [
         "SHRI SANDOSH KUMAR P"
@@ -1272,6 +1304,7 @@
       "answer_type": "written",
       "number": "1938",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "Increase in the cost of imported fertilizers",
       "members": [
         "SHRI NEERAJ DANGI"
@@ -1308,6 +1341,7 @@
       "answer_type": "written",
       "number": "1939",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "Fertilizer Shortage in Punjab",
       "members": [
         "SHRI HARBHAJAN SINGH"
@@ -1344,6 +1378,7 @@
       "answer_type": "written",
       "number": "1940",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "New Jan Aushadhi Kendras proposed across the country",
       "members": [
         "Shri Rajendra Gehlot"
@@ -1380,6 +1415,7 @@
       "answer_type": "written",
       "number": "1941",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "Generic medicines available in JAKs in Tamil Nadu",
       "members": [
         "Shri R. Dharmar"
@@ -1416,6 +1452,7 @@
       "answer_type": "written",
       "number": "1942",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "Fossil fuel dependency in fertiliser production in Telangana",
       "members": [
         "SHRI RAVI CHANDRA VADDIRAJU"
@@ -1451,6 +1488,7 @@
       "answer_type": "written",
       "number": "1943",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "Affordable and accessible medicines",
       "members": [
         "Shri Jose K. Mani"
@@ -1487,6 +1525,7 @@
       "answer_type": "written",
       "number": "1944",
       "ministry": "CHEMICALS AND FERTILIZERS",
+      "ministry_index": "CHEMICALS AND FERTILIZERS",
       "subject": "Assessment of the Quantum of Fertilizer Needed by Each State in the Country",
       "members": [
         "DR. KANIMOZHI NVN SOMU"
@@ -1523,6 +1562,7 @@
       "answer_type": "written",
       "number": "1945",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "QUALITY OF FOOD UNDER PDS",
       "members": [
         "SHRI G.C. CHANDRASHEKHAR"
@@ -1563,6 +1603,7 @@
       "answer_type": "written",
       "number": "1946",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "STORAGE CAPACITY FOR FOODGRAINS",
       "members": [
         "SHRI PARIMAL NATHWANI"
@@ -1603,6 +1644,7 @@
       "answer_type": "written",
       "number": "1947",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "USE OF PALM OIL IN FOOD PRODUCTS",
       "members": [
         "DR. DHARMASTHALA VEERENDRA HEGGADE"
@@ -1639,6 +1681,7 @@
       "answer_type": "written",
       "number": "1948",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "ONE NATION ONE RATION CARD (ONORC) SCHEME",
       "members": [
         "SHRI MITHLESH KUMAR"
@@ -1680,6 +1723,7 @@
       "answer_type": "written",
       "number": "1949",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "ANTYOD AYA ANNA YOJANA",
       "members": [
         "SHRI NIRANJAN BISHI",
@@ -1724,6 +1768,7 @@
       "answer_type": "written",
       "number": "1950",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "PROCUREMENT FROM FARMERS",
       "members": [
         "DR. K. LAXMAN"
@@ -1764,6 +1809,7 @@
       "answer_type": "written",
       "number": "1951",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "NATIONAL CONSUMER HELPLINE",
       "members": [
         "SHRI DHANANJAY BHIMRAO MAHADIK"
@@ -1800,6 +1846,7 @@
       "answer_type": "written",
       "number": "1952",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "PROCUREMENT OF WHEAT AND PAYMENTS AT MSP",
       "members": [
         "SMT. KIRAN CHOUDHRY",
@@ -1864,6 +1911,7 @@
       "answer_type": "written",
       "number": "1953",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "SUCCESS OF NCH",
       "members": [
         "SHRI SANJAY SINGH",
@@ -1903,6 +1951,7 @@
       "answer_type": "written",
       "number": "1954",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "IMPLEMENTATION OF THE SCAN PORTAL",
       "members": [
         "DR. SYED NASEER HUSSAIN"
@@ -1943,6 +1992,7 @@
       "answer_type": "written",
       "number": "1955",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "PUBLIC DISTRIBUTION SYSTEM",
       "members": [
         "DR. ASHOK KUMAR MITTAL"
@@ -1983,6 +2033,7 @@
       "answer_type": "written",
       "number": "1956",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "BHARAT DAL UTPADAN SWAVALAMBAN ABHIYAN",
       "members": [
         "SHRI DORJEE TSHERING LEPCHA"
@@ -2018,6 +2069,7 @@
       "answer_type": "written",
       "number": "1957",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "HIGH FOOD INFLATION AND HOARDING",
       "members": [
         "SHRI DEREK O' BRIEN"
@@ -2054,6 +2106,7 @@
       "answer_type": "written",
       "number": "1958",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "CONSUMER GRIEVANCE REDRESSAL AND AWARENESS INITIATIVES",
       "members": [
         "SHRI SUJEET KUMAR"
@@ -2090,6 +2143,7 @@
       "answer_type": "written",
       "number": "1959",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "RELEASE OF RDF FUND TO PUNJAB",
       "members": [
         "SHRIRAGHAV CHADHA"
@@ -2130,6 +2184,7 @@
       "answer_type": "written",
       "number": "1960",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "CONSTRUCTION OF MORE FCI GODOWNS FOR STORAGE OF FOODGRAINS",
       "members": [
         "SHRI MUKUL BALKRISHNA WASNIK"
@@ -2171,6 +2226,7 @@
       "answer_type": "written",
       "number": "1961",
       "ministry": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
+      "ministry_index": "CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION",
       "subject": "INCLUSION OF MORE ITEMS IN PDS",
       "members": [
         "SMT. PHULO DEVI NETAM"
@@ -2211,6 +2267,7 @@
       "answer_type": "written",
       "number": "1962",
       "ministry": "CORPORATE AFFAIRS",
+      "ministry_index": "CORPORATE AFFAIRS",
       "subject": "REAL ESTATE CASES WITH NCLT",
       "members": [
         "DR. LAXMIKANT BAJPAYEE"
@@ -2247,6 +2304,7 @@
       "answer_type": "written",
       "number": "1963",
       "ministry": "CORPORATE AFFAIRS",
+      "ministry_index": "CORPORATE AFFAIRS",
       "subject": "YOUTH REGISTERED UNDER PMIS IN MADHYA PRADESH",
       "members": [
         "Smt. Maya Naroliya"
@@ -2283,6 +2341,7 @@
       "answer_type": "written",
       "number": "1964",
       "ministry": "CORPORATE AFFAIRS",
+      "ministry_index": "CORPORATE AFFAIRS",
       "subject": "DELAY IN INSOLVENCY RESOLUTION PROCESS UNDER THE IBC",
       "members": [
         "SHRI S NIRANJAN REDDY"
@@ -2319,6 +2378,7 @@
       "answer_type": "written",
       "number": "1965",
       "ministry": "CORPORATE AFFAIRS",
+      "ministry_index": "CORPORATE AFFAIRS",
       "subject": "MNCs IN INDIA",
       "members": [
         "SHRI SANDOSH KUMAR P"
@@ -2355,6 +2415,7 @@
       "answer_type": "written",
       "number": "1966",
       "ministry": "CORPORATE AFFAIRS",
+      "ministry_index": "CORPORATE AFFAIRS",
       "subject": "CSR EXPENDITURE BY COMPANIES IN THE COUNTRY",
       "members": [
         "SHRI SATNAM SINGH SANDHU"
@@ -2391,6 +2452,7 @@
       "answer_type": "written",
       "number": "1967",
       "ministry": "CORPORATE AFFAIRS",
+      "ministry_index": "CORPORATE AFFAIRS",
       "subject": "ACTIVITIES UNDER CSR",
       "members": [
         "SHRI NARAIN DASS GUPTA"
@@ -2427,6 +2489,7 @@
       "answer_type": "written",
       "number": "1968",
       "ministry": "CORPORATE AFFAIRS",
+      "ministry_index": "CORPORATE AFFAIRS",
       "subject": "E-ADJUDICATION AND E-CONSULTATION PLATFORM",
       "members": [
         "SHRI BRIJ LAL"
@@ -2463,6 +2526,7 @@
       "answer_type": "written",
       "number": "1969",
       "ministry": "CORPORATE AFFAIRS",
+      "ministry_index": "CORPORATE AFFAIRS",
       "subject": "FUNDS RECEIVED UNDER CSR IN TELANGANA",
       "members": [
         "Shri Anil Kumar Yadav Mandadi"
@@ -2499,6 +2563,7 @@
       "answer_type": "written",
       "number": "1970",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Failure in achieving $5 trillion economy target",
       "members": [
         "SHRI RAMJI LAL SUMAN"
@@ -2534,6 +2599,7 @@
       "answer_type": "written",
       "number": "1971",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Steps taken to make India 3rd largest economy",
       "members": [
         "Shri Ramji Lal Suman"
@@ -2569,6 +2635,7 @@
       "answer_type": "written",
       "number": "1972",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "CREDIT CARD SPENDING IN THE COUNTRY",
       "members": [
         "SHRI PARIMAL NATHWANI"
@@ -2605,6 +2672,7 @@
       "answer_type": "written",
       "number": "1973",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Debt of Union Government",
       "members": [
         "Dr. V. Sivadasan"
@@ -2640,6 +2708,7 @@
       "answer_type": "written",
       "number": "1974",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "UNSOUND BUSINESS PRACTICES BY NBFCs",
       "members": [
         "SHRI PRAMOD TIWARI"
@@ -2676,6 +2745,7 @@
       "answer_type": "written",
       "number": "1975",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "BIMA SAKHI YOJANA",
       "members": [
         "Shri Baburam Nishad",
@@ -2728,6 +2798,7 @@
       "answer_type": "written",
       "number": "1976",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Guidelines on transfers in PSBs",
       "members": [
         "SHRI BABURAM NISHAD"
@@ -2763,6 +2834,7 @@
       "answer_type": "written",
       "number": "1977",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Objectives of NABFID",
       "members": [
         "Shri Kesridevsinh Jhala"
@@ -2798,6 +2870,7 @@
       "answer_type": "written",
       "number": "1978",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Creation of additional senior level posts in PSBs",
       "members": [
         "SHRI IRANNA KADADI",
@@ -2838,6 +2911,7 @@
       "answer_type": "written",
       "number": "1979",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Increasing deposit insurance limit for public",
       "members": [
         "Shri Vaiko"
@@ -2874,6 +2948,7 @@
       "answer_type": "written",
       "number": "1980",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Relatively lower per capita income of India",
       "members": [
         "Dr. Fauzia Khan"
@@ -2910,6 +2985,7 @@
       "answer_type": "written",
       "number": "1981",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "REVISION OF TAX LIMIT FOR PREVENTIVE HEALTH CHECK-UPS",
       "members": [
         "SHRI MOHAMMED NADIMUL HAQUE"
@@ -2946,6 +3022,7 @@
       "answer_type": "written",
       "number": "1982",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "EASE OF COMPLIANCE UNDER GST",
       "members": [
         "DR. SUDHANSHU TRIVEDI"
@@ -2981,6 +3058,7 @@
       "answer_type": "written",
       "number": "1983",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "SNA SPARSH",
       "members": [
         "DR. SUDHANSHU TRIVEDI",
@@ -3025,6 +3103,7 @@
       "answer_type": "written",
       "number": "1984",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Tax Devolution to States",
       "members": [
         "Dr. John Brittas"
@@ -3061,6 +3140,7 @@
       "answer_type": "written",
       "number": "1985",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Unpaid Grants to Kerala",
       "members": [
         "Dr. John Brittas"
@@ -3097,6 +3177,7 @@
       "answer_type": "written",
       "number": "1986",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Workload of LIC Employees",
       "members": [
         "DR. AJEET MADHAVRAO GOPCHADE"
@@ -3133,6 +3214,7 @@
       "answer_type": "written",
       "number": "1987",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "ATAL PENSION YOJANA",
       "members": [
         "Shri Narayana Koragappa"
@@ -3169,6 +3251,7 @@
       "answer_type": "written",
       "number": "1988",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Financial Action Task Force",
       "members": [
         "Shri Narayana Koragappa"
@@ -3204,6 +3287,7 @@
       "answer_type": "written",
       "number": "1989",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Steps taken to control inflation",
       "members": [
         "SHRI RAJEEV SHUKLA"
@@ -3239,6 +3323,7 @@
       "answer_type": "written",
       "number": "1990",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "DIGITAL FINANCIAL FRAUD PREVENTION AND REGULATORY MEASURES",
       "members": [
         "SHRI SANT BALBIR SINGH"
@@ -3275,6 +3360,7 @@
       "answer_type": "written",
       "number": "1991",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "DIGITAL FINANCIAL FRAUD",
       "members": [
         "SHRI SANT BALBIR SINGH"
@@ -3311,6 +3397,7 @@
       "answer_type": "written",
       "number": "1992",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "MUTUAL CREDIT GUARANTEE SCHEME FOR MSMEs",
       "members": [
         "SHRI SADANAND MHALU SHET TANAVADE"
@@ -3347,6 +3434,7 @@
       "answer_type": "written",
       "number": "1993",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Measures to Strengthen Enrolment in Financial Inclusion Schemes Across States",
       "members": [
         "Shri Sadanand Mhalu Shet Tanavade"
@@ -3383,6 +3471,7 @@
       "answer_type": "written",
       "number": "1994",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "RECOVERY OF BLACK MONEY",
       "members": [
         "Ms. Sushmita Dev"
@@ -3418,6 +3507,7 @@
       "answer_type": "written",
       "number": "1995",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Economic fugitives",
       "members": [
         "Ms. Sushmita Dev"
@@ -3453,6 +3543,7 @@
       "answer_type": "written",
       "number": "1996",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Devolution of taxes to States",
       "members": [
         "Shri Tiruchi Siva"
@@ -3489,6 +3580,7 @@
       "answer_type": "written",
       "number": "1997",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "SIMPLIFYING GST STRUCTURE",
       "members": [
         "SHRI K.R.N. RAJESHKUMAR"
@@ -3524,6 +3616,7 @@
       "answer_type": "written",
       "number": "1998",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Viksit Bharat by 2047",
       "members": [
         "Smt. Sangeeta Yadav"
@@ -3559,6 +3652,7 @@
       "answer_type": "written",
       "number": "1999",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Increasing the deposit insurance limit",
       "members": [
         "Shri Sanjay Raut"
@@ -3595,6 +3689,7 @@
       "answer_type": "written",
       "number": "2000",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Value of Green Bonds",
       "members": [
         "Shri Sanjeev Arora"
@@ -3630,6 +3725,7 @@
       "answer_type": "written",
       "number": "2001",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Penalty charges for minimum balance in banks",
       "members": [
         "Shri Digvijaya Singh"
@@ -3666,6 +3762,7 @@
       "answer_type": "written",
       "number": "2002",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "MOOWR Scheme",
       "members": [
         "DR. ANIL SUKHDEORAO BONDE",
@@ -3710,6 +3807,7 @@
       "answer_type": "written",
       "number": "2003",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "WITHDRAWAL OF GST ON LIFE AND HEALTH INSURANCES",
       "members": [
         "SHRI RITABRATA BANERJEE"
@@ -3745,6 +3843,7 @@
       "answer_type": "written",
       "number": "2004",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "GST implementation in Odisha",
       "members": [
         "SHRI MANAS RANJAN MANGARA"
@@ -3781,6 +3880,7 @@
       "answer_type": "written",
       "number": "2005",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Ekal Anubandh",
       "members": [
         "Dr. Parmar Jashvantsinh Salamsinh",
@@ -3825,6 +3925,7 @@
       "answer_type": "written",
       "number": "2006",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "NPS VATSALYA SCHEME",
       "members": [
         "Shri Madan Rathore"
@@ -3861,6 +3962,7 @@
       "answer_type": "written",
       "number": "2007",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Cases registered by ED",
       "members": [
         "Shri A. A. Rahim"
@@ -3897,6 +3999,7 @@
       "answer_type": "written",
       "number": "2008",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Disinvestment of PSBs",
       "members": [
         "Shri R. Girirajan"
@@ -3933,6 +4036,7 @@
       "answer_type": "written",
       "number": "2009",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Merger of DA/DR with basic pay/pension",
       "members": [
         "JAVED ALI KHAN"
@@ -3971,6 +4075,7 @@
       "answer_type": "written",
       "number": "2010",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Development of the Jan Samarth Portal",
       "members": [
         "Shri Akhilesh Prasad Singh"
@@ -4007,6 +4112,7 @@
       "answer_type": "written",
       "number": "2011",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "STOCK TRADING FRAUDS",
       "members": [
         "Shri Randeep Singh Surjewala"
@@ -4043,6 +4149,7 @@
       "answer_type": "written",
       "number": "2012",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "Short term loans through KCC",
       "members": [
         "Smt. Darshana Singh"
@@ -4079,6 +4186,7 @@
       "answer_type": "written",
       "number": "2013",
       "ministry": "FINANCE",
+      "ministry_index": "FINANCE",
       "subject": "The 3rd India – UK Financial Markets Dialogue",
       "members": [
         "Shri Naresh Bansal"
@@ -4115,6 +4223,7 @@
       "answer_type": "written",
       "number": "2014",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "FREE DIAGNOSTICS SERVICE UNDER NHM",
       "members": [
         "SHRI G.C. CHANDRASHEKHAR"
@@ -4151,6 +4260,7 @@
       "answer_type": "written",
       "number": "2015",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "MEASURES TO CONTROL FUTURE PANDEMICS IN UTTAR PRADESH",
       "members": [
         "DR. LAXMIKANT BAJPAYEE"
@@ -4187,6 +4297,7 @@
       "answer_type": "written",
       "number": "2016",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "EXPANSION OF NATIONAL SURVEILLANCE PROGRAMMES FOR PESTICIDE RESIDUE TESTING",
       "members": [
         "SHRI RAMBHAI HARJIBHAI MOKARIYA",
@@ -4227,6 +4338,7 @@
       "answer_type": "written",
       "number": "2017",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "ESTABLISHMENT OF AIIMS IN TRIPURA",
       "members": [
         "SHRI RAJIB BHATTACHARJEE"
@@ -4263,6 +4375,7 @@
       "answer_type": "written",
       "number": "2018",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "INCREASE IN GNM AND ANM COLLEGES",
       "members": [
         "DR. DHARMASTHALA VEERENDRA HEGGADE"
@@ -4299,6 +4412,7 @@
       "answer_type": "written",
       "number": "2019",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "USE OF TOBACCO BY CHILDREN",
       "members": [
         "SHRI BHUBANESWAR KALITA"
@@ -4335,6 +4449,7 @@
       "answer_type": "written",
       "number": "2020",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "AIIMS IN NORTH BENGAL",
       "members": [
         "SHRI PRAKASH CHIK BARAIK"
@@ -4371,6 +4486,7 @@
       "answer_type": "written",
       "number": "2021",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "SHORTAGE OF ESSENTIAL FACILITIES TO PATIENTS IN HOSPITALS OF\nJHARKHAND",
       "members": [
         "SHRI ADITYA PRASAD"
@@ -4407,6 +4523,7 @@
       "answer_type": "written",
       "number": "2022",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "FINANCIAL ASSISTANCE AND AVAILABILITY OF ESSENTIAL MEDICINES IN\nGOVERNMENT HOSPITALS OF JHARKHAND",
       "members": [
         "SHRI ADITYA PRASAD"
@@ -4447,6 +4564,7 @@
       "answer_type": "written",
       "number": "2023",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "AVAILABILITY OF INFRASTRUCTURE AND RESOURCES FOR CANCER TREATMENT",
       "members": [
         "DR. MEDHA VISHRAM KULKARNI",
@@ -4487,6 +4605,7 @@
       "answer_type": "written",
       "number": "2024",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "RISING NUMBER OF CANCER CASES IN KARNATAKA",
       "members": [
         "SHRI IRANNA KADADI"
@@ -4523,6 +4642,7 @@
       "answer_type": "written",
       "number": "2025",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "IMPLEMENTATION OF NHM IN TELANGANA",
       "members": [
         "SHRI K.R. SURESH REDDY"
@@ -4559,6 +4679,7 @@
       "answer_type": "written",
       "number": "2026",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "ELIMINATION OF TRACHOMA IN THE COUNTRY",
       "members": [
         "DR. K. LAXMAN"
@@ -4595,6 +4716,7 @@
       "answer_type": "written",
       "number": "2027",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "BUDGETARY ALLOCATION TO STATES UNDER NHM",
       "members": [
         "SMT. RAJANI ASHOKRAO PATIL"
@@ -4631,6 +4753,7 @@
       "answer_type": "written",
       "number": "2028",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "VACANCIES IN AUTONOMOUS BOARDS OF NATIONAL MEDICAL COMMISSION",
       "members": [
         "SHRI A.D. SINGH"
@@ -4667,6 +4790,7 @@
       "answer_type": "written",
       "number": "2029",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "DIRECTIVE OF MAHARASHTRA FOOD & DRUGS ADMINISTRATION (FDA)",
       "members": [
         "SHRI MOHAMMED NADIMUL HAQUE"
@@ -4703,6 +4827,7 @@
       "answer_type": "written",
       "number": "2030",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "CENTRALISATION OF APPROVALS FOR NEW ANTIBIOTICS",
       "members": [
         "SHRI S NIRANJAN REDDY"
@@ -4739,6 +4864,7 @@
       "answer_type": "written",
       "number": "2031",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "PROHIBITING THE USE OF ARTIFICIAL COLORS IN FOOD TO PROTECT\nPUBLIC HEALTH",
       "members": [
         "DR. AJEET MADHAVRAO GOPCHADE"
@@ -4775,6 +4901,7 @@
       "answer_type": "written",
       "number": "2032",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "STEPS TAKEN TO PREVENT FOOD ADULTERATION",
       "members": [
         "SHRI SUBHASH BARALA",
@@ -4815,6 +4942,7 @@
       "answer_type": "written",
       "number": "2033",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "PERFORMANCE OF DISTRICT HOSPITALS IN THE COUNTRY",
       "members": [
         "SHRI RAJEEV SHUKLA",
@@ -4855,6 +4983,7 @@
       "answer_type": "written",
       "number": "2034",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "CHILD AND MATERNAL HEALTH",
       "members": [
         "SHRI HARBHAJAN SINGH"
@@ -4891,6 +5020,7 @@
       "answer_type": "written",
       "number": "2035",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "IMPLEMENTATION AND MONITORING OF AYUSHMAN BHARAT",
       "members": [
         "SHRI MALLIKARJUN KHARGE"
@@ -4927,6 +5057,7 @@
       "answer_type": "written",
       "number": "2036",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "CHALLENGES IN THE IMPLEMENTATION OF eSANJEEVANI",
       "members": [
         "SHRI MALLIKARJUN KHARGE"
@@ -4963,6 +5094,7 @@
       "answer_type": "written",
       "number": "2037",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "UPGRADATION OF GOVT. HOSPITAL INFRASTRUCTURE IN THE COUNTRY",
       "members": [
         "SHRI K.R.N. RAJESHKUMAR"
@@ -4999,6 +5131,7 @@
       "answer_type": "written",
       "number": "2038",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "CHEMICALS LINKED TO BREAST CANCER",
       "members": [
         "SHRI YERRAM VENKATA SUBBA REDDY"
@@ -5035,6 +5168,7 @@
       "answer_type": "written",
       "number": "2039",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "FERTILITY RATE IN THE COUNTRY",
       "members": [
         "SMT. SAGARIKA GHOSE"
@@ -5071,6 +5205,7 @@
       "answer_type": "written",
       "number": "2040",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "GUILLAIN-BARRé SYNDROME (GBS) OUTBREAK",
       "members": [
         "SHRI BABUBHAI JESANGBHAI DESAI"
@@ -5107,6 +5242,7 @@
       "answer_type": "written",
       "number": "2041",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "PENDING DUES UNDER AB-PMJAY SCHEME",
       "members": [
         "SMT. PRIYANKA CHATURVEDI"
@@ -5143,6 +5279,7 @@
       "answer_type": "written",
       "number": "2042",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "SHORTAGE OF MEDICAL PROFESSIONALS",
       "members": [
         "SMT. SUNETRA AJIT PAWAR"
@@ -5179,6 +5316,7 @@
       "answer_type": "written",
       "number": "2043",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "EFFECT OF COVID-19 LOCKDOWN ON MENTAL HEALTH",
       "members": [
         "SHRI SAKET GOKHALE"
@@ -5215,6 +5353,7 @@
       "answer_type": "written",
       "number": "2044",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "ENHANCEMENT OF HONORARIUM AND INCENTIVES FOR ASHA WORKERS",
       "members": [
         "SMT JEBI MATHER HISHAM"
@@ -5251,6 +5390,7 @@
       "answer_type": "written",
       "number": "2045",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "DEATHS DUE TO HEPATITIS-B IN THE COUNTRY",
       "members": [
         "DR. M. THAMBIDURAI"
@@ -5287,6 +5427,7 @@
       "answer_type": "written",
       "number": "2046",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "KALA AZAR DISEASE IN THE COUNTRY",
       "members": [
         "SMT. GEETA ALIAS CHANDRAPRABHA"
@@ -5323,6 +5464,7 @@
       "answer_type": "written",
       "number": "2047",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "REGULATION IN USE OF PALM OIL",
       "members": [
         "MS. SWATI MALIWAL"
@@ -5359,6 +5501,7 @@
       "answer_type": "written",
       "number": "2048",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "CERVICAL CANCER AWARENESS AND TREATMENT GOALS",
       "members": [
         "SHRI GOLLA BABURAO"
@@ -5395,6 +5538,7 @@
       "answer_type": "written",
       "number": "2049",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "REGULATORY BODY FOR PHYSIOTHERAPY STUDIES/SERVICE",
       "members": [
         "DR. BHIM SINGH"
@@ -5431,6 +5575,7 @@
       "answer_type": "written",
       "number": "2050",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "EXPANSION OF MENTAL HEALTH COVERAGE UNDER CGHS",
       "members": [
         "SHRI MANOJ KUMAR JHA"
@@ -5467,6 +5612,7 @@
       "answer_type": "written",
       "number": "2051",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "TB - MUKT BHARAT ABHIYAN",
       "members": [
         "SHRI NARHARI AMIN",
@@ -5523,6 +5669,7 @@
       "answer_type": "written",
       "number": "2052",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "LEPROSY PATIENTS IN DIFFERENT STATES",
       "members": [
         "DR. RADHA MOHAN DAS AGRAWAL"
@@ -5559,6 +5706,7 @@
       "answer_type": "written",
       "number": "2053",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "STRATEGIES TO ACHIEVE UNIVERSAL HEALTH COVERAGE IN THE COUNTRY",
       "members": [
         "SMT RENUKA CHOWDHURY"
@@ -5595,6 +5743,7 @@
       "answer_type": "written",
       "number": "2054",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "HEALTH EXPENDITURE OF GDP",
       "members": [
         "SHRI SANJAY YADAV"
@@ -5631,6 +5780,7 @@
       "answer_type": "written",
       "number": "2055",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "RENAMING OF HEALTH AND WELLNESS CENTRES AS SUSWASTHYA KENDRAS IN WEST BENGAL",
       "members": [
         "SHRI SAMIK BHATTACHARYA"
@@ -5667,6 +5817,7 @@
       "answer_type": "written",
       "number": "2056",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "PGI MEDICAL SATELLITE CENTRE",
       "members": [
         "MS. INDU BALA GOSWAMI"
@@ -5703,6 +5854,7 @@
       "answer_type": "written",
       "number": "2057",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "WOMEN BENEFICIARIES UNDER AB-PMJAY",
       "members": [
         "SMT. SULATA DEO",
@@ -5743,6 +5895,7 @@
       "answer_type": "written",
       "number": "2058",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "IMPROVEMENT IN MATERNAL AND CHILD HEALTH INDICATORS UNDER\nNHM",
       "members": [
         "SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
@@ -5779,6 +5932,7 @@
       "answer_type": "written",
       "number": "2059",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "IMPACT OF CYCLONE FENGAL ON PUBLIC HEALTH INFRASTRUCTURE",
       "members": [
         "SHRI M. MOHAMED ABDULLA"
@@ -5815,6 +5969,7 @@
       "answer_type": "written",
       "number": "2060",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "DENIAL OF HEALTH BENEFITS UNDER AB-PMJAY",
       "members": [
         "SHRI LAHAR SINGH SIROYA"
@@ -5851,6 +6006,7 @@
       "answer_type": "written",
       "number": "2061",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "DENIAL OF CGHS PENSIONERS AGED 60 YEARS AND ABOVE TO TAKE DIRECT CONSULTATION FROM EMPANELLED HOSPITALS",
       "members": [
         "SHRI NEERAJ SHEKHAR"
@@ -5887,6 +6043,7 @@
       "answer_type": "written",
       "number": "2062",
       "ministry": "HEALTH AND FAMILY WELFARE",
+      "ministry_index": "HEALTH AND FAMILY WELFARE",
       "subject": "DEATH DUE TO COMMUNICABLE DISEASES",
       "members": [
         "SHRI C. VE. SHANMUGAM"
@@ -5923,6 +6080,7 @@
       "answer_type": "written",
       "number": "2063",
       "ministry": "NEW AND RENEWABLE ENERGY",
+      "ministry_index": "NEW AND RENEWABLE ENERGY",
       "subject": "PRODUCTION OF BIO-CNG",
       "members": [
         "DR. MEDHA VISHRAM KULKARNI"
@@ -5959,6 +6117,7 @@
       "answer_type": "written",
       "number": "2064",
       "ministry": "NEW AND RENEWABLE ENERGY",
+      "ministry_index": "NEW AND RENEWABLE ENERGY",
       "subject": "ACHIEVEMENT OF TARGETS UNDER PM-KUSUM",
       "members": [
         "SMT. RAJANI ASHOKRAO PATIL",
@@ -5999,6 +6158,7 @@
       "answer_type": "written",
       "number": "2065",
       "ministry": "NEW AND RENEWABLE ENERGY",
+      "ministry_index": "NEW AND RENEWABLE ENERGY",
       "subject": "GENERATING ENERGY FROM BLUE RENEWABLE SOURCES SUCH AS TIDES, WAVES, CURRENTS ETC.",
       "members": [
         "SHRI A. D. SINGH"
@@ -6034,7 +6194,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "2066",
-      "ministry": "POWER",
+      "ministry": "NEW AND RENEWABLE ENERGY",
+      "ministry_index": "POWER",
       "subject": "NATIONAL BIOMASS PROGRAM (NBP) PHASE-1",
       "members": [
         "SHRI SANJAY SINGH"
@@ -6071,6 +6232,7 @@
       "answer_type": "written",
       "number": "2067",
       "ministry": "NEW AND RENEWABLE ENERGY",
+      "ministry_index": "NEW AND RENEWABLE ENERGY",
       "subject": "OBJECTIVE OF FREE SOLAR PANEL SCHEME",
       "members": [
         "SHRI NEERAJ DANGI"
@@ -6107,6 +6269,7 @@
       "answer_type": "written",
       "number": "2068",
       "ministry": "NEW AND RENEWABLE ENERGY",
+      "ministry_index": "NEW AND RENEWABLE ENERGY",
       "subject": "SUPPORT FOR DOMESTIC PRODUCTION AND UTILISATION OF SOLAR\nPOWER IN ODISHA",
       "members": [
         "DR. SASMIT PATRA"
@@ -6143,6 +6306,7 @@
       "answer_type": "written",
       "number": "2069",
       "ministry": "NEW AND RENEWABLE ENERGY",
+      "ministry_index": "NEW AND RENEWABLE ENERGY",
       "subject": "HIGH COST OF SOLAR ENERGY PRODUCING EQUIPMENT",
       "members": [
         "SHRI ASHOKRAO SHANKARRAO CHAVAN"
@@ -6179,6 +6343,7 @@
       "answer_type": "written",
       "number": "2070",
       "ministry": "NEW AND RENEWABLE ENERGY",
+      "ministry_index": "NEW AND RENEWABLE ENERGY",
       "subject": "CAPITAL SUBSIDY PLAN FOR SOLAR WAFER AND INGOT MANUFACTURING",
       "members": [
         "SHRI DHAIRYASHIL MOHAN PATIL",
@@ -6222,7 +6387,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "2071",
-      "ministry": "POWER",
+      "ministry": "NEW AND RENEWABLE ENERGY",
+      "ministry_index": "POWER",
       "subject": "STEPS TO SCALE UP WAVE ENERGY PROJECTS",
       "members": [
         "SHRI JAGGESH"
@@ -6259,6 +6425,7 @@
       "answer_type": "written",
       "number": "2072",
       "ministry": "NEW AND RENEWABLE ENERGY",
+      "ministry_index": "NEW AND RENEWABLE ENERGY",
       "subject": "NATIONAL BIO-ENERGY PROGRAMME FOR THE DEVELOPMENT OF BIOENERGY SECTOR",
       "members": [
         "SHRI DEEPAK PRAKASH",
@@ -6323,6 +6490,7 @@
       "answer_type": "written",
       "number": "2073",
       "ministry": "POWER",
+      "ministry_index": "POWER",
       "subject": "FINANCING FOR RENEWABLE ENERGY PROJECTS",
       "members": [
         "DR. SUMER SINGH SOLANKI"
@@ -6358,7 +6526,8 @@
       "kind": "unstarred",
       "answer_type": "written",
       "number": "2074",
-      "ministry": "POWER",
+      "ministry": "NEW AND RENEWABLE ENERGY",
+      "ministry_index": "POWER",
       "subject": "GREEN HYDROGEN MISSION",
       "members": [
         "SHRI SANJAY SETH"
@@ -6395,6 +6564,7 @@
       "answer_type": "written",
       "number": "2075",
       "ministry": "PORTS, SHIPPING AND WATERWAYS",
+      "ministry_index": "PORTS, SHIPPING AND WATERWAYS",
       "subject": "IMPACT OF LONGER SHIPPING ROUTES ON INDIAN EXPORTS",
       "members": [
         "SHRI K.R. SURESH REDDY"
@@ -6430,6 +6600,7 @@
       "answer_type": "written",
       "number": "2076",
       "ministry": "PORTS, SHIPPING AND WATERWAYS",
+      "ministry_index": "PORTS, SHIPPING AND WATERWAYS",
       "subject": "IPRCL TO ENHANCE VESSEL TRANSPORT",
       "members": [
         "SHRI RAJENDRA GEHLOT"
@@ -6465,6 +6636,7 @@
       "answer_type": "written",
       "number": "2077",
       "ministry": "PORTS, SHIPPING AND WATERWAYS",
+      "ministry_index": "PORTS, SHIPPING AND WATERWAYS",
       "subject": "CRUISE TOURISM AT NAGAPATTINAM PORT",
       "members": [
         "SHRI S. KALYANASUNDARAM"
@@ -6500,6 +6672,7 @@
       "answer_type": "written",
       "number": "2078",
       "ministry": "PORTS, SHIPPING AND WATERWAYS",
+      "ministry_index": "PORTS, SHIPPING AND WATERWAYS",
       "subject": "BOOSTING EXPORT OF SHRIMP CONTAINERS",
       "members": [
         "SHRI MASTHAN RAO YADAV BEEDHA"
@@ -6535,6 +6708,7 @@
       "answer_type": "written",
       "number": "2079",
       "ministry": "PORTS, SHIPPING AND WATERWAYS",
+      "ministry_index": "PORTS, SHIPPING AND WATERWAYS",
       "subject": "INLAND WATERWAYS AT VARANASI",
       "members": [
         "SMT. REKHA SHARMA",
@@ -6574,6 +6748,7 @@
       "answer_type": "written",
       "number": "2080",
       "ministry": "PORTS, SHIPPING AND WATERWAYS",
+      "ministry_index": "PORTS, SHIPPING AND WATERWAYS",
       "subject": "CARGO PROMOTION SCHEME",
       "members": [
         "SHRI PRADIP KUMAR VARMA"

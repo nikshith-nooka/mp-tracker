@@ -14,6 +14,7 @@
       "answer_type": "oral",
       "number": "196",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "ACHIEVEMENTS OF NATIONAL INVESTIGATION AGENCY (NIA)",
       "members": [
         "SHRI BABURAM NISHAD"
@@ -55,6 +56,7 @@
       "answer_type": "oral",
       "number": "197",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "Fishing infrastrucutre and Fishermen welfare",
       "members": [
         "Shri R. Girirajan"
@@ -96,6 +98,7 @@
       "answer_type": "oral",
       "number": "198",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "NATIONAL HIGHWAYS IN ASSAM",
       "members": [
         "SHRI AJIT KUMAR BHUYAN"
@@ -137,6 +140,7 @@
       "answer_type": "oral",
       "number": "199",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "IMPLEMENTATION OF PMKVY",
       "members": [
         "SHRI NARAIN DASS GUPTA"
@@ -177,6 +181,7 @@
       "answer_type": "written",
       "number": "200",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "HIGHWAY MAINTENANCE BY CONTRACTORS",
       "members": [
         "SHRI MITHLESH KUMAR"
@@ -212,6 +217,7 @@
       "answer_type": "written",
       "number": "201",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Integration of Al and other technologies in Cooperative sector",
       "members": [
         "Shri Kartikeya Sharma"
@@ -248,6 +254,7 @@
       "answer_type": "written",
       "number": "202",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Distance Education",
       "members": [
         "Shri Bhubaneswar Kalita"
@@ -284,6 +291,7 @@
       "answer_type": "written",
       "number": "203",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "NCRB REPORTS",
       "members": [
         "SMT. SAGARIKA GHOSE"
@@ -320,6 +328,7 @@
       "answer_type": "written",
       "number": "204",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "FUNDS FOR ROAD SAFETY",
       "members": [
         "SHRI MOHAMMED NADIMUL HAQUE"
@@ -355,6 +364,7 @@
       "answer_type": "written",
       "number": "205",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "STATUS OF PMKVY 4.0",
       "members": [
         "SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
@@ -390,6 +400,7 @@
       "answer_type": "written",
       "number": "206",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "RATIO OF VETERINARY CLINICS TO THE TOTAL LIVESTOCK POPULATION",
       "members": [
         "Dr. M. THAMBIDURAI"
@@ -426,6 +437,7 @@
       "answer_type": "written",
       "number": "207",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Regulation and Prevention of ragging",
       "members": [
         "Dr. Radha Mohan Das Agrawal"
@@ -461,6 +473,7 @@
       "answer_type": "written",
       "number": "208",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "CONSTRUCTION OF CATTLE SHELTERS ALONG NATIONAL HIGHWAYS",
       "members": [
         "MS. INDU BALA GOSWAMI"
@@ -496,6 +509,7 @@
       "answer_type": "written",
       "number": "209",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "New warehouse for food security in Tamil Nadu",
       "members": [
         "Shri M. Mohamed Abdulla"
@@ -532,6 +546,7 @@
       "answer_type": "written",
       "number": "210",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "REVISION OF INCOME CEILING FOR OBC RESERVATIONS (CREAMY LAYER)",
       "members": [
         "RYAGA KRISHNAIAH"
@@ -570,6 +585,7 @@
       "answer_type": "written",
       "number": "2081",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "National Co-operative Organics Limited",
       "members": [
         "Shri Aditya Prasad"
@@ -606,6 +622,7 @@
       "answer_type": "written",
       "number": "2082",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Yuva Sahakar Scheme",
       "members": [
         "Dr. Bhagwat Karad",
@@ -666,6 +683,7 @@
       "answer_type": "written",
       "number": "2083",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Uniform Software for PACS",
       "members": [
         "Shri Narhari Amin",
@@ -714,6 +732,7 @@
       "answer_type": "written",
       "number": "2084",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "PACS operating PMBJKS",
       "members": [
         "Shri Sanjay Seth"
@@ -750,6 +769,7 @@
       "answer_type": "written",
       "number": "2085",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Development of Cooperative Banks",
       "members": [
         "Shri Raghav Chadha"
@@ -786,6 +806,7 @@
       "answer_type": "written",
       "number": "2086",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Strengthening of the Cooperative Sugar Mills",
       "members": [
         "Shri Shambhu Sharan Patel"
@@ -826,6 +847,7 @@
       "answer_type": "written",
       "number": "2087",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Computerisation of Offices of Registrars of Co-operative Societies",
       "members": [
         "Shri G.C. Chandrashekhar"
@@ -862,6 +884,7 @@
       "answer_type": "written",
       "number": "2088",
       "ministry": "COOPERATION",
+      "ministry_index": "COOPERATION",
       "subject": "Economic empowerment of Primary Cooperative Societies and their members",
       "members": [
         "Shri Rambhai Harjibhai Mokariya"
@@ -898,6 +921,7 @@
       "answer_type": "written",
       "number": "2089",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Regulation of Private Coaching Centres",
       "members": [
         "Shri Rajeev Shukla"
@@ -933,6 +957,7 @@
       "answer_type": "written",
       "number": "2090",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Environmental Studies as a mandatory subject in school curriculum",
       "members": [
         "Shri Sant Balbir Singh"
@@ -969,6 +994,7 @@
       "answer_type": "written",
       "number": "2091",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "PM Shri School Scheme",
       "members": [
         "Smt. Sunetra Ajit Pawar"
@@ -1005,6 +1031,7 @@
       "answer_type": "written",
       "number": "2092",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Promoting Quality Education",
       "members": [
         "Smt. Sunetra Ajit Pawar"
@@ -1041,6 +1068,7 @@
       "answer_type": "written",
       "number": "2093",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Higher education institutions in the country in STEM",
       "members": [
         "Shri Satnam Singh Sandhu"
@@ -1077,6 +1105,7 @@
       "answer_type": "written",
       "number": "2094",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Access to education for women",
       "members": [
         "Shri Satnam Singh Sandhu"
@@ -1113,6 +1142,7 @@
       "answer_type": "written",
       "number": "2095",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Proficiency of literacy and numerical skills in the children",
       "members": [
         "Shri Parimal Nathwani"
@@ -1149,6 +1179,7 @@
       "answer_type": "written",
       "number": "2096",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Implementation of PM SHRI Schools Initiative",
       "members": [
         "Smt. Ranjeet Ranjan",
@@ -1188,6 +1219,7 @@
       "answer_type": "written",
       "number": "2097",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "National Curriculum Framework for Teacher Education",
       "members": [
         "Shri Tiruchi Siva"
@@ -1224,6 +1256,7 @@
       "answer_type": "written",
       "number": "2098",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Accessibility of Smart Classrooms and Digital Libraries in Schools",
       "members": [
         "Shri Sujeet Kumar"
@@ -1259,6 +1292,7 @@
       "answer_type": "written",
       "number": "2099",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Promotion of Foreign Students/Researchers for collaborative programmes in HEI in North East",
       "members": [
         "Shri Bhubaneswar Kalita"
@@ -1299,6 +1333,7 @@
       "answer_type": "written",
       "number": "2100",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Efforts to make ‘Viksit Bharat’ by 2047",
       "members": [
         "Smt. Sangeeta Yadav"
@@ -1334,6 +1369,7 @@
       "answer_type": "written",
       "number": "2101",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "NATIONAL EDUCATION POLICY (NEP) 2020",
       "members": [
         "Shri Ayodhya Rami Reddy Alla"
@@ -1369,6 +1405,7 @@
       "answer_type": "written",
       "number": "2102",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "School Enrolment Data",
       "members": [
         "Shri Mohammed Nadimul Haque"
@@ -1405,6 +1442,7 @@
       "answer_type": "written",
       "number": "2103",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Pradhan Mantri Schools for Rising India in Rajasthan",
       "members": [
         "Shri Rajendra Gehlot"
@@ -1441,6 +1479,7 @@
       "answer_type": "written",
       "number": "2104",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "SCHOLARSHIPS AND FELLOWSHIPS TO OBC, SC & ST STUDENTS TO PURSUE HIGHER EDUCATION",
       "members": [
         "Shri Masthan Rao Yadav Beedha"
@@ -1481,6 +1520,7 @@
       "answer_type": "written",
       "number": "2105",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "New Gurukul Schools",
       "members": [
         "Shri Iranna Kadadi",
@@ -1524,6 +1564,7 @@
       "answer_type": "written",
       "number": "2106",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Opening of the schools at 10 am instead of 7-8 am",
       "members": [
         "Dr. Radha Mohan Das Agrawal"
@@ -1560,6 +1601,7 @@
       "answer_type": "written",
       "number": "2107",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Sarva Shiksha Abhiyan in Tamil Nadu",
       "members": [
         "Dr. Anbumani Ramadoss"
@@ -1595,6 +1637,7 @@
       "answer_type": "written",
       "number": "2108",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Change in contents of NCERT Books",
       "members": [
         "Shri Ramji Lal Suman"
@@ -1630,6 +1673,7 @@
       "answer_type": "written",
       "number": "2109",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Promoting of New Education Policy 2020",
       "members": [
         "Shri Ramji Lal Suman"
@@ -1666,6 +1710,7 @@
       "answer_type": "written",
       "number": "2110",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Functioning of NAAC",
       "members": [
         "Dr. John Brittas"
@@ -1701,6 +1746,7 @@
       "answer_type": "written",
       "number": "2111",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "SCHOLARSHIP SCHEMES TO PROMOTE HIGHER EDUCATION AMONG OBC GROUPS",
       "members": [
         "SHRI RYAGA KRISHNAIAH"
@@ -1737,6 +1783,7 @@
       "answer_type": "written",
       "number": "2112",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Higher Education Institutions",
       "members": [
         "Smt. Phulo Devi Netam",
@@ -1776,6 +1823,7 @@
       "answer_type": "written",
       "number": "2113",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Integration of The Teacher App with National Teacher Training Program",
       "members": [
         "Dr. Parmar Jashvantsinh Salamsinh",
@@ -1835,6 +1883,7 @@
       "answer_type": "written",
       "number": "2114",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Amount reimbursed to the State of Bihar under Section 12(1)(c) of RTE Act for\nSamagra Shiksha",
       "members": [
         "Dr. Bhim Singh"
@@ -1870,6 +1919,7 @@
       "answer_type": "written",
       "number": "2115",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Constitutional Validity of UGC regulations",
       "members": [
         "Ms. Sushmita Dev"
@@ -1905,6 +1955,7 @@
       "answer_type": "written",
       "number": "2116",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Foreign Universities Campuses in India",
       "members": [
         "Dr. Sasmit Patra"
@@ -1941,6 +1992,7 @@
       "answer_type": "written",
       "number": "2117",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Pariksha Pe Charcha",
       "members": [
         "Shri Randeep Singh Surjewala"
@@ -1977,6 +2029,7 @@
       "answer_type": "written",
       "number": "2118",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Master Plan of Hydro Engineering College, Bilaspur",
       "members": [
         "Ms. Indu Bala Goswami"
@@ -2012,6 +2065,7 @@
       "answer_type": "written",
       "number": "2119",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Stress among students",
       "members": [
         "Shri Harbhajan Singh"
@@ -2047,6 +2101,7 @@
       "answer_type": "written",
       "number": "2120",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Decline in the number of Marathi medium schools",
       "members": [
         "Dr. Medha Vishram Kulkarni"
@@ -2083,6 +2138,7 @@
       "answer_type": "written",
       "number": "2121",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Quality of education in Primary Schools",
       "members": [
         "Dr. Dharmasthala Veerendra Heggade"
@@ -2119,6 +2175,7 @@
       "answer_type": "written",
       "number": "2122",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Reducing Budgetary Allocation to Higher Education",
       "members": [
         "Shri Derek O' Brien"
@@ -2154,6 +2211,7 @@
       "answer_type": "written",
       "number": "2123",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Smart classroom",
       "members": [
         "Shri A. A. Rahim"
@@ -2190,6 +2248,7 @@
       "answer_type": "written",
       "number": "2124",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Quality of PhD Research",
       "members": [
         "Dr. Ajeet Madhavrao Gopchade"
@@ -2225,6 +2284,7 @@
       "answer_type": "written",
       "number": "2125",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Accreditation of Institutions in West Bengal",
       "members": [
         "Shri Samik Bhattacharya"
@@ -2261,6 +2321,7 @@
       "answer_type": "written",
       "number": "2126",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Suicide of students",
       "members": [
         "Shri C. Ve. Shanmugam"
@@ -2296,6 +2357,7 @@
       "answer_type": "written",
       "number": "2127",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "PM SHRI Schools in Punjab",
       "members": [
         "Shri Vikramjit Singh Sahney"
@@ -2336,6 +2398,7 @@
       "answer_type": "written",
       "number": "2128",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Removal of 10 per cent cap on contractual teaching",
       "members": [
         "Dr. Fauzia Khan"
@@ -2371,6 +2434,7 @@
       "answer_type": "written",
       "number": "2129",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Three-Language Policy in Schools",
       "members": [
         "Smt. Priyanka Chaturvedi"
@@ -2407,6 +2471,7 @@
       "answer_type": "written",
       "number": "2130",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "DECLINE IN DAIRY PRODUCTIVITY IN PUNJAB",
       "members": [
         "SHRI SANJEEV ARORA"
@@ -2443,6 +2508,7 @@
       "answer_type": "written",
       "number": "2131",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "Fund for fisheries sector in Kerala",
       "members": [
         "Shri Sandosh Kumar P"
@@ -2479,6 +2545,7 @@
       "answer_type": "written",
       "number": "2132",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "Inland fisheries promotion in Kerala",
       "members": [
         "Shri Sandosh Kumar P"
@@ -2515,6 +2582,7 @@
       "answer_type": "written",
       "number": "2133",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "PARTNERSHIP WITH WOAH",
       "members": [
         "SHRI KESRIDEVSINH JHALA"
@@ -2551,6 +2619,7 @@
       "answer_type": "written",
       "number": "2134",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "NATIONAL PROGRAMME FOR DAIRY DEVELOPMENT",
       "members": [
         "SHRI M. SHANMUGAM",
@@ -2591,6 +2660,7 @@
       "answer_type": "written",
       "number": "2135",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "ROADMAP FOR PRIVATE PARTNERSHIP IN THE LIVESTOCK SECTOR",
       "members": [
         "SHRI MADAN RATHORE"
@@ -2627,6 +2697,7 @@
       "answer_type": "written",
       "number": "2136",
       "ministry": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "ministry_index": "FISHRIES, ANIMAL HUSBANDRY AND DAIRYING",
       "subject": "Development of Fisheries in Odisha",
       "members": [
         "Shri Manas Ranjan Mangaraj"
@@ -2663,6 +2734,7 @@
       "answer_type": "written",
       "number": "2137",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "WELFARE OF CAPFs PERSONNEL",
       "members": [
         "SHRI ADITYA PRASAD"
@@ -2699,6 +2771,7 @@
       "answer_type": "written",
       "number": "2138",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "‘WATAN KO JANO’ PROGRAMME",
       "members": [
         "DR. BHAGWAT KARAD"
@@ -2735,6 +2808,7 @@
       "answer_type": "written",
       "number": "2139",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "CASES REGISTERED BY NARCOTICS CONTROL BUREAU",
       "members": [
         "DR. V. SIVADASAN"
@@ -2771,6 +2845,7 @@
       "answer_type": "written",
       "number": "2140",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "UNDERPASSES AND OVER BRIDGES ON NATIONAL HIGHWAYS",
       "members": [
         "SHRI LAHAR SINGH SIROYA"
@@ -2807,6 +2882,7 @@
       "answer_type": "written",
       "number": "2141",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "WIDENING OF THE RISHIKESH ROAD FROM RANIPOKHARI IN DEHRADUN\nDISTRICT",
       "members": [
         "SHRI MAHENDRA BHATT"
@@ -2842,6 +2918,7 @@
       "answer_type": "written",
       "number": "2142",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "CROSS BORDER SMUGGLING",
       "members": [
         "SHRI NEERAJ SHEKHAR"
@@ -2877,6 +2954,7 @@
       "answer_type": "written",
       "number": "2143",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "NIDAAN PORTAL",
       "members": [
         "SHRI NEERAJ SHEKHAR"
@@ -2912,6 +2990,7 @@
       "answer_type": "written",
       "number": "2144",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "PORTS UNDER LAND PORTS AUTHORITY OF INDIA",
       "members": [
         "SHRI KESRIDEVSINH JHALA"
@@ -2948,6 +3027,7 @@
       "answer_type": "written",
       "number": "2145",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "TIMELY RELEASE OF DATA BY NCRB",
       "members": [
         "SMT. RANJEET RANJAN",
@@ -3000,6 +3080,7 @@
       "answer_type": "written",
       "number": "2146",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "POOR ACCESS TO SANITARY PRODUCTS FOR FEMALE PRISON INMATES",
       "members": [
         "DR. KANIMOZHI NVN SOMU"
@@ -3036,6 +3117,7 @@
       "answer_type": "written",
       "number": "2147",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "RISING DRUG SEIZURES & SMUGGLING ROUTES",
       "members": [
         "SHRI SANJAY RAUT"
@@ -3072,6 +3154,7 @@
       "answer_type": "written",
       "number": "2148",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "FAKE RECEIPT PROVIDED BY TOLL COLLECTORS",
       "members": [
         "SHRI ASHOKRAO SHANKARRAO CHAVAN"
@@ -3107,6 +3190,7 @@
       "answer_type": "written",
       "number": "2149",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "UNRESOLVED ISSUES BETWEEN TELANGANA AND ANDHRA PRADESH",
       "members": [
         "SHRI ANIL KUMAR YADAV MANDADI"
@@ -3143,6 +3227,7 @@
       "answer_type": "written",
       "number": "2150",
       "ministry": "HOME AFFAIRS",
+      "ministry_index": "HOME AFFAIRS",
       "subject": "TO ESTABLISH CFSL & CAMPUS OF NFSU IN BIHAR",
       "members": [
         "SHRI SANJAY YADAV"
@@ -3179,6 +3264,7 @@
       "answer_type": "written",
       "number": "2151",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "SCHOLARSHIPS FOR TRIBAL STUDENTS",
       "members": [
         "SHRI RYAGA KRISHNAIAH"
@@ -3215,6 +3301,7 @@
       "answer_type": "written",
       "number": "2152",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "SPENDING ON PROMOTION OF HINDI AND OTHER LANGUAGES",
       "members": [
         "Shri Ritabrata Banerjee"
@@ -3251,6 +3338,7 @@
       "answer_type": "written",
       "number": "2153",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "FINANCE COMMISSION GRANTS",
       "members": [
         "SHRI SANJAY SINGH"
@@ -3287,6 +3375,7 @@
       "answer_type": "written",
       "number": "2154",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "EVALUATION OF RASHTRIYA GRAM SWARAJ ABHIYAN",
       "members": [
         "SHRI SANJAY SINGH"
@@ -3323,6 +3412,7 @@
       "answer_type": "written",
       "number": "2155",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "DIGITALISATION OF GRAM PANCHAYATS",
       "members": [
         "SHRI R. GIRIRAJAN"
@@ -3359,6 +3449,7 @@
       "answer_type": "written",
       "number": "2156",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "PANCHAYATI RAJ INSTITUTIONS (PRIS) IN PROMOTING RURAL TOURISM",
       "members": [
         "SMT. SANGEETA YADAV"
@@ -3399,6 +3490,7 @@
       "answer_type": "written",
       "number": "2157",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "SVAMITVA SCHEME",
       "members": [
         "SHRI MAHENDRA BHATT"
@@ -3435,6 +3527,7 @@
       "answer_type": "written",
       "number": "2158",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "RASHTRIYA GRAM SWARAJ ABHIYAN",
       "members": [
         "SHRI BABUBHAI JESANGBHAI DESAI",
@@ -3479,6 +3572,7 @@
       "answer_type": "written",
       "number": "2159",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "STRENGTHENING OF PANCHAYATI RAJ SYSTEM IN TRIBAL AREAS",
       "members": [
         "SHRI DEEPAK PRAKASH",
@@ -3523,6 +3617,7 @@
       "answer_type": "written",
       "number": "2160",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "GRANTS FOR THE RURAL LOCAL BODIES OF BIHAR, HARYANA AND SIKKIM",
       "members": [
         "SMT. REKHA SHARMA",
@@ -3563,6 +3658,7 @@
       "answer_type": "written",
       "number": "2161",
       "ministry": "PANCHAYATI RAJ",
+      "ministry_index": "PANCHAYATI RAJ",
       "subject": "CHALLENGES IN PANCHAYATI RA INSTITUTIONS",
       "members": [
         "SHRI S NIRANJAN REDDY"
@@ -3599,6 +3695,7 @@
       "answer_type": "written",
       "number": "2162",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "BRIDGE AND FLYOVER CONSTRUCTION IN ODISHA",
       "members": [
         "SHRI DEBASHISH SAMANTARAY"
@@ -3634,6 +3731,7 @@
       "answer_type": "written",
       "number": "2163",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "IMPLEMENTATION OF BHARAT NCAP FOR VEHICLE SAFETY",
       "members": [
         "SHRI SANJEEV ARORA"
@@ -3670,6 +3768,7 @@
       "answer_type": "written",
       "number": "2164",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "GOA-MUMBAI FOUR-LANE HIGHWAY",
       "members": [
         "SHRI SADANAND MHALU SHET TANAVADE"
@@ -3705,6 +3804,7 @@
       "answer_type": "written",
       "number": "2165",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "GOA-BELAGAVI HIGHWAY VIA ANMOD GHAT",
       "members": [
         "SHRI SADANAND MHALU SHET TANAVADE"
@@ -3740,6 +3840,7 @@
       "answer_type": "written",
       "number": "2166",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "CASHLESS TREATMENT FOR VICTIMS OF ROAD ACCIDENT",
       "members": [
         "SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
@@ -3775,6 +3876,7 @@
       "answer_type": "written",
       "number": "2167",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "SATELLITE BASED HIGHWAY TOLL COLLECTION SYSTEM",
       "members": [
         "SHRI ASHOKRAO SHANKARRAO CHAVAN"
@@ -3810,6 +3912,7 @@
       "answer_type": "written",
       "number": "2168",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "REPAIR AND MAINTENANCE OF NH 10 IN WEST BENGAL",
       "members": [
         "SHRI SAKET GOKHALE"
@@ -3846,6 +3949,7 @@
       "answer_type": "written",
       "number": "2169",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "CONSTITUTION AND MONITORING OF ROAD SAFETY COMMITTEES",
       "members": [
         "SHRI SHAKTISINH GOHIL"
@@ -3882,6 +3986,7 @@
       "answer_type": "written",
       "number": "2170",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "INTERNATIONAL ASPERGER’S DAY",
       "members": [
         "SHRI MITHLESH KUMAR",
@@ -3921,6 +4026,7 @@
       "answer_type": "written",
       "number": "2171",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "SIX-LANING OF NATIONAL HIGHWAY 16 BETWEEN BHADRAK AND BALASORE",
       "members": [
         "SMT. SULATA DEO",
@@ -3960,6 +4066,7 @@
       "answer_type": "written",
       "number": "2172",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "ROAD SAFETY PROGRAMME",
       "members": [
         "SHRI SANJAY KUMAR JHA"
@@ -3996,6 +4103,7 @@
       "answer_type": "written",
       "number": "2173",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "STATUS OF BHARATMALA PHASE-II",
       "members": [
         "SHRI K.R.N. RAJESHKUMAR"
@@ -4031,6 +4139,7 @@
       "answer_type": "written",
       "number": "2174",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "UNRESTRAINED MANUFACTURING OF E-RICKSHAWS IN THE COUNTRY",
       "members": [
         "DR. LAXMIKANT BAJPAYEE"
@@ -4066,6 +4175,7 @@
       "answer_type": "written",
       "number": "2175",
       "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "ministry_index": "ROAD TRANSPORT AND HIGHWAYS",
       "subject": "CHALLANS ISSUED TO MINOR DRIVERS",
       "members": [
         "SHRI NEERAJ DANGI"
@@ -4102,6 +4212,7 @@
       "answer_type": "written",
       "number": "2176",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "IMPLEMENTATION OF SKILL INDIA MISSION",
       "members": [
         "SHRI DEBASHISH SAMANTARAY"
@@ -4142,6 +4253,7 @@
       "answer_type": "written",
       "number": "2177",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "SKILL DEVELOPMENT COURSES",
       "members": [
         "SHRI RAJEEV SHUKLA"
@@ -4177,6 +4289,7 @@
       "answer_type": "written",
       "number": "2178",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "PROMOTE SKILLING, RE-SKILLING, AND UP-SKILLING",
       "members": [
         "SHRI SANJAY SETH"
@@ -4213,6 +4326,7 @@
       "answer_type": "written",
       "number": "2179",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "GENDER GAP IN SCIENCE, TECHNOLOGY, AND ENERGY SECTORS",
       "members": [
         "SHRI SUJEET KUMAR"
@@ -4248,6 +4362,7 @@
       "answer_type": "written",
       "number": "2180",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "IMPLEMENTATION OF THE NATIONAL SKILL DEVELOPMENT MISSION (NSDM)",
       "members": [
         "SHRI AYODHYA RAMI REDDY ALLA"
@@ -4283,6 +4398,7 @@
       "answer_type": "written",
       "number": "2181",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "SKILL DEVELOPMENT CENTRES FOR PROMOTION OF WOMEN\"S TALENT",
       "members": [
         "RAJENDRA GEHLOT"
@@ -4320,6 +4436,7 @@
       "answer_type": "written",
       "number": "2182",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "SKILL DEVELOPMENT PROGRAMME IN THE FIELD OF ROAD CONSTRUCTION",
       "members": [
         "SHRI SANJAY RAUT"
@@ -4356,6 +4473,7 @@
       "answer_type": "written",
       "number": "2183",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "TRAINING UNDER PMKVY",
       "members": [
         "SHRI SAKET GOKHALE"
@@ -4391,6 +4509,7 @@
       "answer_type": "written",
       "number": "2184",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "SKILL DEVELOPMENT PROGRAM IN KERALA",
       "members": [
         "SHRI ABDUL WAHAB"
@@ -4427,6 +4546,7 @@
       "answer_type": "written",
       "number": "2185",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "APPROVAL FOR CONTINUATION RESTRUCTURING OF SKILL INDIA\nPROGRAMME",
       "members": [
         "SHRI NARESH BANSAL, SHRI MADAN RATHORE",
@@ -4472,6 +4592,7 @@
       "answer_type": "written",
       "number": "2186",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP TRAINING CENTRE IN\nSRIBHUMI, ASSAM",
       "members": [
         "SHRI MISSION RANJAN DAS"
@@ -4508,6 +4629,7 @@
       "answer_type": "written",
       "number": "2187",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "MSDE AND META PARTNER FOR AI ASSISTANTS AND VR TRAINING CENTRES",
       "members": [
         "SHRI MITHLESH KUMAR"
@@ -4543,6 +4665,7 @@
       "answer_type": "written",
       "number": "2188",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "INDIAN SKILL PROFESSIONALS IN THE GLOBAL MARKET",
       "members": [
         "SMT. MAUSAM B NOOR"
@@ -4579,6 +4702,7 @@
       "answer_type": "written",
       "number": "2189",
       "ministry": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
+      "ministry_index": "SKILL DEVELOPMENT AND ENTREPRENEURSHIP",
       "subject": "PROMOTION OF DIGITAL AND ONLINE SKILL TRAINING IN MADHYA PRADESH",
       "members": [
         "MAYA NAROLIYA"
@@ -4615,6 +4739,7 @@
       "answer_type": "written",
       "number": "2190",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "SCHOLARSHIP TO SC / OBC STUDENTS IN TAMIL NADU",
       "members": [
         "M. SHANMUGAM"
@@ -4653,6 +4778,7 @@
       "answer_type": "written",
       "number": "2191",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "TRAINING UNDER NAMASTE SCHEME",
       "members": [
         "KIRAN CHOUDHRY"
@@ -4691,6 +4817,7 @@
       "answer_type": "written",
       "number": "2192",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "COMPREHENSIVE ACCESSIBILITY UNDER ACCESSIBLE INDIA\nCAMPAIGN",
       "members": [
         "Shri Mallikarjun Kharge"
@@ -4726,6 +4853,7 @@
       "answer_type": "written",
       "number": "2193",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "NGOS SELECTED FOR IMPARTING COACHING TO SC/OBC STUDENTS",
       "members": [
         "PARIMAL NATHWANI"
@@ -4764,6 +4892,7 @@
       "answer_type": "written",
       "number": "2194",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "ACHIEVEMENTS AND INITIATIVES REGARDING PM-AJAY SCHEME",
       "members": [
         "K. LAXMAN"
@@ -4802,6 +4931,7 @@
       "answer_type": "written",
       "number": "2195",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "ADIP SCHEME",
       "members": [
         "Smt. Rajani Ashokrao Patil"
@@ -4838,6 +4968,7 @@
       "answer_type": "written",
       "number": "2196",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "INCREASING RATIO OF ELDERLY IN THE COUNTRY\"S POPULATION",
       "members": [
         "UPENDRA KUSHWAHA"
@@ -4876,6 +5007,7 @@
       "answer_type": "written",
       "number": "2197",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "SCHEMES TO PROMOTE ENTREPRENEURSHIP AND INNOVATION AMONGST SC",
       "members": [
         "AKHILESH PRASAD SINGH"
@@ -4914,6 +5046,7 @@
       "answer_type": "written",
       "number": "2198",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "HOSTELS FOR OBC/SC STUDENTS",
       "members": [
         "MASTHAN RAO BEEDA"
@@ -4952,6 +5085,7 @@
       "answer_type": "written",
       "number": "2199",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "DISTRICT DISABILITY REHABILITATION CENTRES",
       "members": [
         "Shri Kunwar Ratanjeet Pratap Narayan Singh"
@@ -4988,6 +5122,7 @@
       "answer_type": "written",
       "number": "2200",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "CONDUCTING CASTE SURVEY",
       "members": [
         "ANBUMANI RAMADOSS"
@@ -5026,6 +5161,7 @@
       "answer_type": "written",
       "number": "2201",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "DEATH OF SANITATION WORKERS",
       "members": [
         "DOLA SEN"
@@ -5064,6 +5200,7 @@
       "answer_type": "written",
       "number": "2202",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "DELAY IN DISBURSEMENT OF NFOBC SCHOLARSHIP SCHEME",
       "members": [
         "MANOJ KUMAR JHA"
@@ -5102,6 +5239,7 @@
       "answer_type": "written",
       "number": "2203",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "NATIONAL TRUST AND NIRAMAYA SCHEME",
       "members": [
         "Smt. Renuka Chowdhury"
@@ -5138,6 +5276,7 @@
       "answer_type": "written",
       "number": "2204",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "NASHA MUKT BHARAT ABHIYAAN",
       "members": [
         "PRADIP KUMAR VARMA"
@@ -5176,6 +5315,7 @@
       "answer_type": "written",
       "number": "2205",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "DR. AMBEDKAR FOUNDATION",
       "members": [
         "BRIJLAL"
@@ -5214,6 +5354,7 @@
       "answer_type": "written",
       "number": "2206",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "ACCESSIBILITY OF INFRASTRUCTURE FOR PERSONS WITH\nDISABILITIES",
       "members": [
         "Ms. Swati Maliwal"
@@ -5254,6 +5395,7 @@
       "answer_type": "written",
       "number": "2207",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "IMPLEMENTATION OF NSKERC SCHEMES",
       "members": [
         "RAVICHANDRA VADDIRAJU"
@@ -5292,6 +5434,7 @@
       "answer_type": "written",
       "number": "2208",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "PM-AJAY IN HIMACHAL PRADESH",
       "members": [
         "SIKANDER KUMAR"
@@ -5330,6 +5473,7 @@
       "answer_type": "written",
       "number": "2209",
       "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "ministry_index": "SOCIAL JUSTICE AND EMPOWERMENT",
       "subject": "BUDGET SPENT IN THE UPLIFTMENT OF SCHEDULED CASTES",
       "members": [
         "CHANDRAKANT HANDORE"
@@ -5368,6 +5512,7 @@
       "answer_type": "written",
       "number": "2210",
       "ministry": "EDUCATION",
+      "ministry_index": "EDUCATION",
       "subject": "Imposition of Hindi language in educational institutions under NEP",
       "members": [
         "Dr. John Brittas"
@@ -5404,6 +5549,7 @@
       "answer_type": "written",
       "number": "2211",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "INITIATIVES REGARDING EKLAVYA SCHOOLS",
       "members": [
         "DR. K. LAXMAN"
@@ -5439,6 +5585,7 @@
       "answer_type": "written",
       "number": "2212",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "TRIBAL ATLAS",
       "members": [
         "SHRI JAGGESH"
@@ -5475,6 +5622,7 @@
       "answer_type": "written",
       "number": "2213",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "PM JANMAN FOR PVTGs",
       "members": [
         "SHRI SANDEEP KUMAR PATHAK"
@@ -5511,6 +5659,7 @@
       "answer_type": "written",
       "number": "2214",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "PRADHAN MANTRI JAN JATIYA VIKAS MISSION IN MAHARAHSTRA",
       "members": [
         "SHRI DHANANJAY BHIMRAO MAHADIK"
@@ -5546,6 +5695,7 @@
       "answer_type": "written",
       "number": "2215",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "PM ADI ADARSH GRAM YOJANA (PMAAGY)",
       "members": [
         "SHRI NARAYANA KORAGAPPA"
@@ -5582,6 +5732,7 @@
       "answer_type": "written",
       "number": "2216",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "VAN DHAN KENDRAS",
       "members": [
         "SHRI HARIS BEERAN"
@@ -5617,6 +5768,7 @@
       "answer_type": "written",
       "number": "2217",
       "ministry": "TRIBAL AFFAIRS",
+      "ministry_index": "TRIBAL AFFAIRS",
       "subject": "SCHEME FOR SOCIAL AND ECONOMIC DEVELOPMENT OF TRIBAL COMMUNITIES IN TRIPURA",
       "members": [
         "SHRI RAJIB BHATTACHARJEE"
@@ -5652,6 +5804,7 @@
       "answer_type": "written",
       "number": "2218",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "DRUG RELATED CRIMES AMONG CHILDREN",
       "members": [
         "DR. V. SIVADASAN"
@@ -5688,6 +5841,7 @@
       "answer_type": "written",
       "number": "2219",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "SCHEMES TO EMPOWER WOMEN AND CHILDREN",
       "members": [
         "SHRI LAHAR SINGH SIROYA"
@@ -5724,6 +5878,7 @@
       "answer_type": "written",
       "number": "2220",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "FUNDING FOR ANGANWADI BUILDINGS",
       "members": [
         "SHRI SANT BALBIR SINGH"
@@ -5760,6 +5915,7 @@
       "answer_type": "written",
       "number": "2221",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "MATERNITY BENEFITS UNDER PRADHAN MANTRI MATRU VANDANA\nYOJANA (PMMVY)",
       "members": [
         "SHRI A. D. SINGH"
@@ -5796,6 +5952,7 @@
       "answer_type": "written",
       "number": "2222",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "ANGANWADI CENTRES",
       "members": [
         "SHRI TIRUCHI SIVA"
@@ -5832,6 +5989,7 @@
       "answer_type": "written",
       "number": "2223",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "IMPLEMENTATION OF MATERNITY BENEFITS UNDER NFSA AND \nEFFECTIVENESS OF PMMVY",
       "members": [
         "SHRI AKHILESH PRASAD SINGH"
@@ -5868,6 +6026,7 @@
       "answer_type": "written",
       "number": "2224",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "ECONOMICALLY EMPOWERED WOMEN FACING INTIMATE PARTNER\nVIOLENCE",
       "members": [
         "SHRI MOHAMMED NADIMUL HAQUE"
@@ -5904,6 +6063,7 @@
       "answer_type": "written",
       "number": "2225",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "CHALLENGES FACED BY SURROGATE MOTHERS",
       "members": [
         "DR. KANIMOZHI NVN SOMU"
@@ -5940,6 +6100,7 @@
       "answer_type": "written",
       "number": "2226",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "PARTICIPATION OF WOMEN IN LOCAL GOVERNANCE AND POLITICAL\nLEADERSHIP",
       "members": [
         "SHRI IRANNA KADADI",
@@ -5984,6 +6145,7 @@
       "answer_type": "written",
       "number": "2227",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "TRAFFICKING OF WOMEN AND CHILDREN",
       "members": [
         "SHRI PRAMOD TIWARI"
@@ -6020,6 +6182,7 @@
       "answer_type": "written",
       "number": "2228",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "PALNA SCHEME",
       "members": [
         "DR. SYED NASEER HUSSAIN"
@@ -6056,6 +6219,7 @@
       "answer_type": "written",
       "number": "2229",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "BUDGET ALLOCATION FOR WOMEN AND CHILD WELFARE SCHEMES IN\nTAMIL NADU",
       "members": [
         "SHRI M. MOHAMED ABDULLA"
@@ -6092,6 +6256,7 @@
       "answer_type": "written",
       "number": "2230",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "POSHAN 2.0 SCHEME",
       "members": [
         "DR. KALPANA SAINI"
@@ -6128,6 +6293,7 @@
       "answer_type": "written",
       "number": "2231",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "DATA COLLECTION ON MALNOURISHMENT",
       "members": [
         "SHRI YERRAM VENKATA SUBBA REDDY"
@@ -6164,6 +6330,7 @@
       "answer_type": "written",
       "number": "2232",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "IMPACT OF BETI BACHAO BETI PADHAO",
       "members": [
         "SHRI JAVED ALI KHAN"
@@ -6200,6 +6367,7 @@
       "answer_type": "written",
       "number": "2233",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "REMUNERATION FOR ASHA WORKERS",
       "members": [
         "DR. ASHOK KUMAR MITTAL"
@@ -6236,6 +6404,7 @@
       "answer_type": "written",
       "number": "2234",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "MATERNITY BENEFITS UNDER PMMVY",
       "members": [
         "SMT. JEBI MATHER HISHAM"
@@ -6272,6 +6441,7 @@
       "answer_type": "written",
       "number": "2235",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "FUNDS FOR MAINTAINING ANGANWADI CENTRES",
       "members": [
         "DR. M. THAMBIDURAI"
@@ -6308,6 +6478,7 @@
       "answer_type": "written",
       "number": "2236",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "BUDGET FOR WOMEN’S EMPOWERMENT",
       "members": [
         "SHRI SAMIRUL ISLAM"
@@ -6344,6 +6515,7 @@
       "answer_type": "written",
       "number": "2237",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "FUNDS ALLOCATED TO ODISHA UNDER THE BETI BACHAO, BETI PADHAO\nSCHEME",
       "members": [
         "SHRI NIRANJAN BISHI"
@@ -6380,6 +6552,7 @@
       "answer_type": "written",
       "number": "2238",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "TIMELY RELEASE OF FUNDS",
       "members": [
         "SHRI P. WILSON"
@@ -6416,6 +6589,7 @@
       "answer_type": "written",
       "number": "2239",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "SCHEMES RELATED TO WOMEN AND CHILD SAFETY AND EDUCATION",
       "members": [
         "SHRI KHIRU MAHTO"
@@ -6452,6 +6626,7 @@
       "answer_type": "written",
       "number": "2240",
       "ministry": "WOMEN AND CHILD DEVELOPMENT",
+      "ministry_index": "WOMEN AND CHILD DEVELOPMENT",
       "subject": "DEVELOPMENTAL SCHEMES FOR WOMEN AND CHILDREN IN ODISHA",
       "members": [
         "SMT. MAMATA MOHANTA"
