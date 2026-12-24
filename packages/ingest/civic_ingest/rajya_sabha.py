@@ -38,6 +38,8 @@ from pathlib import Path
 from pypdf import PdfReader
 from wordfreq import zipf_frequency
 
+from .members import load_aliases, member_ids
+
 INDEX_API = "https://integration.rajyasabha.digital/rsdebate/api/restv4/fetch/all"
 DATE_WISE_API = "https://sansad.in/api_rs/debate/date-wise-debate"
 SOURCE_INDEX_PAGE = "https://sansad.in/rs/debates/officials"
@@ -497,7 +499,8 @@ def build_record(ix: dict, text: str, day: dict, flags: list[dict]) -> dict:
         "number": number,
         "ministry": ix["ministry"][0],
         "subject": ix["title"],
-        "members": printed_members(question, number) or ix["questionerName"],
+        "members": (members := printed_members(question, number) or ix["questionerName"]),
+        "member_ids": member_ids(members, load_aliases()),
         "answered_by": answered_by(answer),
         "question_text": question,
         "answer_text": answer,
@@ -514,6 +517,8 @@ def build_record(ix: dict, text: str, day: dict, flags: list[dict]) -> dict:
     }
     if not printed_members(question, number):
         rec["members_from_index"] = True  # no "<number>. SHRI …:" line in the text
+    if [] in rec["member_ids"]:
+        rec["members_unmatched"] = True  # a spelling not in member-aliases.json (or not a name)
     if not parts:
         rec["split_failed"] = True  # no "ANSWER" line: whole text is in answer_text
     if any(f["table"] for f in flags):

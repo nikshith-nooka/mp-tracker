@@ -10,6 +10,12 @@ export type QuestionRecord = {
   ministry: string;
   subject: string;
   members: string[];
+  /**
+   * Issue #12: per `members` entry, the Rajya Sabha member numbers (mpsno) its
+   * spelling maps to in data/parliament/member-aliases.json; [] if unmatched.
+   * For grouping and search only; `members` is what the Report prints.
+   */
+  member_ids?: number[][];
   answered_by?: string | null;
   question_text: string;
   answer_text: string;
@@ -29,6 +35,7 @@ export type QuestionRecord = {
   has_unextracted_table?: boolean;
   split_failed?: boolean;
   members_from_index?: boolean;
+  members_unmatched?: boolean;
   /** Issue #4: AI summaries by language, added by scripts/build-data.ts from data/parliament/summaries.json. */
   summary?: Partial<Record<"en" | "hi" | "te", string>>;
 };

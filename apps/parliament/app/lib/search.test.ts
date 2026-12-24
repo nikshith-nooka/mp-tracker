@@ -78,6 +78,30 @@ describe("catalog", () => {
     expect(d.variants.sort()).toEqual(["SHRI R. DHARMAR", "Shri. R. Dharmar"]);
     expect(ix.members.some((m) => m.name.includes("OIH"))).toBe(false);
   });
+  test("members: grouped by member_ids where the alias table has them", () => {
+    const c = buildCatalog([
+      rec({ members: ["SHRI R. DIIARMAR"], member_ids: [[2537]] }),
+      rec({ members: ["SHRI R. DHARMAR"], member_ids: [[2537]] }),
+      rec({ members: ["SHRI R. DHARMAR"], member_ids: [[2537]] }),
+      rec({
+        members: ["SHRI A. ONE SHRI B. TWO", "BALBIR SINGH"],
+        member_ids: [[1, 2], []],
+      }),
+      rec({ members: ["SHRI A. ONE"], member_ids: [[1]] }),
+      rec({ members: ["SHRI B. TWO"], member_ids: [[2]] }),
+    ]);
+    const by = (slug: string) => c.members.find((m) => m.slug === slug)!;
+    expect(by("r-dharmar").variants).toEqual([
+      "SHRI R. DHARMAR",
+      "SHRI R. DIIARMAR",
+    ]);
+    // A line naming two members counts for both, but names neither page.
+    expect(by("a-one").variants).toEqual(["SHRI A. ONE"]);
+    const i = c.members.indexOf(by("b-two"));
+    expect(c.rows.filter((r) => r[5].includes(i))).toHaveLength(2);
+    // Unmatched spellings that look like names keep their own page.
+    expect(by("balbir-singh").variants).toEqual(["BALBIR SINGH"]);
+  });
   test("text status comes from the flags", () => {
     expect(ix.questions.find((q) => q.subject === "ORAL ONE")!.status).toBe(
       "withheld",
