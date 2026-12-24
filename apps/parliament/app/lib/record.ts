@@ -7,7 +7,13 @@ export type QuestionRecord = {
   kind: "starred" | "unstarred";
   answer_type: "oral" | "written";
   number: string;
+  /**
+   * Issue #16: the ministry printed on the answer sheet where its "MINISTRY OF"
+   * header and "Will the Minister of" line agree; otherwise `ministry_index`.
+   */
   ministry: string;
+  /** The Debates index's ministry, as listed there. */
+  ministry_index?: string;
   subject: string;
   members: string[];
   /**
