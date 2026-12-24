@@ -1,6 +1,13 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, type Page, test } from "@playwright/test";
-import { clean, unverified, withheld } from "./records";
+import {
+  clean,
+  summarised,
+  summaryText,
+  unsummarised,
+  unverified,
+  withheld,
+} from "./records";
 
 const NOTE =
   "The text of this answer could not be checked against the official page; read it in the official PDF.";
@@ -63,6 +70,42 @@ test("unverified text sits behind a label, after the note", async ({
   );
 });
 
+test("an AI summary is labelled and sits beside the verbatim text", async ({
+  page,
+}) => {
+  await page.goto(`/questions/${summarised.id}`);
+  const box = page.getByTestId("ai-summary");
+  await expect(
+    box.getByRole("heading", {
+      name: "AI summary, may contain errors, read the official text",
+    }),
+  ).toBeVisible();
+  expect(await box.locator("p").textContent()).toBe(summaryText);
+  // The official text is on the same page, unchanged, right after the summary.
+  expect(await page.getByTestId("answer-text").textContent()).toBe(
+    summarised.answer_text,
+  );
+  expect(await page.getByTestId("credit").textContent()).toBe(
+    summarised.credit,
+  );
+  // Verbatim text follows the summary; the credit and PDF link come before it.
+  await expect(
+    box.locator("xpath=following-sibling::*").getByTestId("answer-text"),
+  ).toHaveCount(1);
+  await expect(
+    box.locator("xpath=preceding-sibling::*").getByTestId("credit"),
+  ).toHaveCount(1);
+});
+
+test("a question without a summary shows no summary block", async ({
+  page,
+}) => {
+  await page.goto(`/questions/${unsummarised.id}`);
+  await expect(page.getByTestId("answer-text")).toBeVisible();
+  await expect(page.getByTestId("ai-summary")).toHaveCount(0);
+  await expect(page.getByText(/AI summary/)).toHaveCount(0);
+});
+
 test("member page: descriptive counts, no rankings", async ({ page }) => {
   await page.goto("/members");
   const first = page.locator(".index a").first();
@@ -119,6 +162,7 @@ const PAGES = [
   `/questions/${clean.id}`,
   `/questions/${withheld.id}`,
   `/questions/${unverified.id}`,
+  `/questions/${summarised.id}`,
   "/members",
   "/ministries",
   "/ministries/coal",

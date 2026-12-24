@@ -44,3 +44,16 @@ export const withheld = records.find((r) => r.has_unreliable_text)!;
 export const unverified = records.find(
   (r) => !r.has_unreliable_text && !r.has_ocr_text && r.has_unextracted_table,
 )!;
+
+// AI summaries (issue #4): a record with a stored passing summary, and a clean
+// record with none. build-data.ts re-checks each summary, so this one is shown.
+const summaries = JSON.parse(
+  readFileSync(join(dir, "summaries.json"), "utf8"),
+) as { summaries: Record<string, { en?: string }> };
+export const summarised = records.find(
+  (r) => !flagged(r) && summaries.summaries[r.id]?.en,
+)!;
+export const summaryText = summaries.summaries[summarised.id].en!;
+export const unsummarised = records.find(
+  (r) => !flagged(r) && !summaries.summaries[r.id],
+)!;
