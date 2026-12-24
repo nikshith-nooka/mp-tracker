@@ -14,3 +14,6 @@ test-results/
 playwright-report/
 # Downloaded source PDFs and API pages (python -m civic_ingest); never committed.
 .cache/
+# Written by apps/parliament/scripts/build-data.ts from data/parliament.
+apps/parliament/app/generated/
+apps/parliament/public/records/

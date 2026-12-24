@@ -1,0 +1,11 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "mp-tracker-parliament",
+  "main": "./workers/app.ts",
+  "compatibility_date": "2026-12-17",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  // One JSON file per question (public/records, written by scripts/build-data.ts)
+  // is a static asset; the question page reads it through this binding.
+  "assets": { "binding": "ASSETS" },
+}

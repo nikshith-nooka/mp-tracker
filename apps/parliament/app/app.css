@@ -1,0 +1,567 @@
+@import "tailwindcss";
+
+/* Self-hosted OFL fonts (licences in public/fonts), unicode-ranges from
+   @fontsource 5.3. Source Serif for everything we write; IBM Plex Mono only
+   for the reproduced text, whose spacing comes from the printed page. */
+@font-face {
+  font-family: "Source Serif 4";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/source-serif-4-latin-400-normal.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/source-serif-4-latin-600-normal.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+/* Latin Extended, for the rupee sign (U+20B9) the answers use often. */
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@theme {
+  /* Devanagari/Telugu: no text in those scripts is displayed yet (Hindi
+     answers are withheld, see textStatus); system faces cover names if any. */
+  --font-serif:
+    "Source Serif 4", Georgia, "Noto Serif Devanagari", "Noto Serif Telugu",
+    "Nirmala UI", serif;
+  --font-mono:
+    "IBM Plex Mono", ui-monospace, Menlo, Consolas, "Noto Sans Devanagari",
+    monospace;
+}
+
+/* The Rajya Sabha chamber: maroon upholstery, the Report's white page, its ink. */
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --ink: #3a1219;
+  --upholstery: #8e1b2e;
+  --leather: #f5e7e4;
+  --brass: #6f5310;
+  --muted: #6b4f55;
+  --note: #fbf3d9;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 106.25%; /* 17px */
+  line-height: 1.55;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  display: flex;
+  min-height: 100dvh;
+  flex-direction: column;
+}
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+h2 {
+  margin-top: 2.25rem;
+  font-size: 1.375rem;
+}
+a {
+  color: var(--upholstery);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+:focus-visible {
+  outline: 3px solid var(--upholstery);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+main:focus {
+  outline: none;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+.skip:focus {
+  top: 1rem;
+}
+
+/* Frame */
+.page {
+  width: min(100% - 2.5rem, 72rem);
+  margin-inline: auto;
+}
+.masthead {
+  border-top: 0.5rem solid var(--upholstery);
+}
+.masthead__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding-block: 1rem;
+}
+.wordmark {
+  color: var(--ink);
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.125rem;
+}
+.nav a {
+  display: inline-block;
+  padding-block: 0.375rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.nav a:hover,
+.nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: var(--upholstery);
+  text-decoration-thickness: 2px;
+}
+.main {
+  flex-grow: 1;
+  padding-block: 1.5rem 4rem;
+}
+.footer {
+  padding-block: 1.5rem 2.5rem;
+  border-top: 1px solid var(--muted);
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+.footer p {
+  max-width: 68ch;
+}
+.footer p + p {
+  margin-top: 0.5rem;
+}
+.footer strong {
+  color: var(--ink);
+}
+
+.title {
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.1;
+  max-width: 24ch;
+}
+.lede {
+  max-width: 62ch;
+  margin-top: 0.75rem;
+  font-size: 1.125rem;
+}
+.aside {
+  max-width: 62ch;
+  margin-block: 0.75rem;
+  color: var(--muted);
+}
+.prose {
+  max-width: 66ch;
+}
+.prose p,
+.prose ul,
+.prose blockquote {
+  margin-top: 0.875rem;
+}
+.prose ul {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+.prose blockquote {
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border-left: 3px solid var(--upholstery);
+}
+.prose blockquote p:first-child {
+  margin-top: 0;
+}
+
+/* Home */
+.hero {
+  padding-block: clamp(1rem, 5vw, 3rem) 0.5rem;
+}
+.hero__title {
+  max-width: 17ch;
+  font-size: clamp(2.375rem, 8.5vw, 4.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+}
+.browse {
+  margin-top: 3rem;
+}
+.days {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+  gap: 0.25rem 1.5rem;
+  margin-top: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+.days a {
+  display: inline-block;
+  padding-block: 0.25rem;
+}
+.browse__more {
+  margin-top: 1.25rem;
+  max-width: 62ch;
+}
+
+/* Search form */
+.finder {
+  max-width: 52rem;
+  margin-top: 1.5rem;
+}
+.finder label,
+.finder legend {
+  font-weight: 600;
+}
+.finder__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  margin-top: 0.375rem;
+}
+.finder input[type="search"],
+.finder select {
+  border: 2px solid var(--ink);
+  border-radius: 0.25rem;
+  background: var(--paper);
+  color: var(--ink);
+}
+.finder input[type="search"] {
+  flex: 1 1 16rem;
+  min-height: 3.25rem;
+  padding: 0 0.875rem;
+  font-size: 1.125rem;
+}
+.finder input::placeholder {
+  color: var(--muted);
+}
+.finder button {
+  flex: 0 0 auto;
+  min-height: 3.25rem;
+  padding: 0 1.375rem;
+  border-radius: 0.25rem;
+  background: var(--upholstery);
+  color: var(--paper);
+  font-weight: 600;
+  cursor: pointer;
+}
+.finder button:hover {
+  background: var(--ink);
+}
+.finder__filters {
+  display: grid;
+  gap: 0.75rem 1rem;
+  margin-top: 1.25rem;
+}
+@media (min-width: 48rem) {
+  .finder__filters {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .finder__filters legend {
+    grid-column: 1 / -1;
+  }
+}
+.finder__filters legend {
+  margin-bottom: 0.25rem;
+}
+.finder__filters label {
+  display: grid;
+  gap: 0.25rem;
+  font-weight: 400;
+}
+.finder select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0 0.5rem;
+}
+.finder__member {
+  margin-top: 1rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--leather);
+}
+
+.status {
+  margin-top: 2rem;
+  font-weight: 600;
+}
+
+/* Question lists: the number hangs in the margin, as on the printed list. */
+.qlist {
+  margin-top: 1rem;
+}
+.qlist__item {
+  display: grid;
+  grid-template-columns: 3.75rem minmax(0, 1fr);
+  gap: 0 0.75rem;
+  padding-block: 0.875rem;
+}
+.qlist__item + .qlist__item {
+  border-top: 1px solid var(--leather);
+}
+.qlist__no {
+  padding-top: 0.125rem;
+  color: var(--upholstery);
+  font-family: var(--font-mono);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+@media (min-width: 48rem) {
+  .qlist__item {
+    grid-template-columns: 5rem minmax(0, 1fr);
+    gap: 0 1.25rem;
+  }
+}
+.qlist__subject {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration-color: var(--upholstery);
+}
+.qlist__meta {
+  max-width: 70ch;
+  margin-top: 0.125rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+.qlist__flag {
+  margin-top: 0.25rem;
+  color: var(--brass);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.pager {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+/* Member and ministry pages */
+.index {
+  display: grid;
+  gap: 0.375rem 2rem;
+  margin-top: 1.5rem;
+}
+@media (min-width: 48rem) {
+  .index {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.index__n {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  white-space: nowrap;
+}
+.tables {
+  display: grid;
+  gap: 1.5rem 3rem;
+  align-items: start;
+  margin-top: 1.5rem;
+}
+@media (min-width: 60rem) {
+  .tables {
+    grid-template-columns: minmax(0, 22rem) minmax(0, 34rem);
+  }
+}
+.counts {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.counts caption {
+  padding-bottom: 0.375rem;
+  font-weight: 600;
+  text-align: left;
+}
+.counts th,
+.counts td {
+  padding: 0.375rem 0;
+  border-bottom: 1px solid var(--leather);
+  text-align: left;
+  vertical-align: top;
+}
+.counts thead th {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  font-weight: 400;
+}
+.counts tbody th {
+  padding-right: 1rem;
+  font-weight: 400;
+}
+.counts td,
+.counts thead th:last-child {
+  text-align: right;
+}
+.timeline__day {
+  margin-top: 1.75rem;
+}
+.timeline__date {
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid var(--upholstery);
+  font-size: 1.125rem;
+}
+.timeline__count {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+/* The question page: one answer sheet. */
+.sheet {
+  max-width: 60rem;
+}
+.sheet__no {
+  color: var(--upholstery);
+  font-family: var(--font-mono);
+  font-size: clamp(4rem, 19vw, 8.5rem);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.sheet__kind {
+  margin-top: 0.75rem;
+  color: var(--muted);
+}
+.sheet__subject {
+  max-width: 30ch;
+  margin-top: 0.25rem;
+  font-size: clamp(1.625rem, 5vw, 2.375rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.facts {
+  display: grid;
+  gap: 0.625rem;
+  margin-top: 1.5rem;
+}
+.facts > div {
+  display: grid;
+  gap: 0 1rem;
+}
+@media (min-width: 40rem) {
+  .facts > div {
+    grid-template-columns: 9rem minmax(0, 1fr);
+  }
+}
+.facts dt {
+  color: var(--muted);
+}
+.names li + li {
+  margin-top: 0.125rem;
+}
+.credit {
+  margin-top: 1.75rem;
+  padding: 1rem 1.125rem;
+  background: var(--leather);
+}
+.credit__line {
+  font-weight: 600;
+}
+.sources {
+  margin-top: 0.5rem;
+}
+.sources li + li {
+  margin-top: 0.25rem;
+}
+.check {
+  margin-top: 1.25rem;
+  padding: 1rem 1.125rem;
+  border: 2px solid var(--brass);
+  background: var(--note);
+}
+.check__lead {
+  font-weight: 600;
+}
+.check ul {
+  margin-top: 0.5rem;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+.summary {
+  margin-top: 1.75rem;
+  padding: 1rem 1.125rem;
+  border: 2px dashed var(--muted);
+}
+.summary h2 {
+  margin-top: 0;
+  font-size: 1.0625rem;
+}
+.summary p {
+  margin-top: 0.5rem;
+}
+.unverified {
+  margin-top: 1.5rem;
+}
+.unverified > summary {
+  cursor: pointer;
+  color: var(--upholstery);
+  font-weight: 600;
+}
+.verbatim {
+  margin-top: 0.5rem;
+  padding: 1rem;
+  border: 1px solid var(--leather);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+/* Tables keep their columns: no wrapping, scroll sideways instead. */
+.verbatim--table {
+  overflow-x: auto;
+  white-space: pre;
+  overflow-wrap: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

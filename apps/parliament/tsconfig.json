@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "include": ["**/*", ".react-router/types/**/*", "worker-configuration.d.ts"],
+  "exclude": ["build", "node_modules", "public"],
+  "compilerOptions": {
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "types": ["vite/client", "node"],
+    "jsx": "react-jsx",
+    "rootDirs": [".", "./.react-router/types"],
+    "allowImportingTsExtensions": true
+  }
+}
