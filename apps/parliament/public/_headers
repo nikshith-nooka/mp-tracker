@@ -1,0 +1,9 @@
+# Static assets (fonts, built JS/CSS, /records/*.json) skip the Worker, so they
+# get their headers here; pages get theirs, with a CSP nonce, in workers/app.ts.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -16,15 +16,21 @@
     "lint": "eslint .",
     "test": "turbo run test",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "e2e": "playwright test",
+    "e2e:prod": "playwright test -c playwright.prod.config.ts"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^24.19.5",
     "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
     "prettier": "^3.10.3",
     "turbo": "^2.11.17",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.77.0"
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
   }
 }

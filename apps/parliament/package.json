@@ -1,0 +1,29 @@
+{
+  "name": "@mp-tracker/parliament",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "node --experimental-strip-types --no-warnings scripts/build-data.ts",
+    "build": "npm run data && react-router build",
+    "dev": "npm run data && react-router dev",
+    "typecheck": "wrangler types && react-router typegen && tsc",
+    "lint": "eslint .",
+    "test": "vitest run --root app/lib --reporter=verbose"
+  },
+  "dependencies": {
+    "isbot": "^5.2.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.8"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.72.4",
+    "@react-router/dev": "^7.18.8",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.5",
+    "wrangler": "^4.177.0"
+  }
+}
