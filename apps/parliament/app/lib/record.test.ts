@@ -22,6 +22,12 @@ describe("textStatus: only the record's own flags decide", () => {
       textStatus({ has_unreliable_text: true, has_unextracted_table: true }),
     ).toBe("withheld");
   });
+  test("another question's sheet (issue #20) is withheld", () => {
+    expect(textStatus({ has_misaligned_text: true })).toBe("withheld");
+    expect(
+      textStatus({ has_misaligned_text: true, has_unextracted_table: true }),
+    ).toBe("withheld");
+  });
   test("tables and empty pages are unverified", () => {
     expect(textStatus({ has_unextracted_table: true })).toBe("unverified");
     expect(textStatus({ has_unextracted_page: true })).toBe("unverified");

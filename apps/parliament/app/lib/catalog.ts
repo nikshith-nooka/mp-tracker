@@ -144,10 +144,15 @@ export function buildCatalog(records: QuestionRecord[]): Catalog {
   const postings = new Map<string, number[]>();
   sorted.forEach((r, i) => {
     // The question text is searched even where it is withheld from display:
-    // a match only leads to the page, which then shows the PDF instead.
-    const text = [r.subject, r.ministry, ...r.members, r.question_text].join(
-      " ",
-    );
+    // a match only leads to the page, which then shows the PDF instead. Not
+    // where it is another question's sheet (issue #20): that would match the
+    // wrong question.
+    const text = [
+      r.subject,
+      r.ministry,
+      ...r.members,
+      r.has_misaligned_text ? "" : r.question_text,
+    ].join(" ");
     for (const w of new Set(tokens(text))) {
       const list = postings.get(w) ?? [];
       list.push(i);

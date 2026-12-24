@@ -40,9 +40,10 @@ export function readRecords(): QuestionRecord[] {
   return records;
 }
 
-/** No summary for text the record itself flags as garbled, OCR, missing a page or a table. */
+/** No summary for text the record itself flags as garbled, OCR, another question's (misaligned), missing a page or a table. */
 export const eligible = (r: QuestionRecord) =>
   !r.has_unreliable_text &&
+  !r.has_misaligned_text &&
   !r.has_ocr_text &&
   !r.has_unextracted_page &&
   !r.has_unextracted_table;

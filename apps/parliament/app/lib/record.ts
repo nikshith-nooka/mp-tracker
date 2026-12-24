@@ -33,9 +33,14 @@ export type QuestionRecord = {
     pages: [number, number];
     report_date: string;
     item_pdf_url?: string;
+    /** Issue #20: the Debates index's page range, where the text was taken from other (verified) pages. */
+    pages_index?: [number, number];
   };
   credit: string;
   has_unreliable_text?: boolean;
+  unreliable_reasons?: string[];
+  /** Issue #20: the text is (also) another question's answer sheet. */
+  has_misaligned_text?: boolean;
   has_ocr_text?: boolean;
   has_unextracted_page?: boolean;
   has_unextracted_table?: boolean;
@@ -48,7 +53,8 @@ export type QuestionRecord = {
 
 /**
  * How far the extracted text can be shown, from the record's own flags only:
- * - withheld: garbled (Hindi, glyph codes) or OCR; show the PDF, never the text.
+ * - withheld: garbled (Hindi, glyph codes), OCR, or another question's sheet
+ *   (misaligned); show the PDF, never the text.
  * - unverified: tables or empty pages; show the PDF first, the text only behind
  *   a label saying it is unverified.
  * - verified: no flag raised; the text is shown as the record holds it.
@@ -56,7 +62,8 @@ export type QuestionRecord = {
 export type TextStatus = "verified" | "unverified" | "withheld";
 
 export function textStatus(r: Partial<QuestionRecord>): TextStatus {
-  if (r.has_unreliable_text || r.has_ocr_text) return "withheld";
+  if (r.has_unreliable_text || r.has_ocr_text || r.has_misaligned_text)
+    return "withheld";
   if (r.has_unextracted_page || r.has_unextracted_table) return "unverified";
   return "verified";
 }

@@ -50,7 +50,10 @@ const SUMMARY_LABEL = "AI summary, may contain errors, read the official text";
 /** Why the record's own flags hold the text back, in plain words. */
 function reasons(r: QuestionRecord): string[] {
   return [
+    r.has_misaligned_text &&
+      "The extracted text is another question's answer sheet: the page range listed for this question does not match the PDF.",
     r.has_unreliable_text &&
+      (r.unreliable_reasons ?? ["garbled"]).some((x) => x !== "misaligned") &&
       "The extracted text is garbled (for example Hindi, or characters that came out as codes).",
     r.has_ocr_text &&
       "Some pages are scans; their text is machine-read and has errors.",
