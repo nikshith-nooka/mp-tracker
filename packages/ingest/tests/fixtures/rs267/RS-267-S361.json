@@ -28,6 +28,7 @@
   {
    "table": false,
    "no_text": false,
+   "hindi": false,
    "garbled": false,
    "ocr": false,
    "plain": false
@@ -35,6 +36,7 @@
   {
    "table": false,
    "no_text": false,
+   "hindi": false,
    "garbled": false,
    "ocr": false,
    "plain": false
@@ -42,6 +44,7 @@
   {
    "table": false,
    "no_text": false,
+   "hindi": false,
    "garbled": false,
    "ocr": false,
    "plain": false
@@ -49,6 +52,7 @@
   {
    "table": false,
    "no_text": false,
+   "hindi": false,
    "garbled": false,
    "ocr": false,
    "plain": false
@@ -56,6 +60,7 @@
   {
    "table": false,
    "no_text": false,
+   "hindi": false,
    "garbled": false,
    "ocr": false,
    "plain": false
