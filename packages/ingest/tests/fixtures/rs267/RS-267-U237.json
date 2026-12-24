@@ -28,6 +28,7 @@
   {
    "table": false,
    "no_text": false,
+   "hindi": false,
    "garbled": false,
    "ocr": true,
    "plain": false

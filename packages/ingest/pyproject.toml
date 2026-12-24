@@ -7,7 +7,7 @@ name = "mp-ingest"
 version = "0.0.0"
 description = "Rajya Sabha Debates PDFs to versioned JSON with count checks"
 requires-python = ">=3.11"
-dependencies = ["pypdf>=6"]
+dependencies = ["pypdf==7.4.2", "wordfreq==3.1.1"]
 
 [project.optional-dependencies]
 test = ["pytest>=8"]

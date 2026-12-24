@@ -11,7 +11,11 @@ range in that PDF. This module joins the two:
 
 Text is pypdf's layout-mode extraction of those pages (it keeps the reading
 order and table columns; the default mode put some "ANSWER" lines before the
-question). The only changes made to it are layout, never wording: the printed
+question), with word spaces taken from pypdf's plain mode (layout mode drops
+some, "islaidon" where the page prints "is laid on", and adds others, "eac h";
+see respace() and docs/TEXT_FIDELITY.md). The only changes made to it are
+layout, never wording: spaces inside a line follow plain mode's word breaks
+(inserted or removed, see respace()), the printed
 page-number line at the foot of each page is dropped, trailing spaces are
 stripped, the common left indent is removed, runs of blank lines become one,
 and leading/trailing blank lines are trimmed. Anything else must go in
@@ -28,9 +32,11 @@ import sys
 import textwrap
 import time
 import urllib.parse
+from functools import cache
 from pathlib import Path
 
 from pypdf import PdfReader
+from wordfreq import zipf_frequency
 
 INDEX_API = "https://integration.rajyasabha.digital/rsdebate/api/restv4/fetch/all"
 DATE_WISE_API = "https://sansad.in/api_rs/debate/date-wise-debate"
@@ -80,7 +86,78 @@ CORRECTIONS: dict[str, list[tuple[str, str, str]]] = {}
 # ("/g42/g50/g57", "/0/1/2/3") in plain mode, nothing in layout mode. Records
 # with any of these are flagged so the site sends readers to the PDF instead
 # of showing the text as verbatim.
-UNRELIABLE = re.compile(r"[\u0900-\u097f\u0100-\u024f\x00-\x08\x0b\x0c\x0e-\x1f\ufffd]|(?:/g?\d+){3,}")
+HINDI = re.compile(r"[\u0900-\u097f]")
+GARBLED = re.compile(r"[\u0100-\u024f\x00-\x08\x0b\x0c\x0e-\x1f\ufffd]|(?:/g?\d+){3,}")
+
+# Glued words: a token that is not an English word but splits into English
+# words, at least one a short function word ("ofthe", "islaidon",
+# "theMinister", "detailsof"). Word list: wordfreq's English frequencies
+# (zipf scale, pinned in pyproject.toml); a word "is" English at zipf >= 3.0
+# (about once per million words). See docs/TEXT_FIDELITY.md for how this was
+# tuned and what it misses.
+FUNCTION_WORDS = frozenset(
+    "a an the of in on to is are was were be been by for and or as at it its this "
+    "that with from not no has have had will may any all per so if".split()
+)
+# Tokens the rule above flags that are printed as one word (names, acronyms,
+# a printed misspelling), each checked against a page image of one occurrence
+# (docs/TEXT_FIDELITY.md). Exact case, so "onland" style common-word glue is
+# still caught.
+NOT_GLUED = frozenset(
+    "TOKHAN AWAS NoBroker inStem NOOR BEAS LeadIT CITIIS ALEAP FoundIt FOUNDIT "
+    "mechanisations IntelliSmart InnoFest ChipIN PRAYAS NELLOR ACARE AHELP ASIS "
+    "ATAS ITSSO SAMAON ASION inititatives antidysentrica".split()
+)
+
+
+def _zipf(word: str) -> float:
+    return zipf_frequency(word, "en")
+
+
+@cache
+def _split_words(token: str, first: bool = True) -> tuple[str, ...] | None:
+    """token as a run of two or more English words (longest first part
+    first), or None."""
+    if not token:
+        return ()
+    for i in range(len(token) - first, 0, -1):
+        part, last = token[:i], i == len(token)
+        if part in FUNCTION_WORDS:
+            ok = (part != "a" or first) and (part not in ("a", "an") or not last)
+        else:
+            ok = len(part) >= 4 and _zipf(part) >= 3.0
+        if ok and (rest := _split_words(token[i:], False)) is not None:
+            return (part, *rest)
+    return None
+
+
+@cache
+def _glued(token: str) -> bool:
+    if token[:1].isupper() and token[1:].islower():  # Titlecase: names
+        return False
+    if re.fullmatch(r"[A-Z]{2,}s", token):  # acronym plurals: ASHAs, ITIs
+        return False
+    t = token.lower()
+    if len(t) < 4 or token in NOT_GLUED:
+        return False
+    parts = _split_words(t)
+    if not parts or len(parts) < 2 or not FUNCTION_WORDS.intersection(parts):
+        return False
+    # A real word that splits ("into", "within", "thereof") is common;
+    # pure function-word glue ("ofthe" 3.3) is commoner on the web than mixed.
+    known = 3.5 if FUNCTION_WORDS.issuperset(parts) else 1.0
+    return _zipf(t) < known
+
+
+# Two or more two-decimal numbers run together, as when table cells merge:
+# "1.321.930.00" for the printed cells "1.32", "1.93", "0.00".
+_GLUED_NUMBERS = re.compile(r"(?<![\d.])(?:\d+\.\d{2}){2,}(?![\d.])")
+
+
+def glued_words(text: str) -> list[str]:
+    """Tokens of text that look like words (or table numbers) run together,
+    words first, each in order."""
+    return [w for w in re.findall(r"[A-Za-z]+", text) if _glued(w)] + _GLUED_NUMBERS.findall(text)
 
 _last_request = 0.0
 sys.setrecursionlimit(20_000)  # pypdf's layout mode recurses per nested q/Q
@@ -190,20 +267,91 @@ class _Warnings(logging.Handler):
         self.messages.append(record.getMessage())
 
 
-def _layout_text(page) -> tuple[str, bool]:
-    """Layout-mode text, or plain text (False) when layout mode fails or warns
-    that it dropped rotated text."""
+def respace(layout: str, plain: str) -> str:
+    """Layout text with the word spaces of plain-mode text.
+
+    pypdf's layout mode places text on a character grid and so drops some word
+    spaces ("islaidon") and adds others inside words ("e         -JP", "eac h",
+    "1 st" for a superscript). Plain mode spaces words by the PDF's own gaps.
+    Each layout line's characters (whitespace ignored) are looked up in the
+    page's plain text (whitespace ignored). Where the line is found, and every
+    place it is found agrees on the spacing, the line takes plain mode's word
+    breaks: a space is inserted inside a word where plain mode has whitespace,
+    and a layout gap is removed where plain mode has none, except a gap of two
+    or more spaces between two digits (table columns of numbers stay apart).
+    Plain mode also puts a space where the font changes ("Annexure ." after a
+    bold word) and before a superscript ordinal ("7 th"), so no space is
+    inserted before closing punctuation, after opening punctuation, or between
+    a digit and st/nd/rd/th.
+    A line not found that way is matched word by word, and only gets spaces
+    inserted. No character other than a space is added, changed, moved or
+    removed.
+    """
+    chars, breaks = [], set()
+    for ch in plain:
+        if ch.isspace():
+            breaks.add(len(chars))
+        else:
+            chars.append(ch)
+    flat = "".join(chars)
+
+    def cuts(key: str) -> set[tuple[int, ...]]:
+        return {
+            tuple(k - at for k in range(at + 1, at + len(key)) if k in breaks)
+            for at in (m.start() for m in re.finditer(re.escape(key), flat))
+        }
+
+    def spaced(word: str, cut: set[int], at: int) -> str:
+        return "".join(
+            (" " if j and at + j in cut and _may_split(word[:j], word[j:]) else "") + c
+            for j, c in enumerate(word)
+        )
+
+    out = []
+    for line in layout.split("\n"):
+        words = list(re.finditer(r"\S+", line))
+        found = cuts("".join(w[0] for w in words)) if words else set()
+        parts, pos, at = [], 0, 0
+        if len(found) == 1:
+            cut = set(found.pop())
+            for w in words:
+                gap = line[pos : w.start()]
+                joined = at and at not in cut and not (len(gap) > 1 and parts[-1][-1:].isdigit() and w[0][0].isdigit())
+                parts.append("" if joined else gap)
+                parts.append(spaced(w[0], cut, at))
+                at, pos = at + len(w[0]), w.end()
+        else:
+            for w in words:
+                parts.append(line[pos : w.start()])
+                one = cuts(w[0])
+                parts.append(spaced(w[0], set(one.pop()), 0) if len(one) == 1 else w[0])
+                pos = w.end()
+        parts.append(line[pos:])
+        out.append("".join(parts))
+    return "\n".join(out)
+
+
+def _may_split(left: str, right: str) -> bool:
+    """Whether plain mode's space between left and right can be a word space."""
+    if right[0] in ".,;:!?)]}\u201d\u2019\u037e" or left[-1] in "([{\u201c\u2018":  # \u037e: Greek ";"
+        return False
+    return not (left[-1].isdigit() and re.match(r"(st|nd|rd|th)\b", right))
+
+
+def _layout_text(page, plain: str) -> tuple[str, bool]:
+    """Layout-mode text with plain mode's word spaces (respace), or plain text
+    (False) when layout mode fails or warns that it dropped rotated text."""
     seen = _Warnings()
     logging.getLogger("pypdf").addHandler(seen)
     try:
         text = page.extract_text(extraction_mode="layout")
     except RecursionError:  # pypdf's layout mode on deeply nested pages
-        return page.extract_text(), False
+        return plain, False
     finally:
         logging.getLogger("pypdf").removeHandler(seen)
     if any("Rotated text" in m for m in seen.messages):
-        return page.extract_text(), False
-    return text, True
+        return plain, False
+    return respace(text, plain), True
 
 
 def printed_pages(reader: PdfReader, wanted: set[int]) -> dict[int, tuple[int, str, bool]]:
@@ -215,10 +363,11 @@ def printed_pages(reader: PdfReader, wanted: set[int]) -> dict[int, tuple[int, s
     (section title pages, some scanned or table pages) take their place in that
     sequence and keep all their text.
     """
-    texts, offsets = [], set()  # (printed number or None, page)
+    texts, offsets = [], set()  # (printed number or None, page, plain text)
     for i, page in enumerate(reader.pages):
-        n, _ = page_number(page.extract_text())  # the foot is reliable in plain mode
-        texts.append((n, page))
+        plain = page.extract_text()
+        n, _ = page_number(plain)  # the foot is reliable in plain mode
+        texts.append((n, page, plain))
         if n is not None:
             offsets.add(i - n)
             if n >= max(wanted):
@@ -231,7 +380,7 @@ def printed_pages(reader: PdfReader, wanted: set[int]) -> dict[int, tuple[int, s
         i = n + offset
         if not 0 <= i < len(texts):
             raise ValueError(f"printed page {n} is outside the PDF")
-        text, layout_ok = _layout_text(texts[i][1])
+        text, layout_ok = _layout_text(texts[i][1], texts[i][2])
         found[n] = (i, page_body(text, n), layout_ok)
     return found
 
@@ -308,7 +457,8 @@ def page_flags(page, body: str) -> dict:
     return {
         "table": rects >= 8 or lines >= 40,
         "no_text": len(body.strip()) < 20,
-        "garbled": UNRELIABLE.search(page.extract_text()) is not None,
+        "hindi": HINDI.search(plain := page.extract_text()) is not None,
+        "garbled": GARBLED.search(plain) is not None,
         "ocr": re.search(rb"(^|\s)3\s+Tr\b", ops) is not None,
     }
 
@@ -372,10 +522,20 @@ def build_record(ix: dict, text: str, day: dict, flags: list[dict]) -> dict:
         rec["has_unextracted_page"] = True
     if any(f["ocr"] for f in flags):
         rec["has_ocr_text"] = True  # a scan; its OCR layer is not the printed text
-    plain = any(f.get("plain") for f in flags)  # reading order not checked
-    garbled = any(f.get("garbled") for f in flags)
-    if UNRELIABLE.search(text) or rec.get("has_ocr_text") or plain or garbled:
+    reasons = [
+        reason
+        for reason, hit in (
+            ("hindi", HINDI.search(text) or any(f.get("hindi") for f in flags)),
+            ("garbled", GARBLED.search(text) or any(f.get("garbled") for f in flags)),
+            ("ocr", rec.get("has_ocr_text")),
+            ("layout_failed", any(f.get("plain") for f in flags)),  # reading order not checked
+            ("glued_words", glued_words(text)),
+        )
+        if hit
+    ]
+    if reasons:
         rec["has_unreliable_text"] = True
+        rec["unreliable_reasons"] = reasons
     return rec
 
 

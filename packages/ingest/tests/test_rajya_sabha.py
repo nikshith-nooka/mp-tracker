@@ -1,8 +1,9 @@
 """Rajya Sabha ingest: parsing helpers, checks, and golden records.
 
-Golden fixtures (tests/fixtures/rs267/<id>.txt) are pypdf's text of each page
-of the record in the daily Part-I PDF, pages separated by form feeds, page-number
-line included. Each was compared by eye with the PDF page; see GOLDEN below.
+Golden fixtures (tests/fixtures/rs267/<id>.txt) are the extracted text of each
+page of the record in the daily Part-I PDF (pypdf layout mode, word spaces from
+plain mode: _layout_text), pages separated by form feeds, page-number line
+included. Each was compared by eye with the PDF page; see GOLDEN below.
 """
 
 import json
@@ -16,10 +17,12 @@ from civic_ingest.rajya_sabha import (
     check,
     clean,
     credit,
+    glued_words,
     page_body,
     page_number,
     parse_cover,
     printed_members,
+    respace,
     split_text,
 )
 
@@ -80,6 +83,34 @@ def test_split_members_minister():
     assert printed_members("346 #  MS. INDU BALA GOSWAMI: \n", "346") == ["MS. INDU BALA GOSWAMI"]
     assert answered_by("MINISTER \n(SHRI JYOTIRADITYA M.\nSCINDIA)\n") == "SHRI JYOTIRADITYA M. SCINDIA"
     assert split_text("no answer line here") is None
+
+
+def test_respace_adds_plain_mode_spaces_only():
+    layout = "   (a)to (c)A Statement  islaidon the Table ofthe House.\n\n   ANSWER"
+    plain = "ANSWER\n(a) to (c) A Statement is laid on the Table of the House.\n34"
+    assert respace(layout, plain) == (
+        "   (a) to (c) A Statement  is laid on the Table of the House.\n\n   ANSWER"
+    )
+    # Gaps plain mode does not have are removed, except between numbers.
+    assert respace("The e       -JP and eac h 1 st", "The e-JP and each 1st") == "The e-JP and each 1st"
+    assert respace("1.32  1.930.00", "1.32 1.93 0.00") == "1.32  1.93 0.00"
+    assert respace("Total  1.32  1.93", "Total1.321.93") == "Total1.32  1.93"
+    # Plain mode's spaces at font changes and before superscripts are not taken.
+    assert respace("at Annexure. in the 7th round (ODF)", "at Annexure . in the 7 th round ( ODF )") == (
+        "at Annexure. in the 7th round (ODF)"
+    )
+    # A line plain mode reads in another order is matched word by word.
+    assert respace("Col1  Col2 1.930.00", "1.93 0.00 Col2 Col1") == "Col1  Col2 1.93 0.00"
+    # Found twice with different spacing: ambiguous, kept.
+    assert respace("ab", "a b ab") == "ab"
+
+
+def test_glued_words():
+    text = "(a)to (c)A Statement islaidon the Table ofthe House. theMinister detailsof"
+    assert glued_words(text) == ["islaidon", "ofthe", "theMinister", "detailsof"]
+    clean_text = "into within thereof cannot ASHAs ITIs Jharkhand Andaman eSanjeevani is laid on"
+    assert glued_words(clean_text) == []
+    assert glued_words("Total 1.321.930.00 on 04.03.2025, 1.32 1.93") == ["1.321.930.00"]
 
 
 def test_credit_fills_the_prescribed_form():
@@ -152,7 +183,8 @@ GOLDEN = {
         "answered_by": "SHRI ASHWINI VAISHNAW",
         "credit_tail": "No.24, Date 04.04.2025 from pg 1 to Pg 5",
         "question": ["*361. SHRI P. WILSON:", "Electronics Manufacturing Clusters (EMC 2.0) Scheme, if so, the details and locations thereof?"],
-        "answer": ["5 semiconductor units with cumulative investment of Rs 1.52 Lakh Crore have been approved under the Semicon India Programme."],
+        # The page prints a superscript "1st"; layout mode alone gave "1         st".
+        "answer": ["5 semiconductor units with cumulative investment of Rs 1.52 Lakh Crore have been approved under the Semicon India Programme.", "Notified on 1st April 2020 to provide financial incentive of 25%"],
         "flags": set(),
     },
     # A scan: its OCR layer reads "SHRI PANKAJ HA DHA" where the page prints
@@ -164,6 +196,7 @@ GOLDEN = {
         "question": [],
         "answer": [],
         "flags": {"has_ocr_text", "has_unreliable_text"},
+        "reasons": ["ocr"],
     },
 }
 FLAGS = {"has_unextracted_table", "has_unextracted_page", "has_ocr_text", "has_unreliable_text"}
@@ -201,8 +234,20 @@ def test_golden_record(rid):
     for s in g["answer"]:
         assert _norm(s) in _norm(rec["answer_text"])
     assert {k for k in rec if k in FLAGS} == g["flags"]
+    assert rec.get("unreliable_reasons", []) == g.get("reasons", [])
     # The committed data holds exactly what the fixture pages produce.
     assert _committed()[1][rid] == rec
+
+
+def test_text_shown_as_verbatim_has_no_glued_words():
+    """Records whose text the site shows (no has_unreliable_text) must not
+    contain words run together; flagged records say why."""
+    _, records = _committed()
+    shown = [r for r in records.values() if not r.get("has_unreliable_text")]
+    glued = {r["id"]: g for r in shown if (g := glued_words(r["question_text"] + "\n" + r["answer_text"]))}
+    assert glued == {}
+    for r in records.values():
+        assert bool(r.get("has_unreliable_text")) == bool(r.get("unreliable_reasons"))
 
 
 def test_committed_data_matches_index_and_credit_rules():
