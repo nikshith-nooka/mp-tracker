@@ -2,6 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, type Page, test } from "@playwright/test";
 import {
   clean,
+  rejected,
   summarised,
   summaryText,
   unsummarised,
@@ -97,14 +98,16 @@ test("an AI summary is labelled and sits beside the verbatim text", async ({
   ).toHaveCount(1);
 });
 
-test("a question without a summary shows no summary block", async ({
-  page,
-}) => {
-  await page.goto(`/questions/${unsummarised.id}`);
-  await expect(page.getByTestId("answer-text")).toBeVisible();
-  await expect(page.getByTestId("ai-summary")).toHaveCount(0);
-  await expect(page.getByText(/AI summary/)).toHaveCount(0);
-});
+for (const [what, r] of [
+  ["without a summary", unsummarised],
+  ["whose summary a reviewer rejected", rejected],
+] as const)
+  test(`a question ${what} shows no summary block`, async ({ page }) => {
+    await page.goto(`/questions/${r.id}`);
+    await expect(page.getByTestId("answer-text")).toBeVisible();
+    await expect(page.getByTestId("ai-summary")).toHaveCount(0);
+    await expect(page.getByText(/AI summary/)).toHaveCount(0);
+  });
 
 test("member page: descriptive counts, no rankings", async ({ page }) => {
   await page.goto("/members");
