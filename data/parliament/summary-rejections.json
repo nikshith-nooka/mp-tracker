@@ -148,5 +148,59 @@
   "source_sha256": "39f9853941d9e94924a26a9db649beb575496c619457bbe6c90ff317774a50f8",
   "reason": "misses (c): the answer is only 'Yes Sir', no steps to raise West Bengal's participation",
   "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U94",
+  "source_sha256": "d773503f00b23a9a891c42ddd47c2506581cbc4f85fb73252c0598076f7c95d0",
+  "reason": "'Nothing obvious' is wrong: the answer does not say whether Atal Bhujal Yojana will be extended (d); it is a pilot under impact assessment",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U440",
+  "source_sha256": "e370293d684d17151ddb57b1e2dfd6379ae2daa7bf131f44652bec201f7ea08c",
+  "reason": "misses the reasons vacancies increased (c) and whether ten lakh jobs were given (a): only 'several lakh' letters",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U979",
+  "source_sha256": "2658343bb78065a0cb35f36e899517792f81db3726c84828e80a8caadb092933",
+  "reason": "'Nothing obvious' is wrong: no survey details or State-wise data (a) are given",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1515",
+  "source_sha256": "f6f9df7f2317de7f24bf12023a1584257fab4b2982c37eaa03b39b6ded19c489",
+  "reason": "the gap it names (a census date) is not asked; the answer says the census is not declared yet",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1763",
+  "source_sha256": "31324554ee8e2552a04e2b24e46b165040de28d1e115cfa629057c18d29a2950",
+  "reason": "'Nothing obvious' is wrong: no pending infrastructure developments (c) are named",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1932",
+  "source_sha256": "3eb6df9f8d36ceec7ec3d50ac36d8c8734be6b9a12aa669625151b0eeb606d74",
+  "reason": "'Nothing obvious' is wrong: no new policy initiative (b) is named, only changes to the training",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2390",
+  "source_sha256": "a50a4d14cdabdb7e1f7b63f42b14b618c29ba329b2231b6c8ffd492a37a17a88",
+  "reason": "'Nothing obvious' is wrong: no plan to collaborate on AI and robotics skills (b), only summit discussion",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2613",
+  "source_sha256": "ea5eb60a2ddda0a59122637f7ca57534781e0486db10b5e7801aad3c84a20e09",
+  "reason": "lists the death count as unanswered, but the answer says it is not maintained centrally and no shelter-home deaths occurred",
+  "reviewed": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3340",
+  "source_sha256": "cad0c27e877d0f28c2a3036ab40a8853ffcd9a8c11fdbb70111afeb1252f802c",
+  "reason": "misses the impact of the tariff (a), which the answer does not give",
+  "reviewed": "2026-12-24"
  }
 ]
