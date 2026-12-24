@@ -32,6 +32,7 @@ import sys
 import textwrap
 import time
 import urllib.parse
+from collections import Counter
 from functools import cache
 from pathlib import Path
 
@@ -489,6 +490,55 @@ def ministry_from_sheet(index_ministry: str, question: str, number: str, known: 
     return header if header and header == will else index_ministry
 
 
+# Issue #20: the text must be this record's own answer sheet. On 2025-04-01 the
+# index's page ranges are 21 pages behind the Part-I PDF, so most records held
+# another question's sheet. A sheet prints "QUESTION NO. N" (spaces inside N
+# happen: "NO. 1      820") and a "N. SHRI …:" line; an oral answer prints
+# "*N. SHRI …". Spelled "QUESTION NO-1261", "#1671.", "1550. # SMT." too.
+_QNO = re.compile(r"QUESTION *NO\b[ .:\-–]*[#*]? *(\d(?: *\d){0,4})(?!\d)", re.I)
+_HONORIFIC = r"(?:SHRI|SHRIMATI|SMT|DR|MS|MR|MRS|KUMARI|SUSHRI|PROF|SANT)\b"
+_QLINE = re.compile(r"[#*]? *(\d{1,4}) *[#*]? *[.:)]? *[#*]? *(?=([A-Za-z]))")
+
+
+def question_numbers(text: str) -> list[str]:
+    """Question numbers the text prints as headers, in order: "QUESTION NO. N"
+    and lines starting "N. SHRI …" (any honorific)."""
+    found = []
+    for line in text.splitlines():
+        s = line.strip()
+        found += [n.replace(" ", "") for n in _QNO.findall(s)]
+        if (m := _QLINE.match(s)) and re.match(_HONORIFIC, s[m.end() :], re.I):
+            found.append(m[1])
+    return found
+
+
+def has_own_number(text: str, number: str) -> bool:
+    """Whether the text prints "QUESTION NO. <number>" or a line starting
+    "<number>." followed by a name (as printed_members reads it)."""
+    for line in text.splitlines():
+        s = line.strip()
+        if number in (n.replace(" ", "") for n in _QNO.findall(s)):
+            return True
+        if (m := _QLINE.match(s)) and m[1] == number:
+            return True
+    return False
+
+
+def misaligned(text: str, number: str, answer_type: str, reasons: list[str]) -> bool:
+    """Whether the text is (also) another question's: readable text without
+    this question's number, or a written answer whose first printed question
+    number is another one. Hindi or glyph-coded text often has no readable
+    number, so it is only judged by the second test. An oral answer's pages
+    end with the next question's start, and Hindi ones print their own number
+    in Devanagari, so it is only judged by the first."""
+    if not text.strip():
+        return False
+    if not {"hindi", "garbled"} & set(reasons) and not has_own_number(text, number):
+        return True
+    first = next(iter(question_numbers(text)), None)
+    return answer_type == "written" and first is not None and first != number
+
+
 def _ops(page) -> bytes:
     """Content-stream bytes of a page and of the Form XObjects it draws."""
     contents = page.get_contents()  # an empty ContentStream is falsy: test for None
@@ -528,9 +578,15 @@ def record_id(session: int, kind: str, number: str) -> str:
     return f"RS-{session}-{'S' if kind == 'starred' else 'U'}{number}"
 
 
-def build_record(ix: dict, text: str, day: dict, flags: list[dict], known: list[str]) -> dict:
+def build_record(
+    ix: dict, text: str, day: dict, flags: list[dict], known: list[str],
+    pages_index: list[int] | None = None, off_index: bool = False,
+) -> dict:
     """One output record from an index entry and the cleaned text of its pages.
-    known: every ministry name the index uses this session."""
+    known: every ministry name the index uses this session. pages_index: the
+    index's own range, when the text was taken from other (verified) pages;
+    off_index: the index's range is proven wrong and no other was verified,
+    so the text is flagged as misaligned (issue #20)."""
     kind = ix["questionType"].lower()
     number = ix["questionNo"]
     first, last = map(int, ix["pageNoFromTo"].split("-"))
@@ -563,6 +619,7 @@ def build_record(ix: dict, text: str, day: dict, flags: list[dict], known: list[
             "vol_or_session": day["vol"],
             "no": day["no"],
             "pages": [first, last],
+            **({"pages_index": pages_index} if pages_index else {}),
             "report_date": day["date"],
             "item_pdf_url": ix["files"][0],
         },
@@ -591,6 +648,10 @@ def build_record(ix: dict, text: str, day: dict, flags: list[dict], known: list[
         )
         if hit
     ]
+    if off_index or misaligned(text, number, rec["answer_type"], reasons):
+        rec["answered_by"] = None  # it would be read from another question's sheet
+        rec["has_misaligned_text"] = True
+        reasons.append("misaligned")
     if reasons:
         rec["has_unreliable_text"] = True
         rec["unreliable_reasons"] = reasons
@@ -612,6 +673,99 @@ def check(records: list[dict], expected: int) -> None:
             raise ValueError(f"{r['id']}: credit does not match its fields")
 
 
+_SHEET = re.compile(r"\b(UN)?STARRED *QUESTION *NO\b[ .:\-\u2013]*[#*]? *(\d(?: *\d){0,4})(?!\d)", re.I)
+
+
+def sheet_pages(reader: PdfReader) -> tuple[dict[tuple[str, str], int], int]:
+    """({(kind, number): first printed page whose plain text prints "STARRED
+    QUESTION NO. <number>" (or UNSTARRED)}, the last printed page number),
+    over the whole PDF."""
+    found: dict[tuple[str, str], int] = {}
+    last = 0
+    for page in reader.pages:
+        n, body = page_number(page.extract_text())
+        if n is None:
+            continue
+        last = max(last, n)
+        for un, num in _SHEET.findall(body):
+            found.setdefault(("unstarred" if un else "starred", num.replace(" ", "")), n)
+    return found, last
+
+
+def _pages(ix: dict) -> tuple[int, int]:
+    a, b = map(int, ix["pageNoFromTo"].split("-"))
+    return a, b
+
+
+def index_shift(ixs: list[dict], sheets: dict[tuple[str, str], int]) -> int:
+    """How many printed pages the index's ranges for one report are behind
+    its PDF (issue #20): the difference, shared by more than half of the
+    written answers found, between the page printing a sheet's "QUESTION NO."
+    and the index's first page for it; 0 otherwise."""
+    deltas = Counter(
+        sheets[k] - _pages(r)[0]
+        for r in ixs
+        if ANSWER_TYPE[r["debateTitleSubject"]] == "written"
+        and (k := (r["questionType"].lower(), r["questionNo"])) in sheets
+    )
+    shift, n = deltas.most_common(1)[0] if deltas else (0, 0)
+    return shift if n * 2 > sum(deltas.values()) else 0
+
+
+def own_sheet(rec: dict, next_page: str | None, day_numbers: set[str]) -> bool:
+    """Whether a record's text is its own answer sheet, whole: it prints the
+    record's number and subject, no other question number of that day, and
+    the page after it (None: none) starts something else: another question's
+    sheet or a section title."""
+    text = rec["question_text"] + "\n" + rec["answer_text"]
+    nxt = next_page.strip() if next_page is not None else ""
+    return (
+        not rec.get("has_misaligned_text")
+        and has_own_number(text, rec["number"])
+        and _key(rec["subject"]) in _key(text)
+        and not (set(question_numbers(text)) & day_numbers) - {rec["number"]}
+        and (
+            next_page is None
+            or bool(set(question_numbers(nxt)) - {rec["number"]})
+            or re.match(r"(WRITTEN|ORAL) ANSWERS", nxt) is not None
+        )
+    )
+
+
+def day_records(reader: PdfReader, ixs: list[dict], day: dict, known: list[str]) -> tuple[list[dict], int]:
+    """The records of one report, and the index's page shift for it. Where the
+    index's ranges are off (index_shift), each record takes its range moved by
+    the shift if that is its own sheet (own_sheet), keeping the index's range
+    as source.pages_index; otherwise its index range, flagged misaligned."""
+    sheets, last = sheet_pages(reader)
+    shift = index_shift(ixs, sheets)
+    wanted = {p for r in ixs for p in range(_pages(r)[0], _pages(r)[1] + 1)}
+    if shift:
+        wanted |= {p + shift for p in wanted} | {p + shift + 1 for p in wanted}
+        wanted &= set(range(1, last + 1))
+    pages = printed_pages(reader, wanted)
+    day_numbers = {r["questionNo"] for r in ixs}
+
+    def build(r: dict, a: int, b: int, **kw) -> dict:
+        text = clean("\n".join(pages[p][1] for p in range(a, b + 1)))
+        flags = [
+            page_flags(reader.pages[pages[p][0]], pages[p][1]) | {"plain": not pages[p][2]}
+            for p in range(a, b + 1)
+        ]
+        return build_record({**r, "pageNoFromTo": f"{a}-{b}"}, text, day, flags, known, **kw)
+
+    records = []
+    for r in sorted(ixs, key=_pages):
+        a, b = _pages(r)
+        if not shift:
+            records.append(build(r, a, b))
+            continue
+        moved = build(r, a + shift, b + shift, pages_index=[a, b])
+        nxt = pages[b + shift + 1][1] if b + shift + 1 in pages else None
+        records.append(moved if own_sheet(moved, nxt, day_numbers) else build(r, a, b, off_index=True))
+    return records, shift
+
+
 def ingest(session: int, cache: Path, fetched_on: str) -> dict:
     index, rows_count = fetch_index(session, cache)
     if unknown := {r["debateTitleSubject"] for r in index} - ANSWER_TYPE.keys():
@@ -628,20 +782,9 @@ def ingest(session: int, cache: Path, fetched_on: str) -> dict:
         vol, no = parse_cover(reader.pages[0].extract_text(), session, date)
         day = {"pdf_url": url, "pdf_sha256": sha256(pdf), "vol": vol, "no": no, "date": date}
         covers.setdefault(no, []).append(date)
-        wanted = set()
-        for r in by_report[date]:
-            a, b = map(int, r["pageNoFromTo"].split("-"))
-            wanted |= set(range(a, b + 1))
-        pages = printed_pages(reader, wanted)
-        for r in sorted(by_report[date], key=lambda r: tuple(map(int, r["pageNoFromTo"].split("-")))):
-            a, b = map(int, r["pageNoFromTo"].split("-"))
-            text = clean("\n".join(pages[p][1] for p in range(a, b + 1)))
-            flags = [
-                page_flags(reader.pages[pages[p][0]], pages[p][1]) | {"plain": not pages[p][2]}
-                for p in range(a, b + 1)
-            ]
-            records.append(build_record(r, text, day, flags, known))
-        print(f"{date}: Vol.{vol} No.{no}, {len(by_report[date])} records", flush=True)
+        recs, shift = day_records(reader, by_report[date], day, known)
+        records += recs
+        print(f"{date}: Vol.{vol} No.{no}, {len(recs)} records, index pages shifted by {shift}", flush=True)
     check(records, rows_count)
     meta = {
         "source_name": SOURCE_NAME,

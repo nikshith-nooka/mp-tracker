@@ -18,7 +18,11 @@ from civic_ingest.rajya_sabha import (
     clean,
     credit,
     glued_words,
+    has_own_number,
+    index_shift,
     ministry_from_sheet,
+    misaligned,
+    own_sheet,
     page_body,
     page_number,
     parse_cover,
@@ -200,7 +204,7 @@ GOLDEN = {
         "reasons": ["ocr"],
     },
 }
-FLAGS = {"has_unextracted_table", "has_unextracted_page", "has_ocr_text", "has_unreliable_text"}
+FLAGS = {"has_unextracted_table", "has_unextracted_page", "has_ocr_text", "has_misaligned_text", "has_unreliable_text"}
 
 
 def _norm(s):
@@ -294,3 +298,87 @@ def test_committed_ministry_is_the_sheet_rule_applied_to_the_index_value():
     known = sorted({r["ministry_index"] for r in records.values()})
     for r in records.values():
         assert r["ministry"] == ministry_from_sheet(r["ministry_index"], r["question_text"], r["number"], known), r["id"]
+
+
+# Issue #20. The start of RS-267-U3415's text before the fix: its index pages
+# (270-273) were the 2025-04-01 PDF's pages for Q3406.
+U3415_BEFORE = """                                       GOVERNMENT OF INDLA
+         MINISTRY  OF CONSUMER AFFAIRS. FOOD & PUBLIC  DISTRIBUTION
+                    DEPARTMENT OF FOOD AND PUBLIC DISTRIBUTION
+
+                                             RAJYA SABHA
+                                 UNSTARRED QUESTION NO. 3406
+                             TO BE ANSWERED ON IsT APRIL, 2025
+                                 E-KYC OF MIGRANT WORKERS
+
+3406 DR. ASHOK KUMAR MITTAL:
+
+        Will  the Minister of Consumer Affairs,  Food and Public Distribution  be pleased to
+state"""
+
+
+@pytest.mark.parametrize(
+    "text, number, answer_type, reasons, expected",
+    [
+        (U3415_BEFORE, "3415", "written", ["ocr"], True),  # another question's sheet
+        (U3415_BEFORE, "3406", "written", ["ocr"], False),  # the same text is Q3406's own
+        (SHEET.format(header="RAILWAYS", will="RAILWAYS"), "595", "written", [], False),
+        ("UNSTARRED QUESTION NO. 1      820\n1820. SHRI TIRUCHI SIVA:", "1820", "written", [], False),
+        ("QUESTION NO-1671\n#1671. SHRI SANDEEP KUMAR PATHAK", "1671", "written", [], False),
+        # Own number present, but the text starts with another sheet.
+        ("UNSTARRED QUESTION NO. 3363\n3363. SHRI A:\nUNSTARRED QUESTION NO. 3367\n3367. SHRI B:", "3367", "written", [], True),
+        # An oral answer runs into the next question: fine.
+        ("*14. SHRI A:\nsupplementaries\n*15. SHRI B:", "14", "oral", [], False),
+        # Unreadable text says nothing about its number; empty text neither.
+        ("/g42/g50/g57/g40", "1193", "written", ["garbled"], False),
+        ("", "84", "written", [], False),
+        # Continuation pages of another sheet: no number of its own.
+        ("(c) the table below ...\nTotal 12.00", "3416", "written", [], True),
+    ],
+)
+def test_misaligned(text, number, answer_type, reasons, expected):
+    assert misaligned(text, number, answer_type, reasons) is expected
+
+
+def _ix(n, pages, section="WRITTEN ANSWERS TO UNSTARRED QUESTIONS"):
+    return {"questionNo": n, "questionType": "Unstarred", "pageNoFromTo": pages, "debateTitleSubject": section}
+
+
+def test_index_shift_is_the_offset_most_written_sheets_share():
+    ixs = [_ix("1", "10-11"), _ix("2", "12-12"), _ix("3", "13-15"), _ix("9", "1-5", "ORAL ANSWERS TO QUESTIONS")]
+    sheets = {("unstarred", "1"): 31, ("unstarred", "2"): 33, ("unstarred", "3"): 37, ("unstarred", "9"): 2}
+    assert index_shift(ixs, sheets) == 21  # 3 is off by 24 (say, a scan) and 9 is oral: outvoted / ignored
+    assert index_shift(ixs, {("unstarred", "1"): 10, ("unstarred", "2"): 12}) == 0
+    assert index_shift(ixs, {("unstarred", "1"): 10, ("unstarred", "2"): 33}) == 0  # no majority
+    assert index_shift(ixs, {("starred", "1"): 31, ("starred", "2"): 33}) == 0  # another kind's sheets
+
+
+def test_own_sheet_needs_number_subject_and_a_clean_end():
+    rec = {"number": "3415", "subject": "CSR activities in rural areas", "answer_text": "(a) ...",
+           "question_text": "UNSTARRED QUESTION NO. 3415\nCSR activities in rural areas\n3415 Shri C. Ve. Shanmugam:"}
+    nxt = "UNSTARRED QUESTION NO. 3416\n3416. SHRI X:"
+    day = {"3414", "3415", "3416"}
+    assert own_sheet(rec, nxt, day)
+    assert own_sheet(rec, None, day)  # the last page of the PDF
+    assert own_sheet(rec, "WRITTEN ANSWERS TO STARRED QUESTIONS", day)  # a section title
+    assert not own_sheet(rec, "Annexure-II, Unstarred Question No. 3415 (continued)", day)  # it goes on
+    assert not own_sheet({**rec, "subject": "E-KYC of migrant workers"}, nxt, day)
+    assert not own_sheet({**rec, "answer_text": "UNSTARRED QUESTION NO. 3416"}, nxt, day)
+    assert not own_sheet({**rec, "question_text": U3415_BEFORE}, nxt, day)
+
+
+def test_committed_text_is_each_records_own_or_flagged():
+    """Shown text is never another question's; re-sliced text is the record's
+    own sheet, and its credit names the pages it came from."""
+    _, records = _committed()
+    for r in records.values():
+        text = r["question_text"] + "\n" + r["answer_text"]
+        if not r.get("has_misaligned_text"):
+            assert not misaligned(text, r["number"], r["answer_type"], r.get("unreliable_reasons", [])), r["id"]
+        else:
+            assert "misaligned" in r["unreliable_reasons"] and r["answered_by"] is None, r["id"]
+        if "pages_index" in r["source"]:
+            assert has_own_number(text, r["number"]) and not r.get("has_misaligned_text"), r["id"]
+            assert r["credit"].endswith(f"from pg {r['source']['pages'][0]} to Pg {r['source']['pages'][1]}")
+    u3415 = records["RS-267-U3415"]
+    assert "3406" not in u3415["question_text"]

@@ -2,6 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, type Page, test } from "@playwright/test";
 import {
   clean,
+  misaligned,
   rejected,
   summarised,
   summaryText,
@@ -55,6 +56,23 @@ test("garbled text is withheld: the note and the PDF instead", async ({
   await expect(
     page.getByRole("link", { name: /Official Report \(Part-I\)/ }),
   ).toHaveAttribute("href", withheld.source.pdf_url);
+  await expect(page.getByTestId("answer-text")).toHaveCount(0);
+  await expect(page.getByTestId("question-text")).toHaveCount(0);
+});
+
+test("another question's answer sheet is withheld, with the reason (issue #20)", async ({
+  page,
+}) => {
+  await page.goto(`/questions/${misaligned.id}`);
+  await expect(page.getByText(NOTE)).toBeVisible();
+  await expect(
+    page.getByText("The extracted text is another question's answer sheet", {
+      exact: false,
+    }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: /Official Report \(Part-I\)/ }),
+  ).toHaveAttribute("href", misaligned.source.pdf_url);
   await expect(page.getByTestId("answer-text")).toHaveCount(0);
   await expect(page.getByTestId("question-text")).toHaveCount(0);
 });

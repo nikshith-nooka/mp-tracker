@@ -22,6 +22,7 @@ export const records: Rec[] = index.shards.flatMap(
 );
 const FLAGS = [
   "has_unreliable_text",
+  "has_misaligned_text",
   "has_ocr_text",
   "has_unextracted_page",
   "has_unextracted_table",
@@ -41,6 +42,8 @@ export const clean = records.find(
     /^[A-Z ]{20,}$/.test(r.subject),
 )!;
 export const withheld = records.find((r) => r.has_unreliable_text)!;
+/** Issue #20: text that is another question's answer sheet. */
+export const misaligned = records.find((r) => r.has_misaligned_text)!;
 export const unverified = records.find(
   (r) => !r.has_unreliable_text && !r.has_ocr_text && r.has_unextracted_table,
 )!;

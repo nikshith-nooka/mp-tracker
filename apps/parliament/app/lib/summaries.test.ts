@@ -65,4 +65,9 @@ describe("summaryFor re-checks the stored text", () => {
   test("a flagged record gets no summary", () => {
     expect(summaryFor(store, [], { ...r, has_ocr_text: true })).toBeUndefined();
   });
+  test("a record holding another question's sheet gets no summary (issue #20)", () => {
+    expect(
+      summaryFor(store, [], { ...r, has_misaligned_text: true }),
+    ).toBeUndefined();
+  });
 });
