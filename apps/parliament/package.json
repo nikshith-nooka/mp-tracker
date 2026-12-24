@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "data": "node --experimental-strip-types --no-warnings scripts/build-data.ts",
+    "summarise": "node --experimental-strip-types --no-warnings scripts/summarise.ts",
     "build": "npm run data && react-router build",
     "dev": "npm run data && react-router dev",
     "typecheck": "wrangler types && react-router typegen && tsc",

@@ -534,6 +534,8 @@ main:focus {
 }
 .summary p {
   margin-top: 0.5rem;
+  /* Asked / Answered / Not answered, one per line. */
+  white-space: pre-line;
 }
 .unverified {
   margin-top: 1.5rem;
