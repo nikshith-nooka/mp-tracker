@@ -1,0 +1,5784 @@
+{
+  "about": "Reviewed map from each spelling in the records' `members` (as printed, or as the index gives it) to Rajya Sabha member numbers (mpsno) in members-official.json. how: exact = same letters once honorifics, dots and spaces are dropped (an honorific glued on, as in \"SHRIVAIKO\", counts); split = several exact names printed on one line; typo/variant/wrapped = reviewed by hand, reason in why. Spellings not matched stay as printed and are listed in unmatched.",
+  "source": "members-official.json (https://sansad.in/rs/members, fetched 2026-12-24)",
+  "counts": {
+    "spellings": 641,
+    "matched": 630,
+    "unmatched": 11,
+    "members": 171,
+    "how_exact": 566,
+    "how_split": 10,
+    "how_typo": 20,
+    "how_variant": 30,
+    "how_wrapped": 4
+  },
+  "aliases": {
+    "(OIH) DR. MEDHA VISHRAM KULKARNI": {
+      "mpsno": [
+        2605
+      ],
+      "names": [
+        "Kulkarni, Dr. Medha Vishram"
+      ],
+      "how": "variant",
+      "why": "\"DR. MEDHA VISHRAM KULKARNI\" printed after the mark \"(OIH)\" (RS-267-U1325)"
+    },
+    "(OIH) SHRI MITHLESH KUMAR": {
+      "mpsno": [
+        2555
+      ],
+      "names": [
+        "Kumar, Shri Mithlesh"
+      ],
+      "how": "variant",
+      "why": "\"SHRI MITHLESH KUMAR\" printed after the mark \"(OIH)\" (RS-267-U2755)"
+    },
+    "A. A. RAHIM": {
+      "mpsno": [
+        2514
+      ],
+      "names": [
+        "Rahim, Shri A. A."
+      ],
+      "how": "exact"
+    },
+    "A. D. SINGH": {
+      "mpsno": [
+        2458
+      ],
+      "names": [
+        "Singh, Shri A. D."
+      ],
+      "how": "exact"
+    },
+    "ADITYA PRASAD": {
+      "mpsno": [
+        2564
+      ],
+      "names": [
+        "Prasad, Shri Aditya"
+      ],
+      "how": "exact"
+    },
+    "AJEET MADHAVRAO GOPCHADE": {
+      "mpsno": [
+        2606
+      ],
+      "names": [
+        "Gopchade, Dr. Ajeet Madhavrao"
+      ],
+      "how": "exact"
+    },
+    "AKHILESH PRASAD SINGH": {
+      "mpsno": [
+        2377
+      ],
+      "names": [
+        "Singh, Shri Akhilesh Prasad"
+      ],
+      "how": "exact"
+    },
+    "AMAR PAL MAURYA": {
+      "mpsno": [
+        2611
+      ],
+      "names": [
+        "Maurya, Shri Amar Pal"
+      ],
+      "how": "exact"
+    },
+    "ANBUMANI RAMADOSS": {
+      "mpsno": [
+        1949
+      ],
+      "names": [
+        "Ramadoss, Dr. Anbumani"
+      ],
+      "how": "exact"
+    },
+    "ANIL KUMAR YADAV MANDADI": {
+      "mpsno": [
+        2610
+      ],
+      "names": [
+        "Mandadi, Shri Anil Kumar Yadav"
+      ],
+      "how": "exact"
+    },
+    "ANIL SUKHDEORAO BONDE": {
+      "mpsno": [
+        2543
+      ],
+      "names": [
+        "Bonde, Dr. Anil Sukhdeorao"
+      ],
+      "how": "exact"
+    },
+    "ASHOK KUMAR MITTAL": {
+      "mpsno": [
+        2518
+      ],
+      "names": [
+        "Mittal, Dr. Ashok Kumar"
+      ],
+      "how": "exact"
+    },
+    "ASHOKRAO SHANKARRAO CHAVAN": {
+      "mpsno": [
+        2607
+      ],
+      "names": [
+        "Chavan, Shri Ashokrao Shankarrao"
+      ],
+      "how": "exact"
+    },
+    "AYODHYA RAMI REDDY ALLA": {
+      "mpsno": [
+        2465
+      ],
+      "names": [
+        "Alla, Shri Ayodhya Rami Reddy"
+      ],
+      "how": "exact"
+    },
+    "BABUBHAI JESANGBHAI DESAI": {
+      "mpsno": [
+        2576
+      ],
+      "names": [
+        "Desai, Shri Babubhai Jesangbhai"
+      ],
+      "how": "exact"
+    },
+    "BABURAM NISHAD": {
+      "mpsno": [
+        2554
+      ],
+      "names": [
+        "Nishad, Shri Baburam"
+      ],
+      "how": "exact"
+    },
+    "BHIM SINGH": {
+      "mpsno": [
+        2590
+      ],
+      "names": [
+        "Singh, Dr. Bhim"
+      ],
+      "how": "exact"
+    },
+    "BHUBANESWAR KALITA": {
+      "mpsno": [
+        1034
+      ],
+      "names": [
+        "Kalita, Shri Bhubaneswar"
+      ],
+      "how": "exact"
+    },
+    "BIRENDRA PRASAD BAISHYA": {
+      "mpsno": [
+        2064
+      ],
+      "names": [
+        "Baishya, Shri Birendra Prasad"
+      ],
+      "how": "exact"
+    },
+    "BONDE": {
+      "mpsno": [
+        2543
+      ],
+      "names": [
+        "Bonde, Dr. Anil Sukhdeorao"
+      ],
+      "how": "wrapped",
+      "why": "second line of the wrapped name in RS-267-U1616 (see DR. ANIL SUKHDEORAO)"
+    },
+    "BRIJLAL": {
+      "mpsno": [
+        2488
+      ],
+      "names": [
+        "Lal, Shri Brij"
+      ],
+      "how": "exact"
+    },
+    "C. Ve. SHANMUGAM": {
+      "mpsno": [
+        2536
+      ],
+      "names": [
+        "Shanmugam, Shri C. Ve."
+      ],
+      "how": "exact"
+    },
+    "CHANDRAKANT HANDORE": {
+      "mpsno": [
+        2609
+      ],
+      "names": [
+        "Handore, Shri Chandrakant Damodar"
+      ],
+      "how": "variant",
+      "why": "as SHRI CHANDRAKANT HANDORE"
+    },
+    "DARSHANA SINGH": {
+      "mpsno": [
+        2553
+      ],
+      "names": [
+        "Singh, Smt. Darshana"
+      ],
+      "how": "exact"
+    },
+    "DEBASHISH SAMANTARAY": {
+      "mpsno": [
+        2622
+      ],
+      "names": [
+        "Samantaray, Shri Debashish"
+      ],
+      "how": "exact"
+    },
+    "DEREK O\"BRIEN": {
+      "mpsno": [
+        2181
+      ],
+      "names": [
+        "O' Brien, Shri Derek"
+      ],
+      "how": "exact"
+    },
+    "DHANANJAY BHIMRAO MAHADIK": {
+      "mpsno": [
+        2544
+      ],
+      "names": [
+        "Mahadik, Shri Dhananjay Bhimrao"
+      ],
+      "how": "exact"
+    },
+    "DHARMASTHALA VEERENDRA HEGGADE": {
+      "mpsno": [
+        2567
+      ],
+      "names": [
+        "Heggade, Dr. Dharmasthala Veerendra"
+      ],
+      "how": "exact"
+    },
+    "DIGVIJAY SINGH": {
+      "mpsno": [
+        2279
+      ],
+      "names": [
+        "Singh, Shri Digvijaya"
+      ],
+      "how": "variant",
+      "why": "\"Singh, Shri Digvijaya\" (2020-2026); the list's \"Singh, Shri Digvijay\" sat 2005-2009 only"
+    },
+    "DINESH SHARMA": {
+      "mpsno": [
+        2581
+      ],
+      "names": [
+        "Sharma, Dr. Dinesh"
+      ],
+      "how": "exact"
+    },
+    "DOLA SEN": {
+      "mpsno": [
+        2307
+      ],
+      "names": [
+        "Sen, Ms. Dola"
+      ],
+      "how": "exact"
+    },
+    "DORJEE TSHERING LEPCHA": {
+      "mpsno": [
+        2584
+      ],
+      "names": [
+        "Lepcha, Shri Dorjee Tshering"
+      ],
+      "how": "exact"
+    },
+    "DR AJEET MADHAVRAO GOPCHADE": {
+      "mpsno": [
+        2606
+      ],
+      "names": [
+        "Gopchade, Dr. Ajeet Madhavrao"
+      ],
+      "how": "exact"
+    },
+    "DR ASHOK KUMAR MITTAL": {
+      "mpsno": [
+        2518
+      ],
+      "names": [
+        "Mittal, Dr. Ashok Kumar"
+      ],
+      "how": "exact"
+    },
+    "DR SASMIT PATRA": {
+      "mpsno": [
+        2423
+      ],
+      "names": [
+        "Patra, Dr. Sasmit"
+      ],
+      "how": "exact"
+    },
+    "DR. AJEET MADHAVRAO GOPCHADE": {
+      "mpsno": [
+        2606
+      ],
+      "names": [
+        "Gopchade, Dr. Ajeet Madhavrao"
+      ],
+      "how": "exact"
+    },
+    "DR. ANBUMANI RAMADOSS": {
+      "mpsno": [
+        1949
+      ],
+      "names": [
+        "Ramadoss, Dr. Anbumani"
+      ],
+      "how": "exact"
+    },
+    "DR. ANIL SUKHDEORAO": {
+      "mpsno": [
+        2543
+      ],
+      "names": [
+        "Bonde, Dr. Anil Sukhdeorao"
+      ],
+      "how": "wrapped",
+      "why": "RS-267-U1616 prints \"DR. ANIL SUKHDEORAO\" / \"BONDE\" on two lines; the index names ANIL SUKHDEORAO BONDE"
+    },
+    "DR. ANIL SUKHDEORAO BONDE": {
+      "mpsno": [
+        2543
+      ],
+      "names": [
+        "Bonde, Dr. Anil Sukhdeorao"
+      ],
+      "how": "exact"
+    },
+    "DR. ASHOK KUMAR MITTAL": {
+      "mpsno": [
+        2518
+      ],
+      "names": [
+        "Mittal, Dr. Ashok Kumar"
+      ],
+      "how": "exact"
+    },
+    "DR. BHAGWAT KARAD": {
+      "mpsno": [
+        2440
+      ],
+      "names": [
+        "Karad, Dr. Bhagwat"
+      ],
+      "how": "exact"
+    },
+    "DR. BHIM SINGH": {
+      "mpsno": [
+        2590
+      ],
+      "names": [
+        "Singh, Dr. Bhim"
+      ],
+      "how": "exact"
+    },
+    "DR. DHARMASTHALA VEERENDRA HEGGADE": {
+      "mpsno": [
+        2567
+      ],
+      "names": [
+        "Heggade, Dr. Dharmasthala Veerendra"
+      ],
+      "how": "exact"
+    },
+    "DR. DINESH SHARMA": {
+      "mpsno": [
+        2581
+      ],
+      "names": [
+        "Sharma, Dr. Dinesh"
+      ],
+      "how": "exact"
+    },
+    "DR. FAUZIA KHAN": {
+      "mpsno": [
+        2441
+      ],
+      "names": [
+        "Khan, Dr. Fauzia"
+      ],
+      "how": "exact"
+    },
+    "DR. JOHN BRITTAS": {
+      "mpsno": [
+        2498
+      ],
+      "names": [
+        "Brittas, Dr. John"
+      ],
+      "how": "exact"
+    },
+    "DR. K. LAXMAN": {
+      "mpsno": [
+        2557
+      ],
+      "names": [
+        "Laxman, Dr. K."
+      ],
+      "how": "exact"
+    },
+    "DR. KALPANA SAINI": {
+      "mpsno": [
+        2560
+      ],
+      "names": [
+        "Saini, Dr. Kalpana"
+      ],
+      "how": "exact"
+    },
+    "DR. KANIMOZHI NVM SOMU": {
+      "mpsno": [
+        2505
+      ],
+      "names": [
+        "Somu, Dr. Kanimozhi NVN"
+      ],
+      "how": "typo",
+      "why": "NVN printed NVM; the index names KANIMOZHI NVN SOMU for RS-267-U2823"
+    },
+    "DR. KANIMOZHI NVN SOMU": {
+      "mpsno": [
+        2505
+      ],
+      "names": [
+        "Somu, Dr. Kanimozhi NVN"
+      ],
+      "how": "exact"
+    },
+    "DR. KANIMOZHINVN SOMU": {
+      "mpsno": [
+        2505
+      ],
+      "names": [
+        "Somu, Dr. Kanimozhi NVN"
+      ],
+      "how": "exact"
+    },
+    "DR. LAXMIKANT BAJPAYEE": {
+      "mpsno": [
+        2558
+      ],
+      "names": [
+        "Bajpai, Dr. Laxmi Kant"
+      ],
+      "how": "variant",
+      "why": "\"Laxmikant Bajpayee\" is printed for \"Bajpai, Dr. Laxmi Kant\"; the only Bajpai in the session list"
+    },
+    "DR. M. THAMBIDURAI": {
+      "mpsno": [
+        2451
+      ],
+      "names": [
+        "Thambi Durai, Dr. M."
+      ],
+      "how": "exact"
+    },
+    "DR. MEDHA VISHRAM KULKARNI": {
+      "mpsno": [
+        2605
+      ],
+      "names": [
+        "Kulkarni, Dr. Medha Vishram"
+      ],
+      "how": "exact"
+    },
+    "DR. PARMAR JASHVANTHSINH SALAMSINH": {
+      "mpsno": [
+        2595
+      ],
+      "names": [
+        "Salamsinh, Dr. Parmar Jashvantsinh"
+      ],
+      "how": "typo",
+      "why": "extra H; the index names PARMAR JASHVANTSINH SALAMSINH for RS-267-U3165"
+    },
+    "DR. PARMAR JASHVANTSINH SALAMSINH": {
+      "mpsno": [
+        2595
+      ],
+      "names": [
+        "Salamsinh, Dr. Parmar Jashvantsinh"
+      ],
+      "how": "exact"
+    },
+    "DR. RADHA MOHAN DAS AGRAWAL": {
+      "mpsno": [
+        2556
+      ],
+      "names": [
+        "Agrawal, Dr. Radha Mohan Das"
+      ],
+      "how": "exact"
+    },
+    "DR. SASMIT PATRA": {
+      "mpsno": [
+        2423
+      ],
+      "names": [
+        "Patra, Dr. Sasmit"
+      ],
+      "how": "exact"
+    },
+    "DR. SIKANDER KUMAR": {
+      "mpsno": [
+        2512
+      ],
+      "names": [
+        "Kumar, Dr. Sikander"
+      ],
+      "how": "exact"
+    },
+    "DR. SUDHANSHU TRIVEDI": {
+      "mpsno": [
+        2436
+      ],
+      "names": [
+        "Trivedi, Dr. Sudhanshu"
+      ],
+      "how": "exact"
+    },
+    "DR. SUMER SINGH SOLANKI": {
+      "mpsno": [
+        2474
+      ],
+      "names": [
+        "Solanki, Dr. Sumer Singh"
+      ],
+      "how": "exact"
+    },
+    "DR. SYED NASEER HUSSAIN": {
+      "mpsno": [
+        2386
+      ],
+      "names": [
+        "Hussain, Dr. Syed Naseer"
+      ],
+      "how": "exact"
+    },
+    "DR. V. SIVADASAN": {
+      "mpsno": [
+        2499
+      ],
+      "names": [
+        "Sivadasan, Dr. V."
+      ],
+      "how": "exact"
+    },
+    "DR. VIKRAMJIT SINGH SAHNEY": {
+      "mpsno": [
+        2546
+      ],
+      "names": [
+        "Sahney, Dr. Vikramjit Singh"
+      ],
+      "how": "exact"
+    },
+    "DR.AJEETMADHAVRAO GOPCHADE": {
+      "mpsno": [
+        2606
+      ],
+      "names": [
+        "Gopchade, Dr. Ajeet Madhavrao"
+      ],
+      "how": "exact"
+    },
+    "DR.FAUZIAKHAN": {
+      "mpsno": [
+        2441
+      ],
+      "names": [
+        "Khan, Dr. Fauzia"
+      ],
+      "how": "exact"
+    },
+    "DR.KALPANA SAINI": {
+      "mpsno": [
+        2560
+      ],
+      "names": [
+        "Saini, Dr. Kalpana"
+      ],
+      "how": "exact"
+    },
+    "DR.KALPANASAINI": {
+      "mpsno": [
+        2560
+      ],
+      "names": [
+        "Saini, Dr. Kalpana"
+      ],
+      "how": "exact"
+    },
+    "DR.KANIMOZHINVNSOMU": {
+      "mpsno": [
+        2505
+      ],
+      "names": [
+        "Somu, Dr. Kanimozhi NVN"
+      ],
+      "how": "exact"
+    },
+    "DR.M. THAMBIDURAI": {
+      "mpsno": [
+        2451
+      ],
+      "names": [
+        "Thambi Durai, Dr. M."
+      ],
+      "how": "exact"
+    },
+    "DR.MEDHA VISHRAM KULKARNI": {
+      "mpsno": [
+        2605
+      ],
+      "names": [
+        "Kulkarni, Dr. Medha Vishram"
+      ],
+      "how": "exact"
+    },
+    "DR.PARMAR JASHVANTSINH SALAMSINH": {
+      "mpsno": [
+        2595
+      ],
+      "names": [
+        "Salamsinh, Dr. Parmar Jashvantsinh"
+      ],
+      "how": "exact"
+    },
+    "DR.SIKANDER KUMAR": {
+      "mpsno": [
+        2512
+      ],
+      "names": [
+        "Kumar, Dr. Sikander"
+      ],
+      "how": "exact"
+    },
+    "DRASHOK KUMAR MITTAL": {
+      "mpsno": [
+        2518
+      ],
+      "names": [
+        "Mittal, Dr. Ashok Kumar"
+      ],
+      "how": "exact"
+    },
+    "Dr. AJEET MADHAVRAO GOPCHADE": {
+      "mpsno": [
+        2606
+      ],
+      "names": [
+        "Gopchade, Dr. Ajeet Madhavrao"
+      ],
+      "how": "exact"
+    },
+    "Dr. ANBUMANI RAMADOSS": {
+      "mpsno": [
+        1949
+      ],
+      "names": [
+        "Ramadoss, Dr. Anbumani"
+      ],
+      "how": "exact"
+    },
+    "Dr. ASHOK KUMAR MITTAL": {
+      "mpsno": [
+        2518
+      ],
+      "names": [
+        "Mittal, Dr. Ashok Kumar"
+      ],
+      "how": "exact"
+    },
+    "Dr. Ajeet Madhavrao Gopchade": {
+      "mpsno": [
+        2606
+      ],
+      "names": [
+        "Gopchade, Dr. Ajeet Madhavrao"
+      ],
+      "how": "exact"
+    },
+    "Dr. Anbumani Ramadoss": {
+      "mpsno": [
+        1949
+      ],
+      "names": [
+        "Ramadoss, Dr. Anbumani"
+      ],
+      "how": "exact"
+    },
+    "Dr. Anil Sukhdeorao Bonde": {
+      "mpsno": [
+        2543
+      ],
+      "names": [
+        "Bonde, Dr. Anil Sukhdeorao"
+      ],
+      "how": "exact"
+    },
+    "Dr. Ashok Kumar Mittal": {
+      "mpsno": [
+        2518
+      ],
+      "names": [
+        "Mittal, Dr. Ashok Kumar"
+      ],
+      "how": "exact"
+    },
+    "Dr. BHIM SINGH": {
+      "mpsno": [
+        2590
+      ],
+      "names": [
+        "Singh, Dr. Bhim"
+      ],
+      "how": "exact"
+    },
+    "Dr. Bhagwat Karad": {
+      "mpsno": [
+        2440
+      ],
+      "names": [
+        "Karad, Dr. Bhagwat"
+      ],
+      "how": "exact"
+    },
+    "Dr. Bhim Singh": {
+      "mpsno": [
+        2590
+      ],
+      "names": [
+        "Singh, Dr. Bhim"
+      ],
+      "how": "exact"
+    },
+    "Dr. Dharmasthala Veerendra Heggade": {
+      "mpsno": [
+        2567
+      ],
+      "names": [
+        "Heggade, Dr. Dharmasthala Veerendra"
+      ],
+      "how": "exact"
+    },
+    "Dr. Dinesh Sharma": {
+      "mpsno": [
+        2581
+      ],
+      "names": [
+        "Sharma, Dr. Dinesh"
+      ],
+      "how": "exact"
+    },
+    "Dr. FAUZIA KHAN": {
+      "mpsno": [
+        2441
+      ],
+      "names": [
+        "Khan, Dr. Fauzia"
+      ],
+      "how": "exact"
+    },
+    "Dr. Fauzia Khan": {
+      "mpsno": [
+        2441
+      ],
+      "names": [
+        "Khan, Dr. Fauzia"
+      ],
+      "how": "exact"
+    },
+    "Dr. John Brittas": {
+      "mpsno": [
+        2498
+      ],
+      "names": [
+        "Brittas, Dr. John"
+      ],
+      "how": "exact"
+    },
+    "Dr. John BriƩas": {
+      "mpsno": [
+        2498
+      ],
+      "names": [
+        "Brittas, Dr. John"
+      ],
+      "how": "exact"
+    },
+    "Dr. K. LAXMAN": {
+      "mpsno": [
+        2557
+      ],
+      "names": [
+        "Laxman, Dr. K."
+      ],
+      "how": "exact"
+    },
+    "Dr. K. Laxman": {
+      "mpsno": [
+        2557
+      ],
+      "names": [
+        "Laxman, Dr. K."
+      ],
+      "how": "exact"
+    },
+    "Dr. KALPANA SAINI": {
+      "mpsno": [
+        2560
+      ],
+      "names": [
+        "Saini, Dr. Kalpana"
+      ],
+      "how": "exact"
+    },
+    "Dr. KANIMOZHI NVN SOMU": {
+      "mpsno": [
+        2505
+      ],
+      "names": [
+        "Somu, Dr. Kanimozhi NVN"
+      ],
+      "how": "exact"
+    },
+    "Dr. Kalpana Saini": {
+      "mpsno": [
+        2560
+      ],
+      "names": [
+        "Saini, Dr. Kalpana"
+      ],
+      "how": "exact"
+    },
+    "Dr. Kanimozhi NVN Somu": {
+      "mpsno": [
+        2505
+      ],
+      "names": [
+        "Somu, Dr. Kanimozhi NVN"
+      ],
+      "how": "exact"
+    },
+    "Dr. LAXMIKANT BAJPAYEE": {
+      "mpsno": [
+        2558
+      ],
+      "names": [
+        "Bajpai, Dr. Laxmi Kant"
+      ],
+      "how": "variant",
+      "why": "as DR. LAXMIKANT BAJPAYEE"
+    },
+    "Dr. Laxmikant Bajpayee": {
+      "mpsno": [
+        2558
+      ],
+      "names": [
+        "Bajpai, Dr. Laxmi Kant"
+      ],
+      "how": "variant",
+      "why": "as DR. LAXMIKANT BAJPAYEE"
+    },
+    "Dr. M. THAMBIDURAI": {
+      "mpsno": [
+        2451
+      ],
+      "names": [
+        "Thambi Durai, Dr. M."
+      ],
+      "how": "exact"
+    },
+    "Dr. M. Thambidurai": {
+      "mpsno": [
+        2451
+      ],
+      "names": [
+        "Thambi Durai, Dr. M."
+      ],
+      "how": "exact"
+    },
+    "Dr. MEDHA VISHRAM KULKARNI": {
+      "mpsno": [
+        2605
+      ],
+      "names": [
+        "Kulkarni, Dr. Medha Vishram"
+      ],
+      "how": "exact"
+    },
+    "Dr. Medha Vishram Kulkarni": {
+      "mpsno": [
+        2605
+      ],
+      "names": [
+        "Kulkarni, Dr. Medha Vishram"
+      ],
+      "how": "exact"
+    },
+    "Dr. Parmar Jashvantsinh Salamsinh": {
+      "mpsno": [
+        2595
+      ],
+      "names": [
+        "Salamsinh, Dr. Parmar Jashvantsinh"
+      ],
+      "how": "exact"
+    },
+    "Dr. Radha Mohan Das Agrawal": {
+      "mpsno": [
+        2556
+      ],
+      "names": [
+        "Agrawal, Dr. Radha Mohan Das"
+      ],
+      "how": "exact"
+    },
+    "Dr. SYED NASEER HUSSAIN": {
+      "mpsno": [
+        2386
+      ],
+      "names": [
+        "Hussain, Dr. Syed Naseer"
+      ],
+      "how": "exact"
+    },
+    "Dr. Sasmit Patra": {
+      "mpsno": [
+        2423
+      ],
+      "names": [
+        "Patra, Dr. Sasmit"
+      ],
+      "how": "exact"
+    },
+    "Dr. Sikander Kumar": {
+      "mpsno": [
+        2512
+      ],
+      "names": [
+        "Kumar, Dr. Sikander"
+      ],
+      "how": "exact"
+    },
+    "Dr. Sumer Singh Solanki": {
+      "mpsno": [
+        2474
+      ],
+      "names": [
+        "Solanki, Dr. Sumer Singh"
+      ],
+      "how": "exact"
+    },
+    "Dr. Syed Naseer Hussain": {
+      "mpsno": [
+        2386
+      ],
+      "names": [
+        "Hussain, Dr. Syed Naseer"
+      ],
+      "how": "exact"
+    },
+    "Dr. V. Sivadasan": {
+      "mpsno": [
+        2499
+      ],
+      "names": [
+        "Sivadasan, Dr. V."
+      ],
+      "how": "exact"
+    },
+    "Dr. V. Sivadassan": {
+      "mpsno": [
+        2499
+      ],
+      "names": [
+        "Sivadasan, Dr. V."
+      ],
+      "how": "typo",
+      "why": "extra S; the index names V. Sivadasan for RS-267-U216"
+    },
+    "Dr. Vikramjit Singh Sahney": {
+      "mpsno": [
+        2546
+      ],
+      "names": [
+        "Sahney, Dr. Vikramjit Singh"
+      ],
+      "how": "exact"
+    },
+    "Dr.AjeetMadhavraoGopchade": {
+      "mpsno": [
+        2606
+      ],
+      "names": [
+        "Gopchade, Dr. Ajeet Madhavrao"
+      ],
+      "how": "exact"
+    },
+    "Dr.AnilSukhdeoraoBonde": {
+      "mpsno": [
+        2543
+      ],
+      "names": [
+        "Bonde, Dr. Anil Sukhdeorao"
+      ],
+      "how": "exact"
+    },
+    "Dr.BhimSingh": {
+      "mpsno": [
+        2590
+      ],
+      "names": [
+        "Singh, Dr. Bhim"
+      ],
+      "how": "exact"
+    },
+    "Dr.K.Laxman": {
+      "mpsno": [
+        2557
+      ],
+      "names": [
+        "Laxman, Dr. K."
+      ],
+      "how": "exact"
+    },
+    "FAUZIA KHAN": {
+      "mpsno": [
+        2441
+      ],
+      "names": [
+        "Khan, Dr. Fauzia"
+      ],
+      "how": "exact"
+    },
+    "G.C. CHANDRASHEKHAR": {
+      "mpsno": [
+        2384
+      ],
+      "names": [
+        "Chandrashekhar, Shri G.C."
+      ],
+      "how": "exact"
+    },
+    "GEETA ALIAS CHANDRAPRABHA": {
+      "mpsno": [
+        2487
+      ],
+      "names": [
+        "Chandraprabha, Smt. Geeta Alias"
+      ],
+      "how": "exact"
+    },
+    "GOLLA BABURAO": {
+      "mpsno": [
+        2586
+      ],
+      "names": [
+        "Baburao, Shri Golla"
+      ],
+      "how": "exact"
+    },
+    "GULAM ALI": {
+      "mpsno": [
+        2572
+      ],
+      "names": [
+        "Ali, Shri Gulam"
+      ],
+      "how": "exact"
+    },
+    "HARIS BEERAN": {
+      "mpsno": [
+        2631
+      ],
+      "names": [
+        "Beeran, Shri Haris"
+      ],
+      "how": "exact"
+    },
+    "HARSH MAHAJAN": {
+      "mpsno": [
+        2598
+      ],
+      "names": [
+        "Mahajan, Shri Harsh"
+      ],
+      "how": "exact"
+    },
+    "INDU BALA GOSWAMI": {
+      "mpsno": [
+        2463
+      ],
+      "names": [
+        "Goswami, Ms. Indu Bala"
+      ],
+      "how": "exact"
+    },
+    "IRANNA KADADI": {
+      "mpsno": [
+        2481
+      ],
+      "names": [
+        "Kadadi, Shri Iranna"
+      ],
+      "how": "exact"
+    },
+    "JAGGESH": {
+      "mpsno": [
+        2538
+      ],
+      "names": [
+        "Jaggesh, Shri"
+      ],
+      "how": "exact"
+    },
+    "JAVED ALI KHAN": {
+      "mpsno": [
+        2295
+      ],
+      "names": [
+        "Khan, Shri Javed Ali"
+      ],
+      "how": "exact"
+    },
+    "JEBI MATHER HISHAM": {
+      "mpsno": [
+        2513
+      ],
+      "names": [
+        "Mather Hisham, Smt. Jebi"
+      ],
+      "how": "exact"
+    },
+    "JOHN BRITTAS": {
+      "mpsno": [
+        2498
+      ],
+      "names": [
+        "Brittas, Dr. John"
+      ],
+      "how": "exact"
+    },
+    "JOSE K. MANI": {
+      "mpsno": [
+        2416
+      ],
+      "names": [
+        "Mani, Shri Jose K."
+      ],
+      "how": "exact"
+    },
+    "K. LAXMAN": {
+      "mpsno": [
+        2557
+      ],
+      "names": [
+        "Laxman, Dr. K."
+      ],
+      "how": "exact"
+    },
+    "K.R. SURESH REDDY": {
+      "mpsno": [
+        2464
+      ],
+      "names": [
+        "Reddy, Shri K.R. Suresh"
+      ],
+      "how": "exact"
+    },
+    "K.R.N. RAJESHKUMAR": {
+      "mpsno": [
+        2506
+      ],
+      "names": [
+        "Rajeshkumar, Shri K.R.N."
+      ],
+      "how": "exact"
+    },
+    "KALPANA SAINI": {
+      "mpsno": [
+        2560
+      ],
+      "names": [
+        "Saini, Dr. Kalpana"
+      ],
+      "how": "exact"
+    },
+    "KANIMOZHI NVN SOMU": {
+      "mpsno": [
+        2505
+      ],
+      "names": [
+        "Somu, Dr. Kanimozhi NVN"
+      ],
+      "how": "exact"
+    },
+    "KARTIKEYA SHARMA": {
+      "mpsno": [
+        2571
+      ],
+      "names": [
+        "Sharma, Shri Kartikeya"
+      ],
+      "how": "exact"
+    },
+    "KAVITA PATIDAR": {
+      "mpsno": [
+        2532
+      ],
+      "names": [
+        "Patidar, Dr. Kavita"
+      ],
+      "how": "exact"
+    },
+    "KESRIDEVSINH JHALA": {
+      "mpsno": [
+        2579
+      ],
+      "names": [
+        "Jhala, Shri Kesridevsinh"
+      ],
+      "how": "exact"
+    },
+    "KIRAN CHOUDHRY": {
+      "mpsno": [
+        2635
+      ],
+      "names": [
+        "Choudhry, Smt. Kiran"
+      ],
+      "how": "exact"
+    },
+    "KUNWAR RATANJEET PRATAP NARAYAN": {
+      "mpsno": [
+        2614
+      ],
+      "names": [
+        "Singh, Shri Ratanjit Pratap Narain"
+      ],
+      "how": "variant",
+      "why": "the Debates index form of SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
+    },
+    "LAXMIKANT BAJPAYEE": {
+      "mpsno": [
+        2558
+      ],
+      "names": [
+        "Bajpai, Dr. Laxmi Kant"
+      ],
+      "how": "variant",
+      "why": "as DR. LAXMIKANT BAJPAYEE"
+    },
+    "M. MOHAMED ABDULLA": {
+      "mpsno": [
+        2502
+      ],
+      "names": [
+        "Abdulla, Shri M. Mohamed"
+      ],
+      "how": "exact"
+    },
+    "M. SHANMUGAM": {
+      "mpsno": [
+        2428
+      ],
+      "names": [
+        "Shanmugam, Shri M."
+      ],
+      "how": "exact"
+    },
+    "M. THAMBI DURAI": {
+      "mpsno": [
+        2451
+      ],
+      "names": [
+        "Thambi Durai, Dr. M."
+      ],
+      "how": "exact"
+    },
+    "MADAN RATHORE": {
+      "mpsno": [
+        2625
+      ],
+      "names": [
+        "Rathore, Shri Madan"
+      ],
+      "how": "exact"
+    },
+    "MAHENDRA BHATT": {
+      "mpsno": [
+        2618
+      ],
+      "names": [
+        "Bhatt, Shri Mahendra"
+      ],
+      "how": "exact"
+    },
+    "MAHUA MAJI": {
+      "mpsno": [
+        2565
+      ],
+      "names": [
+        "Maji, Smt. Mahua"
+      ],
+      "how": "exact"
+    },
+    "MALLIKARJUN KHARGE": {
+      "mpsno": [
+        2482
+      ],
+      "names": [
+        "Kharge, Shri Mallikarjun"
+      ],
+      "how": "exact"
+    },
+    "MAMATA MOHANTA": {
+      "mpsno": [
+        2445
+      ],
+      "names": [
+        "Mohanta, Smt. Mamata"
+      ],
+      "how": "exact"
+    },
+    "MANAS RANJAN MANGARAJ": {
+      "mpsno": [
+        2540
+      ],
+      "names": [
+        "Mangaraj, Shri Manas Ranjan"
+      ],
+      "how": "exact"
+    },
+    "MANOJ KUMAR JHA": {
+      "mpsno": [
+        2379
+      ],
+      "names": [
+        "Jha, Prof. Manoj Kumar"
+      ],
+      "how": "exact"
+    },
+    "MASTHAN RAO BEEDA": {
+      "mpsno": [
+        2527
+      ],
+      "names": [
+        "Beedha, Shri Masthan Rao Yadav"
+      ],
+      "how": "variant",
+      "why": "\"Beedha, Shri Masthan Rao Yadav\"; \"SHRI MASTHAN RAO YADAV BEEDHA\" is also printed"
+    },
+    "MAYA NAROLIYA": {
+      "mpsno": [
+        2604
+      ],
+      "names": [
+        "Naroliya, Smt. Maya"
+      ],
+      "how": "exact"
+    },
+    "MEDHA VISHRAM KULKARNI": {
+      "mpsno": [
+        2605
+      ],
+      "names": [
+        "Kulkarni, Dr. Medha Vishram"
+      ],
+      "how": "exact"
+    },
+    "MS. DOLA SEN": {
+      "mpsno": [
+        2307
+      ],
+      "names": [
+        "Sen, Ms. Dola"
+      ],
+      "how": "exact"
+    },
+    "MS. INDU BALA GOSWAMI": {
+      "mpsno": [
+        2463
+      ],
+      "names": [
+        "Goswami, Ms. Indu Bala"
+      ],
+      "how": "exact"
+    },
+    "MS. KAVITA PATIDAR": {
+      "mpsno": [
+        2532
+      ],
+      "names": [
+        "Patidar, Dr. Kavita"
+      ],
+      "how": "exact"
+    },
+    "MS. SUSHMITA DEV": {
+      "mpsno": [
+        2507
+      ],
+      "names": [
+        "Dev, Ms. Sushmita"
+      ],
+      "how": "exact"
+    },
+    "MS. SWATI MALIWAL": {
+      "mpsno": [
+        2582
+      ],
+      "names": [
+        "Maliwal, Ms. Swati"
+      ],
+      "how": "exact"
+    },
+    "MUKUL BALKRISHNA WASNIK": {
+      "mpsno": [
+        2549
+      ],
+      "names": [
+        "Wasnik, Shri Mukul"
+      ],
+      "how": "variant",
+      "why": "as SHRI MUKUL BALKRISHNA WASNIK"
+    },
+    "MUZIBULLA KHAN": {
+      "mpsno": [
+        2446
+      ],
+      "names": [
+        "Khan, Shri Muzibulla"
+      ],
+      "how": "exact"
+    },
+    "Ms. Dola Sen": {
+      "mpsno": [
+        2307
+      ],
+      "names": [
+        "Sen, Ms. Dola"
+      ],
+      "how": "exact"
+    },
+    "Ms. Indu Bala Goswami": {
+      "mpsno": [
+        2463
+      ],
+      "names": [
+        "Goswami, Ms. Indu Bala"
+      ],
+      "how": "exact"
+    },
+    "Ms. KAVITA PATIDAR": {
+      "mpsno": [
+        2532
+      ],
+      "names": [
+        "Patidar, Dr. Kavita"
+      ],
+      "how": "exact"
+    },
+    "Ms. Kavita Patidar": {
+      "mpsno": [
+        2532
+      ],
+      "names": [
+        "Patidar, Dr. Kavita"
+      ],
+      "how": "exact"
+    },
+    "Ms. SUSHMITA DEV": {
+      "mpsno": [
+        2507
+      ],
+      "names": [
+        "Dev, Ms. Sushmita"
+      ],
+      "how": "exact"
+    },
+    "Ms. Sushmita Dev": {
+      "mpsno": [
+        2507
+      ],
+      "names": [
+        "Dev, Ms. Sushmita"
+      ],
+      "how": "exact"
+    },
+    "Ms. Swati Maliwal": {
+      "mpsno": [
+        2582
+      ],
+      "names": [
+        "Maliwal, Ms. Swati"
+      ],
+      "how": "exact"
+    },
+    "NADIMUL HAQUE": {
+      "mpsno": [
+        2198
+      ],
+      "names": [
+        "Haque, Shri Mohammed Nadimul"
+      ],
+      "how": "variant",
+      "why": "\"Haque, Shri Mohammed Nadimul\" without \"Mohammed\"; \"SHRI MOHAMMED NADIMUL HAQUE\" is also printed"
+    },
+    "NARAIN DASS GUPTA": {
+      "mpsno": [
+        2374
+      ],
+      "names": [
+        "Gupta, Shri Narain Dass"
+      ],
+      "how": "exact"
+    },
+    "NARAYAN SINGH": {
+      "mpsno": [
+        2614
+      ],
+      "names": [
+        "Singh, Shri Ratanjit Pratap Narain"
+      ],
+      "how": "wrapped",
+      "why": "second line of the wrapped name in RS-267-U1139 (see SHRI KUNWAR RATANJEET PRATAP)"
+    },
+    "NARAYANA KORAGAPPA": {
+      "mpsno": [
+        2494
+      ],
+      "names": [
+        "Koragappa, Shri Narayana"
+      ],
+      "how": "exact"
+    },
+    "NARHARI AMIN": {
+      "mpsno": [
+        2469
+      ],
+      "names": [
+        "Amin, Shri Narhari"
+      ],
+      "how": "exact"
+    },
+    "NEERAJ DANGI": {
+      "mpsno": [
+        2477
+      ],
+      "names": [
+        "Dangi, Shri Neeraj"
+      ],
+      "how": "exact"
+    },
+    "NEERAJ SHEKHAR": {
+      "mpsno": [
+        2297
+      ],
+      "names": [
+        "Shekhar, Shri Neeraj"
+      ],
+      "how": "exact"
+    },
+    "NIRANJAN BISHI": {
+      "mpsno": [
+        2525
+      ],
+      "names": [
+        "Bishi, Shri Niranjan"
+      ],
+      "how": "exact"
+    },
+    "Naresh Bansal": {
+      "mpsno": [
+        2493
+      ],
+      "names": [
+        "Bansal, Shri Naresh"
+      ],
+      "how": "exact"
+    },
+    "P. WILSON": {
+      "mpsno": [
+        2431
+      ],
+      "names": [
+        "Wilson, Shri P."
+      ],
+      "how": "exact"
+    },
+    "PARIMAL NATHWANI": {
+      "mpsno": [
+        2081
+      ],
+      "names": [
+        "Parimal, Shri Nathwani"
+      ],
+      "how": "variant",
+      "why": "as SHRI PARIMAL NATHWANI"
+    },
+    "PARMAR JASHVANTSINH SALAMSINH": {
+      "mpsno": [
+        2595
+      ],
+      "names": [
+        "Salamsinh, Dr. Parmar Jashvantsinh"
+      ],
+      "how": "exact"
+    },
+    "PRADIP KUMAR VARMA": {
+      "mpsno": [
+        2627
+      ],
+      "names": [
+        "Varma, Shri Pradip Kumar"
+      ],
+      "how": "exact"
+    },
+    "PRAKASH CHIK BARAIK": {
+      "mpsno": [
+        2577
+      ],
+      "names": [
+        "Baraik, Shri Prakash Chik"
+      ],
+      "how": "exact"
+    },
+    "PRAMOD TIWARI": {
+      "mpsno": [
+        2245
+      ],
+      "names": [
+        "Tiwari, Shri Pramod"
+      ],
+      "how": "exact"
+    },
+    "PRIYANKA CHATURVEDI": {
+      "mpsno": [
+        2442
+      ],
+      "names": [
+        "Chaturvedi, Smt. Priyanka"
+      ],
+      "how": "exact"
+    },
+    "R. DHARMAR": {
+      "mpsno": [
+        2537
+      ],
+      "names": [
+        "Dharmar, Shri R."
+      ],
+      "how": "exact"
+    },
+    "R. GIRIRAJAN": {
+      "mpsno": [
+        2535
+      ],
+      "names": [
+        "Girirajan, Shri R."
+      ],
+      "how": "exact"
+    },
+    "RAGHAV CHADHA": {
+      "mpsno": [
+        2522
+      ],
+      "names": [
+        "Chadha, Shri Raghav"
+      ],
+      "how": "exact"
+    },
+    "RAJANI ASHOKRAO PATIL": {
+      "mpsno": [
+        2236
+      ],
+      "names": [
+        "Patil, Smt. Rajani Ashokrao"
+      ],
+      "how": "exact"
+    },
+    "RAJENDRA GEHLOT": {
+      "mpsno": [
+        2478
+      ],
+      "names": [
+        "Gehlot, Shri Rajendra"
+      ],
+      "how": "exact"
+    },
+    "RAMBHAI HARJIBHAI MOKARIYA": {
+      "mpsno": [
+        2497
+      ],
+      "names": [
+        "Rambhai, Shri Mokariya"
+      ],
+      "how": "variant",
+      "why": "as SHRI RAMBHAI HARJIBHAI MOKARIYA"
+    },
+    "RAMJI LAL SUMAN": {
+      "mpsno": [
+        2615
+      ],
+      "names": [
+        "Suman, Shri Ramji Lal"
+      ],
+      "how": "exact"
+    },
+    "RANDEEP SINGH SURJEWALA": {
+      "mpsno": [
+        2548
+      ],
+      "names": [
+        "Surjewala, Shri Randeep Singh"
+      ],
+      "how": "exact"
+    },
+    "RANJEET RANJAN": {
+      "mpsno": [
+        2531
+      ],
+      "names": [
+        "Ranjan, Smt. Ranjeet"
+      ],
+      "how": "exact"
+    },
+    "RAVICHANDRA VADDIRAJU": {
+      "mpsno": [
+        2524
+      ],
+      "names": [
+        "Vaddiraju, Shri Ravi Chandra"
+      ],
+      "how": "exact"
+    },
+    "REKHA SHARMA": {
+      "mpsno": [
+        2642
+      ],
+      "names": [
+        "Sharma, Smt. Rekha"
+      ],
+      "how": "exact"
+    },
+    "RENUKA CHOWDHURY": {
+      "mpsno": [
+        503
+      ],
+      "names": [
+        "Chowdhury, Smt. Renuka"
+      ],
+      "how": "exact"
+    },
+    "RITABRATA BANERJEE": {
+      "mpsno": [
+        2263
+      ],
+      "names": [
+        "Banerjee, Shri Ritabrata"
+      ],
+      "how": "exact"
+    },
+    "RYAGA KRISHNAIAH": {
+      "mpsno": [
+        2528
+      ],
+      "names": [
+        "Krishnaiah, Shri Ryaga"
+      ],
+      "how": "exact"
+    },
+    "S. NIRANJAN REDDY": {
+      "mpsno": [
+        2526
+      ],
+      "names": [
+        "Reddy, Shri S Niranjan"
+      ],
+      "how": "exact"
+    },
+    "S. SELVAGANABATHY": {
+      "mpsno": [
+        2508
+      ],
+      "names": [
+        "Selvaganabathy, Shri S."
+      ],
+      "how": "exact"
+    },
+    "SADANAND MHALU SHET TANAVADE": {
+      "mpsno": [
+        2575
+      ],
+      "names": [
+        "Tanavade, Shri Sadanand mhalu shet"
+      ],
+      "how": "exact"
+    },
+    "SAGARIKA GHOSE": {
+      "mpsno": [
+        2621
+      ],
+      "names": [
+        "Ghose, Smt. Sagarika"
+      ],
+      "how": "exact"
+    },
+    "SAKET GOKHALE": {
+      "mpsno": [
+        2574
+      ],
+      "names": [
+        "Gokhale, Shri Saket"
+      ],
+      "how": "exact"
+    },
+    "SAMIK BHATTACHARYA": {
+      "mpsno": [
+        2620
+      ],
+      "names": [
+        "Bhattacharya, Shri Samik"
+      ],
+      "how": "exact"
+    },
+    "SAMIRUL ISLAM": {
+      "mpsno": [
+        2578
+      ],
+      "names": [
+        "Islam, Shri Samirul"
+      ],
+      "how": "exact"
+    },
+    "SANDEEP KUMAR PATHAK": {
+      "mpsno": [
+        2521
+      ],
+      "names": [
+        "Pathak, Dr. Sandeep Kumar"
+      ],
+      "how": "exact"
+    },
+    "SANDOSH KUMAR P": {
+      "mpsno": [
+        2515
+      ],
+      "names": [
+        "P, Shri Sandosh Kumar"
+      ],
+      "how": "exact"
+    },
+    "SANGEETA YADAV": {
+      "mpsno": [
+        2559
+      ],
+      "names": [
+        "Yadav, Smt. Sangeeta"
+      ],
+      "how": "exact"
+    },
+    "SANJAY KUMAR JHA": {
+      "mpsno": [
+        2591
+      ],
+      "names": [
+        "Jha, Shri Sanjay Kumar"
+      ],
+      "how": "exact"
+    },
+    "SANJAY RAUT": {
+      "mpsno": [
+        1945
+      ],
+      "names": [
+        "Raut, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "SANJAY SETH": {
+      "mpsno": [
+        2351
+      ],
+      "names": [
+        "Seth, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "SANJAY SINGH": {
+      "mpsno": [
+        2372
+      ],
+      "names": [
+        "Singh, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "SANJAY YADAV": {
+      "mpsno": [
+        2592
+      ],
+      "names": [
+        "Yadav, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "SANJEEV ARORA": {
+      "mpsno": [
+        2519
+      ],
+      "names": [
+        "Arora, Shri Sanjeev"
+      ],
+      "how": "exact"
+    },
+    "SANT BALBIR SINGH": {
+      "mpsno": [
+        2545
+      ],
+      "names": [
+        "Singh, Shri Sant Balbir"
+      ],
+      "how": "exact"
+    },
+    "SASMIT PATRA": {
+      "mpsno": [
+        2423
+      ],
+      "names": [
+        "Patra, Dr. Sasmit"
+      ],
+      "how": "exact"
+    },
+    "SATNAM SINGH SANDHU": {
+      "mpsno": [
+        2583
+      ],
+      "names": [
+        "Sandhu, Shri Satnam Singh"
+      ],
+      "how": "exact"
+    },
+    "SH. BIRENDRA PRASAD BAISHYA": {
+      "mpsno": [
+        2064
+      ],
+      "names": [
+        "Baishya, Shri Birendra Prasad"
+      ],
+      "how": "exact"
+    },
+    "SH. BRIJ LAL": {
+      "mpsno": [
+        2488
+      ],
+      "names": [
+        "Lal, Shri Brij"
+      ],
+      "how": "exact"
+    },
+    "SHAKTISINH GOHIL": {
+      "mpsno": [
+        2470
+      ],
+      "names": [
+        "Gohil, Shri Shaktisinh"
+      ],
+      "how": "exact"
+    },
+    "SHRI A. A. RAHIM": {
+      "mpsno": [
+        2514
+      ],
+      "names": [
+        "Rahim, Shri A. A."
+      ],
+      "how": "exact"
+    },
+    "SHRI A. D. SINGH": {
+      "mpsno": [
+        2458
+      ],
+      "names": [
+        "Singh, Shri A. D."
+      ],
+      "how": "exact"
+    },
+    "SHRI A.A. RAHIM": {
+      "mpsno": [
+        2514
+      ],
+      "names": [
+        "Rahim, Shri A. A."
+      ],
+      "how": "exact"
+    },
+    "SHRI A.A.RAHIM": {
+      "mpsno": [
+        2514
+      ],
+      "names": [
+        "Rahim, Shri A. A."
+      ],
+      "how": "exact"
+    },
+    "SHRI A.D. SINGH": {
+      "mpsno": [
+        2458
+      ],
+      "names": [
+        "Singh, Shri A. D."
+      ],
+      "how": "exact"
+    },
+    "SHRI ABDUL WAHAB": {
+      "mpsno": [
+        1929
+      ],
+      "names": [
+        "Abdul Wahab, Shri"
+      ],
+      "how": "exact"
+    },
+    "SHRI ADITYA PRASAD": {
+      "mpsno": [
+        2564
+      ],
+      "names": [
+        "Prasad, Shri Aditya"
+      ],
+      "how": "exact"
+    },
+    "SHRI AJEET MADHAVRAO GOPCHADE": {
+      "mpsno": [
+        2606
+      ],
+      "names": [
+        "Gopchade, Dr. Ajeet Madhavrao"
+      ],
+      "how": "exact"
+    },
+    "SHRI AJIT KUMAR BHUYAN": {
+      "mpsno": [
+        2457
+      ],
+      "names": [
+        "Bhuyan, Shri Ajit Kumar"
+      ],
+      "how": "exact"
+    },
+    "SHRI AKHILESH PRASAD SINGH": {
+      "mpsno": [
+        2377
+      ],
+      "names": [
+        "Singh, Shri Akhilesh Prasad"
+      ],
+      "how": "exact"
+    },
+    "SHRI AMAR PAL MAURYA": {
+      "mpsno": [
+        2611
+      ],
+      "names": [
+        "Maurya, Shri Amar Pal"
+      ],
+      "how": "exact"
+    },
+    "SHRI ANIL KUMAR YADAV MANDADI": {
+      "mpsno": [
+        2610
+      ],
+      "names": [
+        "Mandadi, Shri Anil Kumar Yadav"
+      ],
+      "how": "exact"
+    },
+    "SHRI ARUN SINGH": {
+      "mpsno": [
+        2437
+      ],
+      "names": [
+        "Singh, Shri Arun"
+      ],
+      "how": "exact"
+    },
+    "SHRI ASHOKRAO SHANKARRAO CHAVAN": {
+      "mpsno": [
+        2607
+      ],
+      "names": [
+        "Chavan, Shri Ashokrao Shankarrao"
+      ],
+      "how": "exact"
+    },
+    "SHRI AYODHYA RAMI REDDY ALLA": {
+      "mpsno": [
+        2465
+      ],
+      "names": [
+        "Alla, Shri Ayodhya Rami Reddy"
+      ],
+      "how": "exact"
+    },
+    "SHRI BABUBHAI JESANBHAI DESAI": {
+      "mpsno": [
+        2576
+      ],
+      "names": [
+        "Desai, Shri Babubhai Jesangbhai"
+      ],
+      "how": "typo",
+      "why": "missing G; the only Babubhai Desai in the session list"
+    },
+    "SHRI BABUBHAI JESANGBHAI DESAI": {
+      "mpsno": [
+        2576
+      ],
+      "names": [
+        "Desai, Shri Babubhai Jesangbhai"
+      ],
+      "how": "exact"
+    },
+    "SHRI BABURAM NISHAD": {
+      "mpsno": [
+        2554
+      ],
+      "names": [
+        "Nishad, Shri Baburam"
+      ],
+      "how": "exact"
+    },
+    "SHRI BABtJBHAI JESANGBHAI DESAI": {
+      "mpsno": [
+        2576
+      ],
+      "names": [
+        "Desai, Shri Babubhai Jesangbhai"
+      ],
+      "how": "typo",
+      "why": "U read as tJ; the index names BABUBHAI JESANGBHAI DESAI for RS-267-U1313"
+    },
+    "SHRI BANSHILAL GURJAR": {
+      "mpsno": [
+        2603
+      ],
+      "names": [
+        "Gurjar, Shri Banshilal"
+      ],
+      "how": "exact"
+    },
+    "SHRI BHAGWAT KARAD": {
+      "mpsno": [
+        2440
+      ],
+      "names": [
+        "Karad, Dr. Bhagwat"
+      ],
+      "how": "exact"
+    },
+    "SHRI BHUBANESWAR KALITA": {
+      "mpsno": [
+        1034
+      ],
+      "names": [
+        "Kalita, Shri Bhubaneswar"
+      ],
+      "how": "exact"
+    },
+    "SHRI BHUBANESWAR KALITA MAYA NAROLIYA": {
+      "mpsno": [
+        1034,
+        2604
+      ],
+      "names": [
+        "Kalita, Shri Bhubaneswar",
+        "Naroliya, Smt. Maya"
+      ],
+      "how": "split",
+      "why": "RS-267-U2247 prints both names on one line with no honorific between them"
+    },
+    "SHRI BIRENDRA PRASAD BAISHYA": {
+      "mpsno": [
+        2064
+      ],
+      "names": [
+        "Baishya, Shri Birendra Prasad"
+      ],
+      "how": "exact"
+    },
+    "SHRI BRIJ LAL": {
+      "mpsno": [
+        2488
+      ],
+      "names": [
+        "Lal, Shri Brij"
+      ],
+      "how": "exact"
+    },
+    "SHRI C. VE. SHANMUGAM": {
+      "mpsno": [
+        2536
+      ],
+      "names": [
+        "Shanmugam, Shri C. Ve."
+      ],
+      "how": "exact"
+    },
+    "SHRI C. Ve. SHANMUGAM": {
+      "mpsno": [
+        2536
+      ],
+      "names": [
+        "Shanmugam, Shri C. Ve."
+      ],
+      "how": "exact"
+    },
+    "SHRI C.VE. SHANMUGAM": {
+      "mpsno": [
+        2536
+      ],
+      "names": [
+        "Shanmugam, Shri C. Ve."
+      ],
+      "how": "exact"
+    },
+    "SHRI CHANDRAKANT DAMODAR HANDORE": {
+      "mpsno": [
+        2609
+      ],
+      "names": [
+        "Handore, Shri Chandrakant Damodar"
+      ],
+      "how": "exact"
+    },
+    "SHRI CHANDRAKANT HANDORE": {
+      "mpsno": [
+        2609
+      ],
+      "names": [
+        "Handore, Shri Chandrakant Damodar"
+      ],
+      "how": "variant",
+      "why": "\"Handore, Shri Chandrakant Damodar\" without the middle name; \"SHRI CHANDRAKANT DAMODAR HANDORE\" is also printed"
+    },
+    "SHRI DEBASHISH SAMANTARAY": {
+      "mpsno": [
+        2622
+      ],
+      "names": [
+        "Samantaray, Shri Debashish"
+      ],
+      "how": "exact"
+    },
+    "SHRI DEEPAK PRAKASH": {
+      "mpsno": [
+        2472
+      ],
+      "names": [
+        "Prakash, Shri Deepak"
+      ],
+      "how": "exact"
+    },
+    "SHRI DEREK O' BRIEN": {
+      "mpsno": [
+        2181
+      ],
+      "names": [
+        "O' Brien, Shri Derek"
+      ],
+      "how": "exact"
+    },
+    "SHRI DEREK O’ BRIEN": {
+      "mpsno": [
+        2181
+      ],
+      "names": [
+        "O' Brien, Shri Derek"
+      ],
+      "how": "exact"
+    },
+    "SHRI DEREK O’BRIEN": {
+      "mpsno": [
+        2181
+      ],
+      "names": [
+        "O' Brien, Shri Derek"
+      ],
+      "how": "exact"
+    },
+    "SHRI DHAIRYASHIL MOHAN PATIL": {
+      "mpsno": [
+        2637
+      ],
+      "names": [
+        "Patil, Shri Dhairyashil Mohan"
+      ],
+      "how": "exact"
+    },
+    "SHRI DHANANJAY BHIMRAO MAHADIK": {
+      "mpsno": [
+        2544
+      ],
+      "names": [
+        "Mahadik, Shri Dhananjay Bhimrao"
+      ],
+      "how": "exact"
+    },
+    "SHRI DIGVIGAYA SINGH": {
+      "mpsno": [
+        2279
+      ],
+      "names": [
+        "Singh, Shri Digvijaya"
+      ],
+      "how": "typo",
+      "why": "J printed as G; the index names DIGVIJAY SINGH for RS-267-S94"
+    },
+    "SHRI DIGVIJAYA SINGH": {
+      "mpsno": [
+        2279
+      ],
+      "names": [
+        "Singh, Shri Digvijaya"
+      ],
+      "how": "exact"
+    },
+    "SHRI DORJEE TSHERING LEPCHA": {
+      "mpsno": [
+        2584
+      ],
+      "names": [
+        "Lepcha, Shri Dorjee Tshering"
+      ],
+      "how": "exact"
+    },
+    "SHRI DORJEE TSIIERING LEPCHA": {
+      "mpsno": [
+        2584
+      ],
+      "names": [
+        "Lepcha, Shri Dorjee Tshering"
+      ],
+      "how": "typo",
+      "why": "H read as II; the index names DORJEE TSHERING LEPCHA for RS-267-U1309"
+    },
+    "SHRI G. C. CHANDRASHEKHAR": {
+      "mpsno": [
+        2384
+      ],
+      "names": [
+        "Chandrashekhar, Shri G.C."
+      ],
+      "how": "exact"
+    },
+    "SHRI G.C. CHANDRASHEKHAR": {
+      "mpsno": [
+        2384
+      ],
+      "names": [
+        "Chandrashekhar, Shri G.C."
+      ],
+      "how": "exact"
+    },
+    "SHRI G.C.CHANDRASHEKHAR": {
+      "mpsno": [
+        2384
+      ],
+      "names": [
+        "Chandrashekhar, Shri G.C."
+      ],
+      "how": "exact"
+    },
+    "SHRI GHANSHYAM TIWARI": {
+      "mpsno": [
+        2547
+      ],
+      "names": [
+        "Tiwari, Shri Ghanshyam"
+      ],
+      "how": "exact"
+    },
+    "SHRI GOLLA BABURAO": {
+      "mpsno": [
+        2586
+      ],
+      "names": [
+        "Baburao, Shri Golla"
+      ],
+      "how": "exact"
+    },
+    "SHRI GULAM ALI": {
+      "mpsno": [
+        2572
+      ],
+      "names": [
+        "Ali, Shri Gulam"
+      ],
+      "how": "exact"
+    },
+    "SHRI HARBHAJAN SINGH": {
+      "mpsno": [
+        2520
+      ],
+      "names": [
+        "Singh, Shri Harbhajan"
+      ],
+      "how": "exact"
+    },
+    "SHRI HARIS BEERAN": {
+      "mpsno": [
+        2631
+      ],
+      "names": [
+        "Beeran, Shri Haris"
+      ],
+      "how": "exact"
+    },
+    "SHRI HARSH MAHAJAN": {
+      "mpsno": [
+        2598
+      ],
+      "names": [
+        "Mahajan, Shri Harsh"
+      ],
+      "how": "exact"
+    },
+    "SHRI IMRAN PRATAPGARHI": {
+      "mpsno": [
+        2542
+      ],
+      "names": [
+        "Pratapgarhi, Shri Imran"
+      ],
+      "how": "exact"
+    },
+    "SHRI IRANNA KADADI": {
+      "mpsno": [
+        2481
+      ],
+      "names": [
+        "Kadadi, Shri Iranna"
+      ],
+      "how": "exact"
+    },
+    "SHRI IRANNAKADADI": {
+      "mpsno": [
+        2481
+      ],
+      "names": [
+        "Kadadi, Shri Iranna"
+      ],
+      "how": "exact"
+    },
+    "SHRI JAGGESH": {
+      "mpsno": [
+        2538
+      ],
+      "names": [
+        "Jaggesh, Shri"
+      ],
+      "how": "exact"
+    },
+    "SHRI JAVED ALI KHAN": {
+      "mpsno": [
+        2295
+      ],
+      "names": [
+        "Khan, Shri Javed Ali"
+      ],
+      "how": "exact"
+    },
+    "SHRI JAVED ALI KHAN SHRI RAMJI LAL SUMAN": {
+      "mpsno": [
+        2295,
+        2615
+      ],
+      "names": [
+        "Khan, Shri Javed Ali",
+        "Suman, Shri Ramji Lal"
+      ],
+      "how": "split",
+      "why": "names run together on one printed line: SHRI JAVED ALI KHAN | SHRI RAMJI LAL SUMAN"
+    },
+    "SHRI JOSE K. MANI": {
+      "mpsno": [
+        2416
+      ],
+      "names": [
+        "Mani, Shri Jose K."
+      ],
+      "how": "exact"
+    },
+    "SHRI K R SURESH REDDY": {
+      "mpsno": [
+        2464
+      ],
+      "names": [
+        "Reddy, Shri K.R. Suresh"
+      ],
+      "how": "exact"
+    },
+    "SHRI K. R. SURESH REDDY": {
+      "mpsno": [
+        2464
+      ],
+      "names": [
+        "Reddy, Shri K.R. Suresh"
+      ],
+      "how": "exact"
+    },
+    "SHRI K.R. SURESH REDDY": {
+      "mpsno": [
+        2464
+      ],
+      "names": [
+        "Reddy, Shri K.R. Suresh"
+      ],
+      "how": "exact"
+    },
+    "SHRI K.R.N. RAJESH KUMAR": {
+      "mpsno": [
+        2506
+      ],
+      "names": [
+        "Rajeshkumar, Shri K.R.N."
+      ],
+      "how": "exact"
+    },
+    "SHRI K.R.N. RAJESHKUMAR": {
+      "mpsno": [
+        2506
+      ],
+      "names": [
+        "Rajeshkumar, Shri K.R.N."
+      ],
+      "how": "exact"
+    },
+    "SHRI K.R.SURESH REDDY": {
+      "mpsno": [
+        2464
+      ],
+      "names": [
+        "Reddy, Shri K.R. Suresh"
+      ],
+      "how": "exact"
+    },
+    "SHRI KAPIL SIBAL": {
+      "mpsno": [
+        74
+      ],
+      "names": [
+        "Sibal, Shri Kapil"
+      ],
+      "how": "exact"
+    },
+    "SHRI KARTIKEYA SHARMA": {
+      "mpsno": [
+        2571
+      ],
+      "names": [
+        "Sharma, Shri Kartikeya"
+      ],
+      "how": "exact"
+    },
+    "SHRI KESARIDEVSINH JHALA": {
+      "mpsno": [
+        2579
+      ],
+      "names": [
+        "Jhala, Shri Kesridevsinh"
+      ],
+      "how": "typo",
+      "why": "extra A; the index names KESRIDEVSINH JHALA for RS-267-U1124"
+    },
+    "SHRI KESRIDEVSINGH JHALA": {
+      "mpsno": [
+        2579
+      ],
+      "names": [
+        "Jhala, Shri Kesridevsinh"
+      ],
+      "how": "typo",
+      "why": "extra G; the index names KESRIDEVSINH JHALA for RS-267-U3685"
+    },
+    "SHRI KESRIDEVSINH JHALA": {
+      "mpsno": [
+        2579
+      ],
+      "names": [
+        "Jhala, Shri Kesridevsinh"
+      ],
+      "how": "exact"
+    },
+    "SHRI KHIRU MAHTO": {
+      "mpsno": [
+        2561
+      ],
+      "names": [
+        "Mahto, Shri Khiru"
+      ],
+      "how": "exact"
+    },
+    "SHRI KUNWAR RATANJEET PRATAP": {
+      "mpsno": [
+        2614
+      ],
+      "names": [
+        "Singh, Shri Ratanjit Pratap Narain"
+      ],
+      "how": "wrapped",
+      "why": "RS-267-U1139 prints \"SHRI KUNWAR RATANJEET PRATAP\" / \"NARAYAN SINGH\" on two lines; the index names KUNWAR RATANJEET PRATAP NARAYAN"
+    },
+    "SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH": {
+      "mpsno": [
+        2614
+      ],
+      "names": [
+        "Singh, Shri Ratanjit Pratap Narain"
+      ],
+      "how": "variant",
+      "why": "printed for \"Singh, Shri Ratanjit Pratap Narain\" (Uttar Pradesh); no other Ratanjit/Ratanjeet in the session list"
+    },
+    "SHRI LAHAR SINGH SIROYA": {
+      "mpsno": [
+        2539
+      ],
+      "names": [
+        "Siroya, Shri Lahar Singh"
+      ],
+      "how": "exact"
+    },
+    "SHRI M. MOHAMED ABDULLA": {
+      "mpsno": [
+        2502
+      ],
+      "names": [
+        "Abdulla, Shri M. Mohamed"
+      ],
+      "how": "exact"
+    },
+    "SHRI M. SHANMUGAM": {
+      "mpsno": [
+        2428
+      ],
+      "names": [
+        "Shanmugam, Shri M."
+      ],
+      "how": "exact"
+    },
+    "SHRI M. SIIANMUGAM": {
+      "mpsno": [
+        2428
+      ],
+      "names": [
+        "Shanmugam, Shri M."
+      ],
+      "how": "typo",
+      "why": "H read as II; the only M. Shanmugam in the session list"
+    },
+    "SHRI M.MOHAMED ABDULLA": {
+      "mpsno": [
+        2502
+      ],
+      "names": [
+        "Abdulla, Shri M. Mohamed"
+      ],
+      "how": "exact"
+    },
+    "SHRI MADAN RATHORE": {
+      "mpsno": [
+        2625
+      ],
+      "names": [
+        "Rathore, Shri Madan"
+      ],
+      "how": "exact"
+    },
+    "SHRI MAHARAJA SANAJAOBA LEISHEMBA": {
+      "mpsno": [
+        2475
+      ],
+      "names": [
+        "Leishemba, Shri Maharaja Sanajaoba"
+      ],
+      "how": "exact"
+    },
+    "SHRI MAHENDRA BHATT": {
+      "mpsno": [
+        2618
+      ],
+      "names": [
+        "Bhatt, Shri Mahendra"
+      ],
+      "how": "exact"
+    },
+    "SHRI MALLIKARJUN KHARGE": {
+      "mpsno": [
+        2482
+      ],
+      "names": [
+        "Kharge, Shri Mallikarjun"
+      ],
+      "how": "exact"
+    },
+    "SHRI MANAS RANJAN MANGARA": {
+      "mpsno": [
+        2540
+      ],
+      "names": [
+        "Mangaraj, Shri Manas Ranjan"
+      ],
+      "how": "typo",
+      "why": "final J missing; the index names MANAS RANJAN MANGARAJ for RS-267-U2004"
+    },
+    "SHRI MANAS RANJAN MANGARAJ": {
+      "mpsno": [
+        2540
+      ],
+      "names": [
+        "Mangaraj, Shri Manas Ranjan"
+      ],
+      "how": "exact"
+    },
+    "SHRI MANOJ KUMAR JHA": {
+      "mpsno": [
+        2379
+      ],
+      "names": [
+        "Jha, Prof. Manoj Kumar"
+      ],
+      "how": "exact"
+    },
+    "SHRI MASTHAN RAO YADAV BEEDHA": {
+      "mpsno": [
+        2527
+      ],
+      "names": [
+        "Beedha, Shri Masthan Rao Yadav"
+      ],
+      "how": "exact"
+    },
+    "SHRI MAYANKBHAI JAYDEVBHAI NAYAK": {
+      "mpsno": [
+        2596
+      ],
+      "names": [
+        "Nayak, Shri Mayankkumar"
+      ],
+      "how": "variant",
+      "why": "\"Mayankbhai Jaydevbhai Nayak\" is printed for \"Nayak, Shri Mayankkumar\"; the only Nayak in the session list"
+    },
+    "SHRI MEDA RAGHUNADHA REDDY": {
+      "mpsno": [
+        2587
+      ],
+      "names": [
+        "Reddy, Shri Meda Raghunadha"
+      ],
+      "how": "exact"
+    },
+    "SHRI MILIND MURLI DEORA": {
+      "mpsno": [
+        2608
+      ],
+      "names": [
+        "Deora, Shri Milind Murli"
+      ],
+      "how": "exact"
+    },
+    "SHRI MISSION RANJAN DAS": {
+      "mpsno": [
+        2632
+      ],
+      "names": [
+        "Das, Shri Mission Ranjan"
+      ],
+      "how": "exact"
+    },
+    "SHRI MITHLESH KUMAR": {
+      "mpsno": [
+        2555
+      ],
+      "names": [
+        "Kumar, Shri Mithlesh"
+      ],
+      "how": "exact"
+    },
+    "SHRI MOHAMMED NADIMUL HAQUE": {
+      "mpsno": [
+        2198
+      ],
+      "names": [
+        "Haque, Shri Mohammed Nadimul"
+      ],
+      "how": "exact"
+    },
+    "SHRI MOKARIYA RAMBHAI": {
+      "mpsno": [
+        2497
+      ],
+      "names": [
+        "Rambhai, Shri Mokariya"
+      ],
+      "how": "exact"
+    },
+    "SHRI MOKARIYARAMBHAI": {
+      "mpsno": [
+        2497
+      ],
+      "names": [
+        "Rambhai, Shri Mokariya"
+      ],
+      "how": "exact"
+    },
+    "SHRI MUKUL BALKRISHNA WASNIK": {
+      "mpsno": [
+        2549
+      ],
+      "names": [
+        "Wasnik, Shri Mukul"
+      ],
+      "how": "variant",
+      "why": "printed with the middle name Balkrishna for \"Wasnik, Shri Mukul\"; the only Wasnik in the session list"
+    },
+    "SHRI MUZIBULLA KHAN": {
+      "mpsno": [
+        2446
+      ],
+      "names": [
+        "Khan, Shri Muzibulla"
+      ],
+      "how": "exact"
+    },
+    "SHRI NAGENDRA RAY": {
+      "mpsno": [
+        2580
+      ],
+      "names": [
+        "Ray, Shri Nagendra"
+      ],
+      "how": "exact"
+    },
+    "SHRI NARAIN DASS GUPTA": {
+      "mpsno": [
+        2374
+      ],
+      "names": [
+        "Gupta, Shri Narain Dass"
+      ],
+      "how": "exact"
+    },
+    "SHRI NARAYANA KORAGAPPA": {
+      "mpsno": [
+        2494
+      ],
+      "names": [
+        "Koragappa, Shri Narayana"
+      ],
+      "how": "exact"
+    },
+    "SHRI NARESH BANSAL": {
+      "mpsno": [
+        2493
+      ],
+      "names": [
+        "Bansal, Shri Naresh"
+      ],
+      "how": "exact"
+    },
+    "SHRI NARESH BANSAL, SHRI MADAN RATHORE": {
+      "mpsno": [
+        2493,
+        2625
+      ],
+      "names": [
+        "Bansal, Shri Naresh",
+        "Rathore, Shri Madan"
+      ],
+      "how": "split",
+      "why": "names run together on one printed line: SHRI NARESH BANSAL | SHRI MADAN RATHORE"
+    },
+    "SHRI NARHARI AMIN": {
+      "mpsno": [
+        2469
+      ],
+      "names": [
+        "Amin, Shri Narhari"
+      ],
+      "how": "exact"
+    },
+    "SHRI NARHARI AMIN SHRI NARAYANA KORAGAPPA": {
+      "mpsno": [
+        2469,
+        2494
+      ],
+      "names": [
+        "Amin, Shri Narhari",
+        "Koragappa, Shri Narayana"
+      ],
+      "how": "split",
+      "why": "names run together on one printed line: SHRI NARHARI AMIN | SHRI NARAYANA KORAGAPPA"
+    },
+    "SHRI NEERAJ DANGI": {
+      "mpsno": [
+        2477
+      ],
+      "names": [
+        "Dangi, Shri Neeraj"
+      ],
+      "how": "exact"
+    },
+    "SHRI NEERAJ SHEKHAR": {
+      "mpsno": [
+        2297
+      ],
+      "names": [
+        "Shekhar, Shri Neeraj"
+      ],
+      "how": "exact"
+    },
+    "SHRI NIRAJAN BISHI": {
+      "mpsno": [
+        2525
+      ],
+      "names": [
+        "Bishi, Shri Niranjan"
+      ],
+      "how": "typo",
+      "why": "missing N; the only Bishi in the session list"
+    },
+    "SHRI NIRANJAN BISHI": {
+      "mpsno": [
+        2525
+      ],
+      "names": [
+        "Bishi, Shri Niranjan"
+      ],
+      "how": "exact"
+    },
+    "SHRI NISRANJAN BISHI": {
+      "mpsno": [
+        2525
+      ],
+      "names": [
+        "Bishi, Shri Niranjan"
+      ],
+      "how": "typo",
+      "why": "extra S; the index names NIRANJAN BISHI for RS-267-U947"
+    },
+    "SHRI P. P. SUNEER": {
+      "mpsno": [
+        2630
+      ],
+      "names": [
+        "Suneer, Shri P. P."
+      ],
+      "how": "exact"
+    },
+    "SHRI P. WILSON": {
+      "mpsno": [
+        2431
+      ],
+      "names": [
+        "Wilson, Shri P."
+      ],
+      "how": "exact"
+    },
+    "SHRI P.P. SUNEER": {
+      "mpsno": [
+        2630
+      ],
+      "names": [
+        "Suneer, Shri P. P."
+      ],
+      "how": "exact"
+    },
+    "SHRI P.P. SUNEER.": {
+      "mpsno": [
+        2630
+      ],
+      "names": [
+        "Suneer, Shri P. P."
+      ],
+      "how": "exact"
+    },
+    "SHRI PARIMAL NATHWANI": {
+      "mpsno": [
+        2081
+      ],
+      "names": [
+        "Parimal, Shri Nathwani"
+      ],
+      "how": "variant",
+      "why": "the list gives the same two words in the other order: \"Parimal, Shri Nathwani\""
+    },
+    "SHRI PRADIP KUMAR VARMA": {
+      "mpsno": [
+        2627
+      ],
+      "names": [
+        "Varma, Shri Pradip Kumar"
+      ],
+      "how": "exact"
+    },
+    "SHRI PRAKASH CHIK BARAIK": {
+      "mpsno": [
+        2577
+      ],
+      "names": [
+        "Baraik, Shri Prakash Chik"
+      ],
+      "how": "exact"
+    },
+    "SHRI PRAMOD TIWARI": {
+      "mpsno": [
+        2245
+      ],
+      "names": [
+        "Tiwari, Shri Pramod"
+      ],
+      "how": "exact"
+    },
+    "SHRI R GIRIRAJAN": {
+      "mpsno": [
+        2535
+      ],
+      "names": [
+        "Girirajan, Shri R."
+      ],
+      "how": "exact"
+    },
+    "SHRI R. DHARMAR": {
+      "mpsno": [
+        2537
+      ],
+      "names": [
+        "Dharmar, Shri R."
+      ],
+      "how": "exact"
+    },
+    "SHRI R. DIIARMAR": {
+      "mpsno": [
+        2537
+      ],
+      "names": [
+        "Dharmar, Shri R."
+      ],
+      "how": "typo",
+      "why": "H read as II; the index names R. DHARMAR for RS-267-U2753"
+    },
+    "SHRI R. GIRIRAJAN": {
+      "mpsno": [
+        2535
+      ],
+      "names": [
+        "Girirajan, Shri R."
+      ],
+      "how": "exact"
+    },
+    "SHRI RAGHAV CHADHA": {
+      "mpsno": [
+        2522
+      ],
+      "names": [
+        "Chadha, Shri Raghav"
+      ],
+      "how": "exact"
+    },
+    "SHRI RAJEEV SHUKLA": {
+      "mpsno": [
+        175
+      ],
+      "names": [
+        "Shukla, Shri Rajeev"
+      ],
+      "how": "exact"
+    },
+    "SHRI RAJENDRA GEHLOT": {
+      "mpsno": [
+        2478
+      ],
+      "names": [
+        "Gehlot, Shri Rajendra"
+      ],
+      "how": "exact"
+    },
+    "SHRI RAJIB BHATTACHARJEE": {
+      "mpsno": [
+        2640
+      ],
+      "names": [
+        "Bhattacharjee, Shri Rajib"
+      ],
+      "how": "exact"
+    },
+    "SHRI RAMBHAI HARJIBHAI MOKARIYA": {
+      "mpsno": [
+        2497
+      ],
+      "names": [
+        "Rambhai, Shri Mokariya"
+      ],
+      "how": "variant",
+      "why": "printed for \"Rambhai, Shri Mokariya\" (with the middle name Harjibhai); \"SHRI MOKARIYA RAMBHAI\" is also printed"
+    },
+    "SHRI RAMJI LAL SUMAN": {
+      "mpsno": [
+        2615
+      ],
+      "names": [
+        "Suman, Shri Ramji Lal"
+      ],
+      "how": "exact"
+    },
+    "SHRI RANDEEP SINGH SURJEWALA": {
+      "mpsno": [
+        2548
+      ],
+      "names": [
+        "Surjewala, Shri Randeep Singh"
+      ],
+      "how": "exact"
+    },
+    "SHRI RAVI CHANDRA VADDIRAJU": {
+      "mpsno": [
+        2524
+      ],
+      "names": [
+        "Vaddiraju, Shri Ravi Chandra"
+      ],
+      "how": "exact"
+    },
+    "SHRI RITABRATA BANERJEE": {
+      "mpsno": [
+        2263
+      ],
+      "names": [
+        "Banerjee, Shri Ritabrata"
+      ],
+      "how": "exact"
+    },
+    "SHRI RWNGWRA NARZARY": {
+      "mpsno": [
+        2511
+      ],
+      "names": [
+        "Narzary, Shri Rwngwra"
+      ],
+      "how": "exact"
+    },
+    "SHRI RYAGA KRISHNAIAH": {
+      "mpsno": [
+        2528
+      ],
+      "names": [
+        "Krishnaiah, Shri Ryaga"
+      ],
+      "how": "exact"
+    },
+    "SHRI RYAGA KRISHNAIAH, SHRI JAGGESH AND": {
+      "mpsno": [
+        2528,
+        2538
+      ],
+      "names": [
+        "Krishnaiah, Shri Ryaga",
+        "Jaggesh, Shri"
+      ],
+      "how": "split",
+      "why": "names run together on one printed line: SHRI RYAGA KRISHNAIAH | SHRI JAGGESH"
+    },
+    "SHRI S NIRANJAN REDDY": {
+      "mpsno": [
+        2526
+      ],
+      "names": [
+        "Reddy, Shri S Niranjan"
+      ],
+      "how": "exact"
+    },
+    "SHRI S. KALYANASUNDARAM": {
+      "mpsno": [
+        2534
+      ],
+      "names": [
+        "Kalyanasundaram, Shri S."
+      ],
+      "how": "exact"
+    },
+    "SHRI S. SELVAGANABATHY": {
+      "mpsno": [
+        2508
+      ],
+      "names": [
+        "Selvaganabathy, Shri S."
+      ],
+      "how": "exact"
+    },
+    "SHRI S. SELVANGANABATHY": {
+      "mpsno": [
+        2508
+      ],
+      "names": [
+        "Selvaganabathy, Shri S."
+      ],
+      "how": "typo",
+      "why": "extra N; the index names S. SELVAGANABATHY for RS-267-U168"
+    },
+    "SHRI SADANAND MHALU SHET TANAVADE": {
+      "mpsno": [
+        2575
+      ],
+      "names": [
+        "Tanavade, Shri Sadanand mhalu shet"
+      ],
+      "how": "exact"
+    },
+    "SHRI SAKET GOKHALE": {
+      "mpsno": [
+        2574
+      ],
+      "names": [
+        "Gokhale, Shri Saket"
+      ],
+      "how": "exact"
+    },
+    "SHRI SAMIK BHATTACHARYA": {
+      "mpsno": [
+        2620
+      ],
+      "names": [
+        "Bhattacharya, Shri Samik"
+      ],
+      "how": "exact"
+    },
+    "SHRI SAMIK BHATTACHAYA": {
+      "mpsno": [
+        2620
+      ],
+      "names": [
+        "Bhattacharya, Shri Samik"
+      ],
+      "how": "typo",
+      "why": "missing R; the index names SAMIK BHATTACHARYA for RS-267-U3714"
+    },
+    "SHRI SAMIRUL ISLAM": {
+      "mpsno": [
+        2578
+      ],
+      "names": [
+        "Islam, Shri Samirul"
+      ],
+      "how": "exact"
+    },
+    "SHRI SANA SATHISH BABU": {
+      "mpsno": [
+        2641
+      ],
+      "names": [
+        "Babu, Shri Sana Sathish"
+      ],
+      "how": "exact"
+    },
+    "SHRI SANDEEP KUMAR PATHAK": {
+      "mpsno": [
+        2521
+      ],
+      "names": [
+        "Pathak, Dr. Sandeep Kumar"
+      ],
+      "how": "exact"
+    },
+    "SHRI SANDOSH KUMAR P": {
+      "mpsno": [
+        2515
+      ],
+      "names": [
+        "P, Shri Sandosh Kumar"
+      ],
+      "how": "exact"
+    },
+    "SHRI SANJAY KUMAR JHA": {
+      "mpsno": [
+        2591
+      ],
+      "names": [
+        "Jha, Shri Sanjay Kumar"
+      ],
+      "how": "exact"
+    },
+    "SHRI SANJAY RAUT": {
+      "mpsno": [
+        1945
+      ],
+      "names": [
+        "Raut, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "SHRI SANJAY SETH": {
+      "mpsno": [
+        2351
+      ],
+      "names": [
+        "Seth, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "SHRI SANJAY SINGH": {
+      "mpsno": [
+        2372
+      ],
+      "names": [
+        "Singh, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "SHRI SANJAY YADAV": {
+      "mpsno": [
+        2592
+      ],
+      "names": [
+        "Yadav, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "SHRI SANJEEV ARORA": {
+      "mpsno": [
+        2519
+      ],
+      "names": [
+        "Arora, Shri Sanjeev"
+      ],
+      "how": "exact"
+    },
+    "SHRI SANT BALBIR SINGH": {
+      "mpsno": [
+        2545
+      ],
+      "names": [
+        "Singh, Shri Sant Balbir"
+      ],
+      "how": "exact"
+    },
+    "SHRI SATNAM SINGH SANDHU": {
+      "mpsno": [
+        2583
+      ],
+      "names": [
+        "Sandhu, Shri Satnam Singh"
+      ],
+      "how": "exact"
+    },
+    "SHRI SHAKTISINH GOHIL": {
+      "mpsno": [
+        2470
+      ],
+      "names": [
+        "Gohil, Shri Shaktisinh"
+      ],
+      "how": "exact"
+    },
+    "SHRI SHAMBHU SHARAN PATEL": {
+      "mpsno": [
+        2563
+      ],
+      "names": [
+        "Patel, Shri Shambhu Sharan"
+      ],
+      "how": "exact"
+    },
+    "SHRI SUBHAS BARALA": {
+      "mpsno": [
+        2597
+      ],
+      "names": [
+        "Barala, Shri Subhash"
+      ],
+      "how": "typo",
+      "why": "\"Barala, Shri Subhash\"; the only Barala in the session list"
+    },
+    "SHRI SUBHASH BARALA": {
+      "mpsno": [
+        2597
+      ],
+      "names": [
+        "Barala, Shri Subhash"
+      ],
+      "how": "exact"
+    },
+    "SHRI SUBHASISH KHUNTIA": {
+      "mpsno": [
+        2623
+      ],
+      "names": [
+        "Khuntia, Shri Subhasish"
+      ],
+      "how": "exact"
+    },
+    "SHRI SUBHASISHKHUNTIA": {
+      "mpsno": [
+        2623
+      ],
+      "names": [
+        "Khuntia, Shri Subhasish"
+      ],
+      "how": "exact"
+    },
+    "SHRI SUJEET KUMAR": {
+      "mpsno": [
+        2447
+      ],
+      "names": [
+        "Kumar, Shri Sujeet"
+      ],
+      "how": "exact"
+    },
+    "SHRI TEJVEER SINGH": {
+      "mpsno": [
+        2612
+      ],
+      "names": [
+        "Singh, Shri Tejveer"
+      ],
+      "how": "exact"
+    },
+    "SHRI TEJVEER SINGH.": {
+      "mpsno": [
+        2612
+      ],
+      "names": [
+        "Singh, Shri Tejveer"
+      ],
+      "how": "exact"
+    },
+    "SHRI TIRUCHI SIVA": {
+      "mpsno": [
+        177
+      ],
+      "names": [
+        "Siva, Shri Tiruchi"
+      ],
+      "how": "exact"
+    },
+    "SHRI UPENDRA KUSHWAHA": {
+      "mpsno": [
+        2168
+      ],
+      "names": [
+        "Kushwaha, Shri Upendra"
+      ],
+      "how": "exact"
+    },
+    "SHRI VAIKO": {
+      "mpsno": [
+        728
+      ],
+      "names": [
+        "Vaiko, Shri"
+      ],
+      "how": "exact"
+    },
+    "SHRI VAIKO: SHRI M. SHANMUGAM": {
+      "mpsno": [
+        728,
+        2428
+      ],
+      "names": [
+        "Vaiko, Shri",
+        "Shanmugam, Shri M."
+      ],
+      "how": "split",
+      "why": "names run together on one printed line: SHRI VAIKO | SHRI M. SHANMUGAM"
+    },
+    "SHRI VAILKO": {
+      "mpsno": [
+        728
+      ],
+      "names": [
+        "Vaiko, Shri"
+      ],
+      "how": "typo",
+      "why": "extra L; the index names VAIKO for RS-267-U3631"
+    },
+    "SHRI VIKRAMJIT SINGH SAHNEY": {
+      "mpsno": [
+        2546
+      ],
+      "names": [
+        "Sahney, Dr. Vikramjit Singh"
+      ],
+      "how": "exact"
+    },
+    "SHRI VIVEK K. TANKHA": {
+      "mpsno": [
+        2333
+      ],
+      "names": [
+        "Tankha, Shri Vivek K."
+      ],
+      "how": "exact"
+    },
+    "SHRI YERRAM VENKATA SUBBA REDDY": {
+      "mpsno": [
+        2588
+      ],
+      "names": [
+        "Reddy, Shri Yerram Venkata Subba"
+      ],
+      "how": "exact"
+    },
+    "SHRI. ADITYA PRASAD": {
+      "mpsno": [
+        2564
+      ],
+      "names": [
+        "Prasad, Shri Aditya"
+      ],
+      "how": "exact"
+    },
+    "SHRI. C. VE. SHANMUGAM": {
+      "mpsno": [
+        2536
+      ],
+      "names": [
+        "Shanmugam, Shri C. Ve."
+      ],
+      "how": "exact"
+    },
+    "SHRI. DHANAJAY BHIMRAO MAHADIK": {
+      "mpsno": [
+        2544
+      ],
+      "names": [
+        "Mahadik, Shri Dhananjay Bhimrao"
+      ],
+      "how": "typo",
+      "why": "missing N; the only Mahadik in the session list"
+    },
+    "SHRI. GOLLA BABURAO": {
+      "mpsno": [
+        2586
+      ],
+      "names": [
+        "Baburao, Shri Golla"
+      ],
+      "how": "exact"
+    },
+    "SHRI. HARBHAJAN SINGH": {
+      "mpsno": [
+        2520
+      ],
+      "names": [
+        "Singh, Shri Harbhajan"
+      ],
+      "how": "exact"
+    },
+    "SHRI. K.R.N. RAJESHKUMAR": {
+      "mpsno": [
+        2506
+      ],
+      "names": [
+        "Rajeshkumar, Shri K.R.N."
+      ],
+      "how": "exact"
+    },
+    "SHRI. MAYANKBHAI JAYDEVBHAI NAYAK": {
+      "mpsno": [
+        2596
+      ],
+      "names": [
+        "Nayak, Shri Mayankkumar"
+      ],
+      "how": "variant",
+      "why": "as SHRI MAYANKBHAI JAYDEVBHAI NAYAK"
+    },
+    "SHRI. R. GIRIRAJAN": {
+      "mpsno": [
+        2535
+      ],
+      "names": [
+        "Girirajan, Shri R."
+      ],
+      "how": "exact"
+    },
+    "SHRI. RAMJI LAL SUMAN": {
+      "mpsno": [
+        2615
+      ],
+      "names": [
+        "Suman, Shri Ramji Lal"
+      ],
+      "how": "exact"
+    },
+    "SHRI. S. SELVAGANABATHY": {
+      "mpsno": [
+        2508
+      ],
+      "names": [
+        "Selvaganabathy, Shri S."
+      ],
+      "how": "exact"
+    },
+    "SHRI. SAMIK BHATTACHARYA": {
+      "mpsno": [
+        2620
+      ],
+      "names": [
+        "Bhattacharya, Shri Samik"
+      ],
+      "how": "exact"
+    },
+    "SHRIAYODHYARAMIREDDY ALLA": {
+      "mpsno": [
+        2465
+      ],
+      "names": [
+        "Alla, Shri Ayodhya Rami Reddy"
+      ],
+      "how": "exact"
+    },
+    "SHRIBABUBHAIJESANGBHAIDESAI": {
+      "mpsno": [
+        2576
+      ],
+      "names": [
+        "Desai, Shri Babubhai Jesangbhai"
+      ],
+      "how": "exact"
+    },
+    "SHRIBABURAMNISHAD": {
+      "mpsno": [
+        2554
+      ],
+      "names": [
+        "Nishad, Shri Baburam"
+      ],
+      "how": "exact"
+    },
+    "SHRIC. VE. SHANMUGAM": {
+      "mpsno": [
+        2536
+      ],
+      "names": [
+        "Shanmugam, Shri C. Ve."
+      ],
+      "how": "exact"
+    },
+    "SHRIDEBASHISHSAMANTARAY": {
+      "mpsno": [
+        2622
+      ],
+      "names": [
+        "Samantaray, Shri Debashish"
+      ],
+      "how": "exact"
+    },
+    "SHRIDEREKO’BRIEN": {
+      "mpsno": [
+        2181
+      ],
+      "names": [
+        "O' Brien, Shri Derek"
+      ],
+      "how": "exact"
+    },
+    "SHRIIRANNAKADADI": {
+      "mpsno": [
+        2481
+      ],
+      "names": [
+        "Kadadi, Shri Iranna"
+      ],
+      "how": "exact"
+    },
+    "SHRILAHARSINGHSIROYA": {
+      "mpsno": [
+        2539
+      ],
+      "names": [
+        "Siroya, Shri Lahar Singh"
+      ],
+      "how": "exact"
+    },
+    "SHRIMASTHANRAOYADAVBEEDHA": {
+      "mpsno": [
+        2527
+      ],
+      "names": [
+        "Beedha, Shri Masthan Rao Yadav"
+      ],
+      "how": "exact"
+    },
+    "SHRINEERAJDANGI": {
+      "mpsno": [
+        2477
+      ],
+      "names": [
+        "Dangi, Shri Neeraj"
+      ],
+      "how": "exact"
+    },
+    "SHRIP. WILSON": {
+      "mpsno": [
+        2431
+      ],
+      "names": [
+        "Wilson, Shri P."
+      ],
+      "how": "exact"
+    },
+    "SHRIPARIMALNATHWANI": {
+      "mpsno": [
+        2081
+      ],
+      "names": [
+        "Parimal, Shri Nathwani"
+      ],
+      "how": "variant",
+      "why": "as SHRI PARIMAL NATHWANI, spaces lost in extraction"
+    },
+    "SHRIRAGHAV CHADHA": {
+      "mpsno": [
+        2522
+      ],
+      "names": [
+        "Chadha, Shri Raghav"
+      ],
+      "how": "exact"
+    },
+    "SHRISANJAY SINGH": {
+      "mpsno": [
+        2372
+      ],
+      "names": [
+        "Singh, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "SHRISANJAYKUMARJHA": {
+      "mpsno": [
+        2591
+      ],
+      "names": [
+        "Jha, Shri Sanjay Kumar"
+      ],
+      "how": "exact"
+    },
+    "SHRISUBHASISHKHUNTIA": {
+      "mpsno": [
+        2623
+      ],
+      "names": [
+        "Khuntia, Shri Subhasish"
+      ],
+      "how": "exact"
+    },
+    "SHRIVAIKO": {
+      "mpsno": [
+        728
+      ],
+      "names": [
+        "Vaiko, Shri"
+      ],
+      "how": "exact"
+    },
+    "SHRIYERRAM VENKATA SUBBA REDDY": {
+      "mpsno": [
+        2588
+      ],
+      "names": [
+        "Reddy, Shri Yerram Venkata Subba"
+      ],
+      "how": "exact"
+    },
+    "SIKANDER KUMAR": {
+      "mpsno": [
+        2512
+      ],
+      "names": [
+        "Kumar, Dr. Sikander"
+      ],
+      "how": "exact"
+    },
+    "SMT DARSHANA SINGH": {
+      "mpsno": [
+        2553
+      ],
+      "names": [
+        "Singh, Smt. Darshana"
+      ],
+      "how": "exact"
+    },
+    "SMT DHARMSHILA GUPTA": {
+      "mpsno": [
+        2589
+      ],
+      "names": [
+        "Gupta, Dr. Dharmshila"
+      ],
+      "how": "exact"
+    },
+    "SMT GEETA ALIAS CHANDRAPRABHA": {
+      "mpsno": [
+        2487
+      ],
+      "names": [
+        "Chandraprabha, Smt. Geeta Alias"
+      ],
+      "how": "exact"
+    },
+    "SMT JEBI MATHER HISHAM": {
+      "mpsno": [
+        2513
+      ],
+      "names": [
+        "Mather Hisham, Smt. Jebi"
+      ],
+      "how": "exact"
+    },
+    "SMT MAHUA MAJI": {
+      "mpsno": [
+        2565
+      ],
+      "names": [
+        "Maji, Smt. Mahua"
+      ],
+      "how": "exact"
+    },
+    "SMT MAMATA MOHANTA": {
+      "mpsno": [
+        2445
+      ],
+      "names": [
+        "Mohanta, Smt. Mamata"
+      ],
+      "how": "exact"
+    },
+    "SMT MAYA NAROLIYA": {
+      "mpsno": [
+        2604
+      ],
+      "names": [
+        "Naroliya, Smt. Maya"
+      ],
+      "how": "exact"
+    },
+    "SMT P.T. USHA": {
+      "mpsno": [
+        2568
+      ],
+      "names": [
+        "Usha, Smt. P. T."
+      ],
+      "how": "exact"
+    },
+    "SMT PHULO DEVI NETAM": {
+      "mpsno": [
+        2460
+      ],
+      "names": [
+        "Netam, Smt. Phulo Devi"
+      ],
+      "how": "exact"
+    },
+    "SMT PRIYANKA CHATURVEDI": {
+      "mpsno": [
+        2442
+      ],
+      "names": [
+        "Chaturvedi, Smt. Priyanka"
+      ],
+      "how": "exact"
+    },
+    "SMT RAJANI ASHOKRAO PATIL": {
+      "mpsno": [
+        2236
+      ],
+      "names": [
+        "Patil, Smt. Rajani Ashokrao"
+      ],
+      "how": "exact"
+    },
+    "SMT RANJEET RANJAN": {
+      "mpsno": [
+        2531
+      ],
+      "names": [
+        "Ranjan, Smt. Ranjeet"
+      ],
+      "how": "exact"
+    },
+    "SMT REKHA SHARMA": {
+      "mpsno": [
+        2642
+      ],
+      "names": [
+        "Sharma, Smt. Rekha"
+      ],
+      "how": "exact"
+    },
+    "SMT RENUKA CHOWDHURY": {
+      "mpsno": [
+        503
+      ],
+      "names": [
+        "Chowdhury, Smt. Renuka"
+      ],
+      "how": "exact"
+    },
+    "SMT SAGARIKA GHOSE": {
+      "mpsno": [
+        2621
+      ],
+      "names": [
+        "Ghose, Smt. Sagarika"
+      ],
+      "how": "exact"
+    },
+    "SMT SANGEETA YADAV": {
+      "mpsno": [
+        2559
+      ],
+      "names": [
+        "Yadav, Smt. Sangeeta"
+      ],
+      "how": "exact"
+    },
+    "SMT SUMITRA BALMIK": {
+      "mpsno": [
+        2533
+      ],
+      "names": [
+        "Balmik, Smt. Sumitra"
+      ],
+      "how": "exact"
+    },
+    "SMT. DARSHANA SINGH": {
+      "mpsno": [
+        2553
+      ],
+      "names": [
+        "Singh, Smt. Darshana"
+      ],
+      "how": "exact"
+    },
+    "SMT. DHARMSHILA GUPTA": {
+      "mpsno": [
+        2589
+      ],
+      "names": [
+        "Gupta, Dr. Dharmshila"
+      ],
+      "how": "exact"
+    },
+    "SMT. GEETA ALIAS CHANDRAPRABHA": {
+      "mpsno": [
+        2487
+      ],
+      "names": [
+        "Chandraprabha, Smt. Geeta Alias"
+      ],
+      "how": "exact"
+    },
+    "SMT. JEBI MATHER HISHAM": {
+      "mpsno": [
+        2513
+      ],
+      "names": [
+        "Mather Hisham, Smt. Jebi"
+      ],
+      "how": "exact"
+    },
+    "SMT. JEBI MATHER HISHAM SHRI NEERAJ DANGI": {
+      "mpsno": [
+        2513,
+        2477
+      ],
+      "names": [
+        "Mather Hisham, Smt. Jebi",
+        "Dangi, Shri Neeraj"
+      ],
+      "how": "split",
+      "why": "names run together on one printed line: SMT. JEBI MATHER HISHAM | SHRI NEERAJ DANGI"
+    },
+    "SMT. KIRAN CHOUDHARY": {
+      "mpsno": [
+        2635
+      ],
+      "names": [
+        "Choudhry, Smt. Kiran"
+      ],
+      "how": "variant",
+      "why": "\"Choudhry, Smt. Kiran\"; the index names KIRAN CHOUDHRY for RS-267-U3257"
+    },
+    "SMT. KIRAN CHOUDHRY": {
+      "mpsno": [
+        2635
+      ],
+      "names": [
+        "Choudhry, Smt. Kiran"
+      ],
+      "how": "exact"
+    },
+    "SMT. KIRAN CHOUDHRY SHRI BRIJ LAL": {
+      "mpsno": [
+        2635,
+        2488
+      ],
+      "names": [
+        "Choudhry, Smt. Kiran",
+        "Lal, Shri Brij"
+      ],
+      "how": "split",
+      "why": "names run together on one printed line: SMT. KIRAN CHOUDHRY | SHRI BRIJ LAL"
+    },
+    "SMT. KIRAN CHOWDHURY": {
+      "mpsno": [
+        2635
+      ],
+      "names": [
+        "Choudhry, Smt. Kiran"
+      ],
+      "how": "variant",
+      "why": "\"Choudhry, Smt. Kiran\"; the index names KIRAN CHOUDHRY for RS-267-U2427"
+    },
+    "SMT. MAHUA MAJI": {
+      "mpsno": [
+        2565
+      ],
+      "names": [
+        "Maji, Smt. Mahua"
+      ],
+      "how": "exact"
+    },
+    "SMT. MAMATA MOHANTA": {
+      "mpsno": [
+        2445
+      ],
+      "names": [
+        "Mohanta, Smt. Mamata"
+      ],
+      "how": "exact"
+    },
+    "SMT. MAUSAM B NOOR": {
+      "mpsno": [
+        2455
+      ],
+      "names": [
+        "Noor, Smt. Mausam B"
+      ],
+      "how": "exact"
+    },
+    "SMT. MAYA NAROLIYA": {
+      "mpsno": [
+        2604
+      ],
+      "names": [
+        "Naroliya, Smt. Maya"
+      ],
+      "how": "exact"
+    },
+    "SMT. P. T. USHA": {
+      "mpsno": [
+        2568
+      ],
+      "names": [
+        "Usha, Smt. P. T."
+      ],
+      "how": "exact"
+    },
+    "SMT. P.T. USHA": {
+      "mpsno": [
+        2568
+      ],
+      "names": [
+        "Usha, Smt. P. T."
+      ],
+      "how": "exact"
+    },
+    "SMT. PHULO DEVI NETAM": {
+      "mpsno": [
+        2460
+      ],
+      "names": [
+        "Netam, Smt. Phulo Devi"
+      ],
+      "how": "exact"
+    },
+    "SMT. PRIYANKA CHATURVEDI": {
+      "mpsno": [
+        2442
+      ],
+      "names": [
+        "Chaturvedi, Smt. Priyanka"
+      ],
+      "how": "exact"
+    },
+    "SMT. RAJANI ASHOKRAO PATIL": {
+      "mpsno": [
+        2236
+      ],
+      "names": [
+        "Patil, Smt. Rajani Ashokrao"
+      ],
+      "how": "exact"
+    },
+    "SMT. RANJEET RANJAN": {
+      "mpsno": [
+        2531
+      ],
+      "names": [
+        "Ranjan, Smt. Ranjeet"
+      ],
+      "how": "exact"
+    },
+    "SMT. RANJEET RANJAN SMT. PHULO DEVI NETAM": {
+      "mpsno": [
+        2531,
+        2460
+      ],
+      "names": [
+        "Ranjan, Smt. Ranjeet",
+        "Netam, Smt. Phulo Devi"
+      ],
+      "how": "split",
+      "why": "names run together on one printed line: SMT. RANJEET RANJAN | SMT. PHULO DEVI NETAM"
+    },
+    "SMT. REKHA SHARMA": {
+      "mpsno": [
+        2642
+      ],
+      "names": [
+        "Sharma, Smt. Rekha"
+      ],
+      "how": "exact"
+    },
+    "SMT. REKHA SHARMA SHRI MAYANKBHAI JAYDEVBHAI NAYAK": {
+      "mpsno": [
+        2642,
+        2596
+      ],
+      "names": [
+        "Sharma, Smt. Rekha",
+        "Nayak, Shri Mayankkumar"
+      ],
+      "how": "split",
+      "why": "two names on one line in RS-267-U2631; the second as SHRI MAYANKBHAI JAYDEVBHAI NAYAK"
+    },
+    "SMT. RENUKA CHOWDHARY": {
+      "mpsno": [
+        503
+      ],
+      "names": [
+        "Chowdhury, Smt. Renuka"
+      ],
+      "how": "variant",
+      "why": "\"Chowdhury, Smt. Renuka\"; the index names RENUKA CHOWDHURY for RS-267-U232"
+    },
+    "SMT. RENUKA CHOWDHURY": {
+      "mpsno": [
+        503
+      ],
+      "names": [
+        "Chowdhury, Smt. Renuka"
+      ],
+      "how": "exact"
+    },
+    "SMT. S. PHANGNON KONYAK": {
+      "mpsno": [
+        2516
+      ],
+      "names": [
+        "Konyak, Smt. S. Phangnon"
+      ],
+      "how": "exact"
+    },
+    "SMT. SAGARIKA GHOSE": {
+      "mpsno": [
+        2621
+      ],
+      "names": [
+        "Ghose, Smt. Sagarika"
+      ],
+      "how": "exact"
+    },
+    "SMT. SANGEETA YADAV": {
+      "mpsno": [
+        2559
+      ],
+      "names": [
+        "Yadav, Smt. Sangeeta"
+      ],
+      "how": "exact"
+    },
+    "SMT. SULATA DEO": {
+      "mpsno": [
+        2541
+      ],
+      "names": [
+        "Deo, Smt. Sulata"
+      ],
+      "how": "exact"
+    },
+    "SMT. SUMITRA BALMIK": {
+      "mpsno": [
+        2533
+      ],
+      "names": [
+        "Balmik, Smt. Sumitra"
+      ],
+      "how": "exact"
+    },
+    "SMT. SUNETRA AJIT PAWAR": {
+      "mpsno": [
+        2629
+      ],
+      "names": [
+        "Pawar, Smt. Sunetra Ajit"
+      ],
+      "how": "exact"
+    },
+    "SMT.GEETAALIASCHANDRAPRABHA": {
+      "mpsno": [
+        2487
+      ],
+      "names": [
+        "Chandraprabha, Smt. Geeta Alias"
+      ],
+      "how": "exact"
+    },
+    "SMT.MAYA NAROLIYA": {
+      "mpsno": [
+        2604
+      ],
+      "names": [
+        "Naroliya, Smt. Maya"
+      ],
+      "how": "exact"
+    },
+    "SMT.MAYANAROLIYA": {
+      "mpsno": [
+        2604
+      ],
+      "names": [
+        "Naroliya, Smt. Maya"
+      ],
+      "how": "exact"
+    },
+    "SMT.SUNETRAAJIT PAWAR": {
+      "mpsno": [
+        2629
+      ],
+      "names": [
+        "Pawar, Smt. Sunetra Ajit"
+      ],
+      "how": "exact"
+    },
+    "SUJEET KUMAR": {
+      "mpsno": [
+        2447
+      ],
+      "names": [
+        "Kumar, Shri Sujeet"
+      ],
+      "how": "exact"
+    },
+    "SULATA DEO": {
+      "mpsno": [
+        2541
+      ],
+      "names": [
+        "Deo, Smt. Sulata"
+      ],
+      "how": "exact"
+    },
+    "SUNETRA AJIT PAWAR": {
+      "mpsno": [
+        2629
+      ],
+      "names": [
+        "Pawar, Smt. Sunetra Ajit"
+      ],
+      "how": "exact"
+    },
+    "SUSHMITA DEV": {
+      "mpsno": [
+        2507
+      ],
+      "names": [
+        "Dev, Ms. Sushmita"
+      ],
+      "how": "exact"
+    },
+    "Shri A. A. Rahim": {
+      "mpsno": [
+        2514
+      ],
+      "names": [
+        "Rahim, Shri A. A."
+      ],
+      "how": "exact"
+    },
+    "Shri A. D. Singh": {
+      "mpsno": [
+        2458
+      ],
+      "names": [
+        "Singh, Shri A. D."
+      ],
+      "how": "exact"
+    },
+    "Shri Abdul Wahab": {
+      "mpsno": [
+        1929
+      ],
+      "names": [
+        "Abdul Wahab, Shri"
+      ],
+      "how": "exact"
+    },
+    "Shri Aditya Prasad": {
+      "mpsno": [
+        2564
+      ],
+      "names": [
+        "Prasad, Shri Aditya"
+      ],
+      "how": "exact"
+    },
+    "Shri Ajit Kumar Bhuyan": {
+      "mpsno": [
+        2457
+      ],
+      "names": [
+        "Bhuyan, Shri Ajit Kumar"
+      ],
+      "how": "exact"
+    },
+    "Shri Akhilesh Prasad Singh": {
+      "mpsno": [
+        2377
+      ],
+      "names": [
+        "Singh, Shri Akhilesh Prasad"
+      ],
+      "how": "exact"
+    },
+    "Shri Amar Pal Maurya": {
+      "mpsno": [
+        2611
+      ],
+      "names": [
+        "Maurya, Shri Amar Pal"
+      ],
+      "how": "exact"
+    },
+    "Shri Anil Kumar Yadav Mandadi": {
+      "mpsno": [
+        2610
+      ],
+      "names": [
+        "Mandadi, Shri Anil Kumar Yadav"
+      ],
+      "how": "exact"
+    },
+    "Shri Arun Singh": {
+      "mpsno": [
+        2437
+      ],
+      "names": [
+        "Singh, Shri Arun"
+      ],
+      "how": "exact"
+    },
+    "Shri Ashokrao Shankarrao Chavan": {
+      "mpsno": [
+        2607
+      ],
+      "names": [
+        "Chavan, Shri Ashokrao Shankarrao"
+      ],
+      "how": "exact"
+    },
+    "Shri Ayodhya Rami Reddy Alla": {
+      "mpsno": [
+        2465
+      ],
+      "names": [
+        "Alla, Shri Ayodhya Rami Reddy"
+      ],
+      "how": "exact"
+    },
+    "Shri Babubhai Jesangbhai Desai": {
+      "mpsno": [
+        2576
+      ],
+      "names": [
+        "Desai, Shri Babubhai Jesangbhai"
+      ],
+      "how": "exact"
+    },
+    "Shri Baburam Nishad": {
+      "mpsno": [
+        2554
+      ],
+      "names": [
+        "Nishad, Shri Baburam"
+      ],
+      "how": "exact"
+    },
+    "Shri Banshilal Gurjar": {
+      "mpsno": [
+        2603
+      ],
+      "names": [
+        "Gurjar, Shri Banshilal"
+      ],
+      "how": "exact"
+    },
+    "Shri Bhubaneswar Kalita": {
+      "mpsno": [
+        1034
+      ],
+      "names": [
+        "Kalita, Shri Bhubaneswar"
+      ],
+      "how": "exact"
+    },
+    "Shri Birendra Prasad Baishya": {
+      "mpsno": [
+        2064
+      ],
+      "names": [
+        "Baishya, Shri Birendra Prasad"
+      ],
+      "how": "exact"
+    },
+    "Shri Brij Lal": {
+      "mpsno": [
+        2488
+      ],
+      "names": [
+        "Lal, Shri Brij"
+      ],
+      "how": "exact"
+    },
+    "Shri C. Ve. Shanmugam": {
+      "mpsno": [
+        2536
+      ],
+      "names": [
+        "Shanmugam, Shri C. Ve."
+      ],
+      "how": "exact"
+    },
+    "Shri Chandrakant Handore": {
+      "mpsno": [
+        2609
+      ],
+      "names": [
+        "Handore, Shri Chandrakant Damodar"
+      ],
+      "how": "variant",
+      "why": "as SHRI CHANDRAKANT HANDORE"
+    },
+    "Shri Debashish Samantaray": {
+      "mpsno": [
+        2622
+      ],
+      "names": [
+        "Samantaray, Shri Debashish"
+      ],
+      "how": "exact"
+    },
+    "Shri Deepak Prakash": {
+      "mpsno": [
+        2472
+      ],
+      "names": [
+        "Prakash, Shri Deepak"
+      ],
+      "how": "exact"
+    },
+    "Shri Derek O' Brien": {
+      "mpsno": [
+        2181
+      ],
+      "names": [
+        "O' Brien, Shri Derek"
+      ],
+      "how": "exact"
+    },
+    "Shri Derek O’ Brien": {
+      "mpsno": [
+        2181
+      ],
+      "names": [
+        "O' Brien, Shri Derek"
+      ],
+      "how": "exact"
+    },
+    "Shri Dhairyashil Mohan Patil": {
+      "mpsno": [
+        2637
+      ],
+      "names": [
+        "Patil, Shri Dhairyashil Mohan"
+      ],
+      "how": "exact"
+    },
+    "Shri Dhananjay Bhimrao Mahadik": {
+      "mpsno": [
+        2544
+      ],
+      "names": [
+        "Mahadik, Shri Dhananjay Bhimrao"
+      ],
+      "how": "exact"
+    },
+    "Shri Digvijaya Singh": {
+      "mpsno": [
+        2279
+      ],
+      "names": [
+        "Singh, Shri Digvijaya"
+      ],
+      "how": "exact"
+    },
+    "Shri Dorjee Tshering Lepcha": {
+      "mpsno": [
+        2584
+      ],
+      "names": [
+        "Lepcha, Shri Dorjee Tshering"
+      ],
+      "how": "exact"
+    },
+    "Shri G.C. Chandrashekhar": {
+      "mpsno": [
+        2384
+      ],
+      "names": [
+        "Chandrashekhar, Shri G.C."
+      ],
+      "how": "exact"
+    },
+    "Shri Ghanshyam Tiwari": {
+      "mpsno": [
+        2547
+      ],
+      "names": [
+        "Tiwari, Shri Ghanshyam"
+      ],
+      "how": "exact"
+    },
+    "Shri Golla Baburao": {
+      "mpsno": [
+        2586
+      ],
+      "names": [
+        "Baburao, Shri Golla"
+      ],
+      "how": "exact"
+    },
+    "Shri Harbhajan Singh": {
+      "mpsno": [
+        2520
+      ],
+      "names": [
+        "Singh, Shri Harbhajan"
+      ],
+      "how": "exact"
+    },
+    "Shri Haris Beeran": {
+      "mpsno": [
+        2631
+      ],
+      "names": [
+        "Beeran, Shri Haris"
+      ],
+      "how": "exact"
+    },
+    "Shri HarisBeeran": {
+      "mpsno": [
+        2631
+      ],
+      "names": [
+        "Beeran, Shri Haris"
+      ],
+      "how": "exact"
+    },
+    "Shri Imran Pratapgarhi": {
+      "mpsno": [
+        2542
+      ],
+      "names": [
+        "Pratapgarhi, Shri Imran"
+      ],
+      "how": "exact"
+    },
+    "Shri Iranna Kadadi": {
+      "mpsno": [
+        2481
+      ],
+      "names": [
+        "Kadadi, Shri Iranna"
+      ],
+      "how": "exact"
+    },
+    "Shri Jaggesh": {
+      "mpsno": [
+        2538
+      ],
+      "names": [
+        "Jaggesh, Shri"
+      ],
+      "how": "exact"
+    },
+    "Shri Javed Ali Khan": {
+      "mpsno": [
+        2295
+      ],
+      "names": [
+        "Khan, Shri Javed Ali"
+      ],
+      "how": "exact"
+    },
+    "Shri Jose K. Mani": {
+      "mpsno": [
+        2416
+      ],
+      "names": [
+        "Mani, Shri Jose K."
+      ],
+      "how": "exact"
+    },
+    "Shri K.R. Suresh Reddy": {
+      "mpsno": [
+        2464
+      ],
+      "names": [
+        "Reddy, Shri K.R. Suresh"
+      ],
+      "how": "exact"
+    },
+    "Shri Kartikeya Sharma": {
+      "mpsno": [
+        2571
+      ],
+      "names": [
+        "Sharma, Shri Kartikeya"
+      ],
+      "how": "exact"
+    },
+    "Shri Kesridevsinh Jhala": {
+      "mpsno": [
+        2579
+      ],
+      "names": [
+        "Jhala, Shri Kesridevsinh"
+      ],
+      "how": "exact"
+    },
+    "Shri Khiru Mahto": {
+      "mpsno": [
+        2561
+      ],
+      "names": [
+        "Mahto, Shri Khiru"
+      ],
+      "how": "exact"
+    },
+    "Shri Kunwar Ratanjeet Pratap Narayan Singh": {
+      "mpsno": [
+        2614
+      ],
+      "names": [
+        "Singh, Shri Ratanjit Pratap Narain"
+      ],
+      "how": "variant",
+      "why": "as SHRI KUNWAR RATANJEET PRATAP NARAYAN SINGH"
+    },
+    "Shri Lahar Singh Siroya": {
+      "mpsno": [
+        2539
+      ],
+      "names": [
+        "Siroya, Shri Lahar Singh"
+      ],
+      "how": "exact"
+    },
+    "Shri M. Mohamed Abdulla": {
+      "mpsno": [
+        2502
+      ],
+      "names": [
+        "Abdulla, Shri M. Mohamed"
+      ],
+      "how": "exact"
+    },
+    "Shri M. Shanmugam": {
+      "mpsno": [
+        2428
+      ],
+      "names": [
+        "Shanmugam, Shri M."
+      ],
+      "how": "exact"
+    },
+    "Shri Madan Rathore": {
+      "mpsno": [
+        2625
+      ],
+      "names": [
+        "Rathore, Shri Madan"
+      ],
+      "how": "exact"
+    },
+    "Shri Maharaja Sanajaoba Leishemba": {
+      "mpsno": [
+        2475
+      ],
+      "names": [
+        "Leishemba, Shri Maharaja Sanajaoba"
+      ],
+      "how": "exact"
+    },
+    "Shri Mahendra Bhatt": {
+      "mpsno": [
+        2618
+      ],
+      "names": [
+        "Bhatt, Shri Mahendra"
+      ],
+      "how": "exact"
+    },
+    "Shri Mallikarjun Kharge": {
+      "mpsno": [
+        2482
+      ],
+      "names": [
+        "Kharge, Shri Mallikarjun"
+      ],
+      "how": "exact"
+    },
+    "Shri Manas Ranjan Mangaraj": {
+      "mpsno": [
+        2540
+      ],
+      "names": [
+        "Mangaraj, Shri Manas Ranjan"
+      ],
+      "how": "exact"
+    },
+    "Shri Manoj Kumar Jha": {
+      "mpsno": [
+        2379
+      ],
+      "names": [
+        "Jha, Prof. Manoj Kumar"
+      ],
+      "how": "exact"
+    },
+    "Shri Masthan Rao Yadav Beedha": {
+      "mpsno": [
+        2527
+      ],
+      "names": [
+        "Beedha, Shri Masthan Rao Yadav"
+      ],
+      "how": "exact"
+    },
+    "Shri Mayankbhai Jaydevbhai Nayak": {
+      "mpsno": [
+        2596
+      ],
+      "names": [
+        "Nayak, Shri Mayankkumar"
+      ],
+      "how": "variant",
+      "why": "as SHRI MAYANKBHAI JAYDEVBHAI NAYAK"
+    },
+    "Shri Mission Ranjan Das": {
+      "mpsno": [
+        2632
+      ],
+      "names": [
+        "Das, Shri Mission Ranjan"
+      ],
+      "how": "exact"
+    },
+    "Shri Mithlesh Kumar": {
+      "mpsno": [
+        2555
+      ],
+      "names": [
+        "Kumar, Shri Mithlesh"
+      ],
+      "how": "exact"
+    },
+    "Shri Mohammed Nadimul Haque": {
+      "mpsno": [
+        2198
+      ],
+      "names": [
+        "Haque, Shri Mohammed Nadimul"
+      ],
+      "how": "exact"
+    },
+    "Shri Mokariya Rambhai": {
+      "mpsno": [
+        2497
+      ],
+      "names": [
+        "Rambhai, Shri Mokariya"
+      ],
+      "how": "exact"
+    },
+    "Shri Muzibulla Khan": {
+      "mpsno": [
+        2446
+      ],
+      "names": [
+        "Khan, Shri Muzibulla"
+      ],
+      "how": "exact"
+    },
+    "Shri Narain Dass Gupta": {
+      "mpsno": [
+        2374
+      ],
+      "names": [
+        "Gupta, Shri Narain Dass"
+      ],
+      "how": "exact"
+    },
+    "Shri Narayana Koragappa": {
+      "mpsno": [
+        2494
+      ],
+      "names": [
+        "Koragappa, Shri Narayana"
+      ],
+      "how": "exact"
+    },
+    "Shri Naresh Bansal": {
+      "mpsno": [
+        2493
+      ],
+      "names": [
+        "Bansal, Shri Naresh"
+      ],
+      "how": "exact"
+    },
+    "Shri Narhari Amin": {
+      "mpsno": [
+        2469
+      ],
+      "names": [
+        "Amin, Shri Narhari"
+      ],
+      "how": "exact"
+    },
+    "Shri Neeraj Dangi": {
+      "mpsno": [
+        2477
+      ],
+      "names": [
+        "Dangi, Shri Neeraj"
+      ],
+      "how": "exact"
+    },
+    "Shri Neeraj Shekhar": {
+      "mpsno": [
+        2297
+      ],
+      "names": [
+        "Shekhar, Shri Neeraj"
+      ],
+      "how": "exact"
+    },
+    "Shri Niranjan Bishi": {
+      "mpsno": [
+        2525
+      ],
+      "names": [
+        "Bishi, Shri Niranjan"
+      ],
+      "how": "exact"
+    },
+    "Shri P. P. Suneer": {
+      "mpsno": [
+        2630
+      ],
+      "names": [
+        "Suneer, Shri P. P."
+      ],
+      "how": "exact"
+    },
+    "Shri P. Wilson": {
+      "mpsno": [
+        2431
+      ],
+      "names": [
+        "Wilson, Shri P."
+      ],
+      "how": "exact"
+    },
+    "Shri Parimal Nathwani": {
+      "mpsno": [
+        2081
+      ],
+      "names": [
+        "Parimal, Shri Nathwani"
+      ],
+      "how": "variant",
+      "why": "as SHRI PARIMAL NATHWANI"
+    },
+    "Shri Pradip Kumar Varma": {
+      "mpsno": [
+        2627
+      ],
+      "names": [
+        "Varma, Shri Pradip Kumar"
+      ],
+      "how": "exact"
+    },
+    "Shri Prakash Chik Baraik": {
+      "mpsno": [
+        2577
+      ],
+      "names": [
+        "Baraik, Shri Prakash Chik"
+      ],
+      "how": "exact"
+    },
+    "Shri Pramod Tiwari": {
+      "mpsno": [
+        2245
+      ],
+      "names": [
+        "Tiwari, Shri Pramod"
+      ],
+      "how": "exact"
+    },
+    "Shri R. Dharmar": {
+      "mpsno": [
+        2537
+      ],
+      "names": [
+        "Dharmar, Shri R."
+      ],
+      "how": "exact"
+    },
+    "Shri R. Girirajan": {
+      "mpsno": [
+        2535
+      ],
+      "names": [
+        "Girirajan, Shri R."
+      ],
+      "how": "exact"
+    },
+    "Shri Raghav Chadha": {
+      "mpsno": [
+        2522
+      ],
+      "names": [
+        "Chadha, Shri Raghav"
+      ],
+      "how": "exact"
+    },
+    "Shri Rajeev Shukla": {
+      "mpsno": [
+        175
+      ],
+      "names": [
+        "Shukla, Shri Rajeev"
+      ],
+      "how": "exact"
+    },
+    "Shri Rajendra Gehlot": {
+      "mpsno": [
+        2478
+      ],
+      "names": [
+        "Gehlot, Shri Rajendra"
+      ],
+      "how": "exact"
+    },
+    "Shri Rajib Bhattacharjee": {
+      "mpsno": [
+        2640
+      ],
+      "names": [
+        "Bhattacharjee, Shri Rajib"
+      ],
+      "how": "exact"
+    },
+    "Shri Rambhai Harjibhai Mokariya": {
+      "mpsno": [
+        2497
+      ],
+      "names": [
+        "Rambhai, Shri Mokariya"
+      ],
+      "how": "variant",
+      "why": "as SHRI RAMBHAI HARJIBHAI MOKARIYA"
+    },
+    "Shri Ramji Lal Suman": {
+      "mpsno": [
+        2615
+      ],
+      "names": [
+        "Suman, Shri Ramji Lal"
+      ],
+      "how": "exact"
+    },
+    "Shri Randeep Singh Surjewala": {
+      "mpsno": [
+        2548
+      ],
+      "names": [
+        "Surjewala, Shri Randeep Singh"
+      ],
+      "how": "exact"
+    },
+    "Shri Ravi Chandra Vaddiraju": {
+      "mpsno": [
+        2524
+      ],
+      "names": [
+        "Vaddiraju, Shri Ravi Chandra"
+      ],
+      "how": "exact"
+    },
+    "Shri Ritabrata Banerjee": {
+      "mpsno": [
+        2263
+      ],
+      "names": [
+        "Banerjee, Shri Ritabrata"
+      ],
+      "how": "exact"
+    },
+    "Shri Ryaga Krishnaiah": {
+      "mpsno": [
+        2528
+      ],
+      "names": [
+        "Krishnaiah, Shri Ryaga"
+      ],
+      "how": "exact"
+    },
+    "Shri S Niranjan Reddy": {
+      "mpsno": [
+        2526
+      ],
+      "names": [
+        "Reddy, Shri S Niranjan"
+      ],
+      "how": "exact"
+    },
+    "Shri S. Selvaganabathy": {
+      "mpsno": [
+        2508
+      ],
+      "names": [
+        "Selvaganabathy, Shri S."
+      ],
+      "how": "exact"
+    },
+    "Shri Sadanand Mhalu Shet Tanavade": {
+      "mpsno": [
+        2575
+      ],
+      "names": [
+        "Tanavade, Shri Sadanand mhalu shet"
+      ],
+      "how": "exact"
+    },
+    "Shri Saket Gokhale": {
+      "mpsno": [
+        2574
+      ],
+      "names": [
+        "Gokhale, Shri Saket"
+      ],
+      "how": "exact"
+    },
+    "Shri Samik Bhattacharya": {
+      "mpsno": [
+        2620
+      ],
+      "names": [
+        "Bhattacharya, Shri Samik"
+      ],
+      "how": "exact"
+    },
+    "Shri Samirul Islam": {
+      "mpsno": [
+        2578
+      ],
+      "names": [
+        "Islam, Shri Samirul"
+      ],
+      "how": "exact"
+    },
+    "Shri Sana Sathish Babu": {
+      "mpsno": [
+        2641
+      ],
+      "names": [
+        "Babu, Shri Sana Sathish"
+      ],
+      "how": "exact"
+    },
+    "Shri Sandeep Kumar Pathak": {
+      "mpsno": [
+        2521
+      ],
+      "names": [
+        "Pathak, Dr. Sandeep Kumar"
+      ],
+      "how": "exact"
+    },
+    "Shri Sandosh Kumar P": {
+      "mpsno": [
+        2515
+      ],
+      "names": [
+        "P, Shri Sandosh Kumar"
+      ],
+      "how": "exact"
+    },
+    "Shri Sanjay Kumar Jha": {
+      "mpsno": [
+        2591
+      ],
+      "names": [
+        "Jha, Shri Sanjay Kumar"
+      ],
+      "how": "exact"
+    },
+    "Shri Sanjay Raut": {
+      "mpsno": [
+        1945
+      ],
+      "names": [
+        "Raut, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "Shri Sanjay Seth": {
+      "mpsno": [
+        2351
+      ],
+      "names": [
+        "Seth, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "Shri Sanjay Singh": {
+      "mpsno": [
+        2372
+      ],
+      "names": [
+        "Singh, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "Shri Sanjay Yadav": {
+      "mpsno": [
+        2592
+      ],
+      "names": [
+        "Yadav, Shri Sanjay"
+      ],
+      "how": "exact"
+    },
+    "Shri Sanjeev Arora": {
+      "mpsno": [
+        2519
+      ],
+      "names": [
+        "Arora, Shri Sanjeev"
+      ],
+      "how": "exact"
+    },
+    "Shri Sant Balbir Singh": {
+      "mpsno": [
+        2545
+      ],
+      "names": [
+        "Singh, Shri Sant Balbir"
+      ],
+      "how": "exact"
+    },
+    "Shri Satnam Singh Sandhu": {
+      "mpsno": [
+        2583
+      ],
+      "names": [
+        "Sandhu, Shri Satnam Singh"
+      ],
+      "how": "exact"
+    },
+    "Shri Shaktisinh Gohil": {
+      "mpsno": [
+        2470
+      ],
+      "names": [
+        "Gohil, Shri Shaktisinh"
+      ],
+      "how": "exact"
+    },
+    "Shri Shambhu Sharan Patel": {
+      "mpsno": [
+        2563
+      ],
+      "names": [
+        "Patel, Shri Shambhu Sharan"
+      ],
+      "how": "exact"
+    },
+    "Shri Shambu Sharan Patel": {
+      "mpsno": [
+        2563
+      ],
+      "names": [
+        "Patel, Shri Shambhu Sharan"
+      ],
+      "how": "typo",
+      "why": "missing H; the index names SHAMBHU SHARAN PATEL for RS-267-U2890"
+    },
+    "Shri Subhash Barala": {
+      "mpsno": [
+        2597
+      ],
+      "names": [
+        "Barala, Shri Subhash"
+      ],
+      "how": "exact"
+    },
+    "Shri Subhasish Khuntia": {
+      "mpsno": [
+        2623
+      ],
+      "names": [
+        "Khuntia, Shri Subhasish"
+      ],
+      "how": "exact"
+    },
+    "Shri Sujeet Kumar": {
+      "mpsno": [
+        2447
+      ],
+      "names": [
+        "Kumar, Shri Sujeet"
+      ],
+      "how": "exact"
+    },
+    "Shri Tejveer Singh": {
+      "mpsno": [
+        2612
+      ],
+      "names": [
+        "Singh, Shri Tejveer"
+      ],
+      "how": "exact"
+    },
+    "Shri Tiruchi Siva": {
+      "mpsno": [
+        177
+      ],
+      "names": [
+        "Siva, Shri Tiruchi"
+      ],
+      "how": "exact"
+    },
+    "Shri Upendra Kushwaha": {
+      "mpsno": [
+        2168
+      ],
+      "names": [
+        "Kushwaha, Shri Upendra"
+      ],
+      "how": "exact"
+    },
+    "Shri Vaiko": {
+      "mpsno": [
+        728
+      ],
+      "names": [
+        "Vaiko, Shri"
+      ],
+      "how": "exact"
+    },
+    "Shri Vikramjit Singh Sahney": {
+      "mpsno": [
+        2546
+      ],
+      "names": [
+        "Sahney, Dr. Vikramjit Singh"
+      ],
+      "how": "exact"
+    },
+    "Shri Yerram Venkata Subba Reddy": {
+      "mpsno": [
+        2588
+      ],
+      "names": [
+        "Reddy, Shri Yerram Venkata Subba"
+      ],
+      "how": "exact"
+    },
+    "Shri. Jaggesh": {
+      "mpsno": [
+        2538
+      ],
+      "names": [
+        "Jaggesh, Shri"
+      ],
+      "how": "exact"
+    },
+    "Shri. R. Dharmar": {
+      "mpsno": [
+        2537
+      ],
+      "names": [
+        "Dharmar, Shri R."
+      ],
+      "how": "exact"
+    },
+    "ShriBrijLal": {
+      "mpsno": [
+        2488
+      ],
+      "names": [
+        "Lal, Shri Brij"
+      ],
+      "how": "exact"
+    },
+    "ShriDeepakPrakash": {
+      "mpsno": [
+        2472
+      ],
+      "names": [
+        "Prakash, Shri Deepak"
+      ],
+      "how": "exact"
+    },
+    "ShriLaharSinghSiroya": {
+      "mpsno": [
+        2539
+      ],
+      "names": [
+        "Siroya, Shri Lahar Singh"
+      ],
+      "how": "exact"
+    },
+    "ShriM.Shanmugam": {
+      "mpsno": [
+        2428
+      ],
+      "names": [
+        "Shanmugam, Shri M."
+      ],
+      "how": "exact"
+    },
+    "ShriMadanRathore": {
+      "mpsno": [
+        2625
+      ],
+      "names": [
+        "Rathore, Shri Madan"
+      ],
+      "how": "exact"
+    },
+    "ShriMithleshKumar": {
+      "mpsno": [
+        2555
+      ],
+      "names": [
+        "Kumar, Shri Mithlesh"
+      ],
+      "how": "exact"
+    },
+    "ShriNarayanaKoragappa": {
+      "mpsno": [
+        2494
+      ],
+      "names": [
+        "Koragappa, Shri Narayana"
+      ],
+      "how": "exact"
+    },
+    "ShriPradipKumarVarma": {
+      "mpsno": [
+        2627
+      ],
+      "names": [
+        "Varma, Shri Pradip Kumar"
+      ],
+      "how": "exact"
+    },
+    "ShriVaiko": {
+      "mpsno": [
+        728
+      ],
+      "names": [
+        "Vaiko, Shri"
+      ],
+      "how": "exact"
+    },
+    "ShriVivek K. Tankha": {
+      "mpsno": [
+        2333
+      ],
+      "names": [
+        "Tankha, Shri Vivek K."
+      ],
+      "how": "exact"
+    },
+    "Smt Sunetra Ajit Pawar": {
+      "mpsno": [
+        2629
+      ],
+      "names": [
+        "Pawar, Smt. Sunetra Ajit"
+      ],
+      "how": "exact"
+    },
+    "Smt. DHARMSHILA GUPTA": {
+      "mpsno": [
+        2589
+      ],
+      "names": [
+        "Gupta, Dr. Dharmshila"
+      ],
+      "how": "exact"
+    },
+    "Smt. Darshana Singh": {
+      "mpsno": [
+        2553
+      ],
+      "names": [
+        "Singh, Smt. Darshana"
+      ],
+      "how": "exact"
+    },
+    "Smt. Dharmshila Gupta": {
+      "mpsno": [
+        2589
+      ],
+      "names": [
+        "Gupta, Dr. Dharmshila"
+      ],
+      "how": "exact"
+    },
+    "Smt. Geeta alias Chandraprabha": {
+      "mpsno": [
+        2487
+      ],
+      "names": [
+        "Chandraprabha, Smt. Geeta Alias"
+      ],
+      "how": "exact"
+    },
+    "Smt. Jebi Mather Hisham": {
+      "mpsno": [
+        2513
+      ],
+      "names": [
+        "Mather Hisham, Smt. Jebi"
+      ],
+      "how": "exact"
+    },
+    "Smt. Kiran Choudhry": {
+      "mpsno": [
+        2635
+      ],
+      "names": [
+        "Choudhry, Smt. Kiran"
+      ],
+      "how": "exact"
+    },
+    "Smt. MAHUA MAJI": {
+      "mpsno": [
+        2565
+      ],
+      "names": [
+        "Maji, Smt. Mahua"
+      ],
+      "how": "exact"
+    },
+    "Smt. Mahua Maji": {
+      "mpsno": [
+        2565
+      ],
+      "names": [
+        "Maji, Smt. Mahua"
+      ],
+      "how": "exact"
+    },
+    "Smt. Mamata Mohanta": {
+      "mpsno": [
+        2445
+      ],
+      "names": [
+        "Mohanta, Smt. Mamata"
+      ],
+      "how": "exact"
+    },
+    "Smt. Mausam B Noor": {
+      "mpsno": [
+        2455
+      ],
+      "names": [
+        "Noor, Smt. Mausam B"
+      ],
+      "how": "exact"
+    },
+    "Smt. Maya Naroliya": {
+      "mpsno": [
+        2604
+      ],
+      "names": [
+        "Naroliya, Smt. Maya"
+      ],
+      "how": "exact"
+    },
+    "Smt. Phulo Devi Netam": {
+      "mpsno": [
+        2460
+      ],
+      "names": [
+        "Netam, Smt. Phulo Devi"
+      ],
+      "how": "exact"
+    },
+    "Smt. Priyanka Chaturvedi": {
+      "mpsno": [
+        2442
+      ],
+      "names": [
+        "Chaturvedi, Smt. Priyanka"
+      ],
+      "how": "exact"
+    },
+    "Smt. Rajani Ashokrao Patil": {
+      "mpsno": [
+        2236
+      ],
+      "names": [
+        "Patil, Smt. Rajani Ashokrao"
+      ],
+      "how": "exact"
+    },
+    "Smt. Ranjeet Ranjan": {
+      "mpsno": [
+        2531
+      ],
+      "names": [
+        "Ranjan, Smt. Ranjeet"
+      ],
+      "how": "exact"
+    },
+    "Smt. RanjeetRanjan": {
+      "mpsno": [
+        2531
+      ],
+      "names": [
+        "Ranjan, Smt. Ranjeet"
+      ],
+      "how": "exact"
+    },
+    "Smt. Rekha Sharma": {
+      "mpsno": [
+        2642
+      ],
+      "names": [
+        "Sharma, Smt. Rekha"
+      ],
+      "how": "exact"
+    },
+    "Smt. Renuka Chowdhury": {
+      "mpsno": [
+        503
+      ],
+      "names": [
+        "Chowdhury, Smt. Renuka"
+      ],
+      "how": "exact"
+    },
+    "Smt. S. Phangnon Konyak": {
+      "mpsno": [
+        2516
+      ],
+      "names": [
+        "Konyak, Smt. S. Phangnon"
+      ],
+      "how": "exact"
+    },
+    "Smt. Sagarika Ghose": {
+      "mpsno": [
+        2621
+      ],
+      "names": [
+        "Ghose, Smt. Sagarika"
+      ],
+      "how": "exact"
+    },
+    "Smt. Sangeeta Yadav": {
+      "mpsno": [
+        2559
+      ],
+      "names": [
+        "Yadav, Smt. Sangeeta"
+      ],
+      "how": "exact"
+    },
+    "Smt. Sulata Deo": {
+      "mpsno": [
+        2541
+      ],
+      "names": [
+        "Deo, Smt. Sulata"
+      ],
+      "how": "exact"
+    },
+    "Smt. Sunetra Ajit Pawar": {
+      "mpsno": [
+        2629
+      ],
+      "names": [
+        "Pawar, Smt. Sunetra Ajit"
+      ],
+      "how": "exact"
+    },
+    "Smt.RekhaSharma": {
+      "mpsno": [
+        2642
+      ],
+      "names": [
+        "Sharma, Smt. Rekha"
+      ],
+      "how": "exact"
+    },
+    "Smt: Sumitra Balmik": {
+      "mpsno": [
+        2533
+      ],
+      "names": [
+        "Balmik, Smt. Sumitra"
+      ],
+      "how": "exact"
+    },
+    "TIRUCHI SIVA": {
+      "mpsno": [
+        177
+      ],
+      "names": [
+        "Siva, Shri Tiruchi"
+      ],
+      "how": "exact"
+    },
+    "UPENDRA KUSHWAHA": {
+      "mpsno": [
+        2168
+      ],
+      "names": [
+        "Kushwaha, Shri Upendra"
+      ],
+      "how": "exact"
+    },
+    "V. Sivadasan": {
+      "mpsno": [
+        2499
+      ],
+      "names": [
+        "Sivadasan, Dr. V."
+      ],
+      "how": "exact"
+    },
+    "VAIKO": {
+      "mpsno": [
+        728
+      ],
+      "names": [
+        "Vaiko, Shri"
+      ],
+      "how": "exact"
+    },
+    "VIKRAMJIT SINGH SAHNEY": {
+      "mpsno": [
+        2546
+      ],
+      "names": [
+        "Sahney, Dr. Vikramjit Singh"
+      ],
+      "how": "exact"
+    },
+    "VIVEK K. TANKHA": {
+      "mpsno": [
+        2333
+      ],
+      "names": [
+        "Tankha, Shri Vivek K."
+      ],
+      "how": "exact"
+    },
+    "YERRAM VENKATA SUBBA REDDY": {
+      "mpsno": [
+        2588
+      ],
+      "names": [
+        "Reddy, Shri Yerram Venkata Subba"
+      ],
+      "how": "exact"
+    }
+  },
+  "unmatched": {
+    "(OIH)": "not a name: a mark printed under the first member",
+    "BALBIR SINGH": "index name only (RS-267-U1216, no printed member line); the session list has \"Singh, Shri Sant Balbir\" but no plain Balbir Singh, so not matched",
+    "\\": "not a name: a stray mark",
+    "a) The number of foreign companies registered during each of the last five years and current": "not a name: question text (RS-267-U199)",
+    "b) The number of such companies set up with Foreign Capital and those set up with": "not a name: question text (RS-267-U199)",
+    "c) Whether guidelines have been issued by the government in connection with registration": "not a name: question text (RS-267-U199)",
+    "d) Whether certain foreign companies/ entities are conducting online activities without": "not a name: question text (RS-267-U199)",
+    "domestically generated capital separately, company/sector wise": "not a name: question text (RS-267-U199)",
+    "of foreign company periodically and if so, details thereof": "not a name: question text (RS-267-U199)",
+    "state Will the Minister of Consumer Affairs, Food and Public Distribution be pleased to": "not a name: question text",
+    "year and revenue earned therefrom, sector and state UT wise.": "not a name: question text (RS-267-U199)"
+  }
+}

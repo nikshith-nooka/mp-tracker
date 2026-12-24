@@ -39,3 +39,11 @@ Each answer in it is the ministry's answer sheet ("GOVERNMENT OF INDIA / MINISTR
 - `split_failed` (168): no "ANSWER" line found, so the whole text is in `answer_text`. `members_from_index` (300): no "<number>. SHRI …:" line in the text, so `members` are the index's names, not names as printed. `answered_by` is null where no bracketed name was found.
 
 **Access.** Plain `curl` with its default User-Agent, at most one request a second, every response cached under `.cache/` (gitignored), stop on HTTP 403 or 429.
+
+## Member names (issue #12)
+
+**Official list.** The Rajya Sabha "List of Members" page, <https://sansad.in/rs/members> (tabs "Sitting Members" and "All Members"), loads its rows from `https://sansad.in/api_rs/member/sitting-members?…&mpFlag=1` (sitting, 244 on 2026-12-24) and `…&mpFlag=0` (former, 2,313). `data/parliament/members-official.json` keeps, as returned, `mpsno`, `name` ("Dharmar, Shri R."), party code, state, term and its dates for every sitting member and every former member whose last term overlaps session 267; no contact details. The API gives one term per member, the latest, so members re-elected in 2026 show their 2026 term (each such member we match has `termCount` > 1).
+
+**Alias table.** `data/parliament/member-aliases.json` maps each of the 641 spellings in `members` to member numbers: 566 `exact` (same letters once honorifics, dots and spaces are dropped), 10 `split` (several names on one printed line), and 54 reviewed by hand (`typo`, `variant`, `wrapped`), each with its reason; for typos the reason cites the index's name for the same question. 11 spellings stay unmatched and are listed: question text and stray marks picked up as names, and "BALBIR SINGH" (RS-267-U1216, index name only; the list has "Singh, Shri Sant Balbir" but no Balbir Singh). Records get `member_ids` (one list per `members` entry, `[]` if unmatched) and `members_unmatched`; `members` stays as printed. `python -m civic_ingest member-ids` re-applies the table without downloading.
+
+**Ministry.** `ministry` is the index's. In 379 records the answer sheet prints another ministry in both its `MINISTRY OF …` header and its `Will the Minister of …` line (132 of them railway questions indexed under Electronics and Information Technology); listed in the pull request for this issue, not changed.

@@ -70,16 +70,27 @@ export function buildCatalog(records: QuestionRecord[]): Catalog {
   if (new Set(ministries.map((m) => m.slug)).size !== ministries.length)
     throw new Error("two ministries share a slug");
 
-  // Member: the spelling printed most often names the page; all are kept.
+  // Member: grouped by the official member number from the reviewed alias
+  // table (`member_ids`, issue #12); a spelling it leaves unmatched falls back
+  // to its letters. The spelling printed most often names the page; all are kept.
+  const groups = (r: QuestionRecord, j: number): string[] => {
+    const ids = r.member_ids?.[j];
+    if (ids?.length) return ids.map((id) => `#${id}`);
+    const name = r.members[j]!;
+    return looksLikeName(name) ? [memberKey(name)] : [];
+  };
   const spellings = new Map<string, Map<string, number>>();
   const glued = new Map<string, string>();
   for (const r of sorted)
-    for (const name of r.members.filter(looksLikeName)) {
-      const key = memberKey(name);
-      const m = spellings.get(key) ?? new Map<string, number>();
-      m.set(name, (m.get(name) ?? 0) + 1);
-      spellings.set(key, m);
-    }
+    r.members.forEach((name, j) => {
+      const keys = groups(r, j);
+      for (const key of keys) {
+        const m = spellings.get(key) ?? new Map<string, number>();
+        // A line printing several names belongs to each of them but names none.
+        if (keys.length === 1) m.set(name, (m.get(name) ?? 0) + 1);
+        spellings.set(key, m);
+      }
+    });
   // Extraction sometimes glues the honorific on ("SHRIRAGHAV CHADHA"): join
   // such a key to the unglued one when that member exists.
   for (const key of [...spellings.keys()]) {
@@ -97,6 +108,8 @@ export function buildCatalog(records: QuestionRecord[]): Catalog {
       const variants = [...spellings.get(key)!].sort(
         (a, b) => b[1] - a[1] || a[0].localeCompare(b[0]),
       );
+      if (!variants.length)
+        throw new Error(`member ${key}: no spelling of its own`);
       const name = variants[0]![0];
       return {
         key,
@@ -119,9 +132,9 @@ export function buildCatalog(records: QuestionRecord[]): Catalog {
     ministryNames.indexOf(r.ministry),
     [
       ...new Set(
-        r.members
-          .filter(looksLikeName)
-          .map((n) => memberIndex.get(memberKey(n))!),
+        r.members.flatMap((_, j) =>
+          groups(r, j).map((key) => memberIndex.get(key)!),
+        ),
       ),
     ],
     r.subject,

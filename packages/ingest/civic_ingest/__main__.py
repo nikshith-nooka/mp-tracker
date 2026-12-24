@@ -1,6 +1,9 @@
 """python -m civic_ingest rajya-sabha [--session N] [--cache DIR] [--out DIR]
+python -m civic_ingest member-ids [--out DIR]
 
 Run from the repo root. Downloads go to --cache (gitignored); output to --out.
+member-ids re-applies data/parliament/member-aliases.json to the records in
+--out without downloading anything; every other field is kept as it is.
 """
 
 import argparse
@@ -9,6 +12,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from .members import load_aliases, member_ids
 from .rajya_sabha import ingest
 
 MAX_BYTES = 20_000_000  # above this, one file per sitting date
@@ -39,13 +43,51 @@ def write(data: dict, out: Path) -> None:
     (out / "questions.json").write_text(dumps({"meta": data["meta"], "shards": shards}), encoding="utf-8")
 
 
+def read(out: Path) -> dict:
+    index = json.loads((out / "questions.json").read_text(encoding="utf-8"))
+    if "records" in index:
+        return index
+    recs = [r for s in index["shards"] for r in json.loads((out / s["path"]).read_text(encoding="utf-8"))["records"]]
+    return {"meta": index["meta"], "records": recs}
+
+
+def apply_member_ids(data: dict) -> dict:
+    """member_ids (and members_unmatched) set from the alias table, placed
+    after `members`; nothing else changes."""
+    aliases = load_aliases()
+    records = []
+    for r in data["records"]:
+        r = {k: v for k, v in r.items() if k not in ("member_ids", "members_unmatched")}
+        ids = member_ids(r["members"], aliases)
+        out = {}
+        for k, v in r.items():
+            out[k] = v
+            if k == "members":
+                out["member_ids"] = ids
+        if [] in ids:
+            keys = list(out)
+            at = keys.index("split_failed") if "split_failed" in out else next(
+                (keys.index(k) for k in ("has_unextracted_table", "has_unextracted_page", "has_ocr_text", "has_unreliable_text") if k in out),
+                len(keys),
+            )
+            out = dict([*list(out.items())[:at], ("members_unmatched", True), *list(out.items())[at:]])
+        records.append(out)
+    return {"meta": data["meta"], "records": records}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(prog="civic_ingest")
-    ap.add_argument("dataset", choices=["rajya-sabha"])
+    ap.add_argument("dataset", choices=["rajya-sabha", "member-ids"])
     ap.add_argument("--session", type=int, default=267)
     ap.add_argument("--cache", default=".cache/rs")
     ap.add_argument("--out", default="data/parliament")
     a = ap.parse_args()
+    if a.dataset == "member-ids":
+        data = apply_member_ids(read(Path(a.out)))
+        write(data, Path(a.out))
+        n = sum("members_unmatched" in r for r in data["records"])
+        print(f"{a.out}: member_ids on {len(data['records'])} records; {n} with an unmatched spelling")
+        return
     data = ingest(a.session, Path(a.cache), datetime.date.today().isoformat())
     write(data, Path(a.out))
     m = data["meta"]
