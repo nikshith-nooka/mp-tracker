@@ -2,11 +2,11 @@
   "about": "Reviewed map from each spelling in the records' `members` (as printed, or as the index gives it) to Rajya Sabha member numbers (mpsno) in members-official.json. how: exact = same letters once honorifics, dots and spaces are dropped (an honorific glued on, as in \"SHRIVAIKO\", counts); split = several exact names printed on one line; typo/variant/wrapped = reviewed by hand, reason in why. Spellings not matched stay as printed and are listed in unmatched.",
   "source": "members-official.json (https://sansad.in/rs/members, fetched 2026-12-24)",
   "counts": {
-    "spellings": 641,
-    "matched": 630,
+    "spellings": 645,
+    "matched": 634,
     "unmatched": 11,
     "members": 171,
-    "how_exact": 566,
+    "how_exact": 570,
     "how_split": 10,
     "how_typo": 20,
     "how_variant": 30,
@@ -3104,6 +3104,15 @@
       ],
       "how": "exact"
     },
+    "SHRI R.GIRIRAJAN": {
+      "mpsno": [
+        2535
+      ],
+      "names": [
+        "Girirajan, Shri R."
+      ],
+      "how": "exact"
+    },
     "SHRI RAGHAV CHADHA": {
       "mpsno": [
         2522
@@ -4501,6 +4510,15 @@
       ],
       "how": "exact"
     },
+    "Shri Chandrakant Damodar Handore": {
+      "mpsno": [
+        2609
+      ],
+      "names": [
+        "Handore, Shri Chandrakant Damodar"
+      ],
+      "how": "exact"
+    },
     "Shri Chandrakant Handore": {
       "mpsno": [
         2609
@@ -5100,6 +5118,15 @@
       ],
       "how": "exact"
     },
+    "Shri Ryaga Krishnaiah.": {
+      "mpsno": [
+        2528
+      ],
+      "names": [
+        "Krishnaiah, Shri Ryaga"
+      ],
+      "how": "exact"
+    },
     "Shri S Niranjan Reddy": {
       "mpsno": [
         2526
@@ -5359,6 +5386,15 @@
       ],
       "names": [
         "Reddy, Shri Yerram Venkata Subba"
+      ],
+      "how": "exact"
+    },
+    "Shri. G.C. Chandrashekhar": {
+      "mpsno": [
+        2384
+      ],
+      "names": [
+        "Chandrashekhar, Shri G.C."
       ],
       "how": "exact"
     },
