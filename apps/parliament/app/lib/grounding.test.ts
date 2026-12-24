@@ -41,6 +41,11 @@ describe("checkGrounding passes what the source says", () => {
   test("an ordinary word starting a sentence needs no source", () => {
     ok("Irrigation is a state subject. Funding comes from the states.");
   });
+  test("a letter after digits is part of the token, not a name", () => {
+    expect(
+      checkGrounding("Answered: 2D and 3D seismic data.", "2D and 3D data"),
+    ).toEqual({ ok: true });
+  });
 });
 
 describe("checkGrounding fails what the source does not say", () => {

@@ -93,7 +93,9 @@ export function checkGrounding(summary: string, source: string): Grounding {
   const srcWords = words(src);
   for (const m of srcMonths) srcWords.add(m);
   for (const sentence of sum.split(/(?<=[.!?:;\n])\s+/)) {
-    const toks = sentence.match(/[\p{L}][\p{L}\p{N}'’-]*/gu) ?? [];
+    // A token starts a word: the D of "2D" is part of "2D", not a name.
+    const toks =
+      sentence.match(/(?<![\p{L}\p{N}])[\p{L}][\p{L}\p{N}'’-]*/gu) ?? [];
     toks.forEach((t, i) => {
       if (!/^\p{Lu}/u.test(t)) return;
       const acronym = /^\p{Lu}{2,}$/u.test(t);
