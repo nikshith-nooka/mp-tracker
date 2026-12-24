@@ -11,6 +11,7 @@ const data = join(
   "../../../data/parliament",
 );
 export const SUMMARIES = join(data, "summaries.json");
+export const REJECTIONS = join(data, "summary-rejections.json");
 
 /** All records, each shard checked against the sha256 and count in questions.json. */
 export function readRecords(): QuestionRecord[] {
@@ -90,10 +91,28 @@ export function judge(text: string, r: QuestionRecord): string | undefined {
   return g.ok ? undefined : `ungrounded: ${g.missing.join(", ")}`;
 }
 
-/** The passing summary for a record, or undefined: flagged, dropped, or generated from other text. */
-export function summaryFor(store: Summaries, r: QuestionRecord) {
+/** A person read the summary against the source and found it wrong. */
+export type Rejection = {
+  id: string;
+  source_sha256: string;
+  reason: string;
+  reviewed: string;
+};
+
+/** Rejected for this exact source text; a changed record may be summarised again. */
+export const isRejected = (rejections: Rejection[], r: QuestionRecord) =>
+  rejections.some((x) => x.id === r.id && x.source_sha256 === sourceHash(r));
+
+/** The passing summary for a record, or undefined: flagged, dropped, rejected by review, or generated from other text. */
+export function summaryFor(
+  store: Summaries,
+  rejections: Rejection[],
+  r: QuestionRecord,
+) {
   const s = store.summaries[r.id];
   if (!s?.en || !eligible(r) || s.source_sha256 !== sourceHash(r))
     return undefined;
+  // Checked again here, so a hand-edited store cannot put an ungrounded summary on a page.
+  if (judge(s.en, r) || isRejected(rejections, r)) return undefined;
   return { en: s.en };
 }

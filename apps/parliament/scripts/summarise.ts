@@ -18,10 +18,13 @@ import { getPlatformProxy } from "wrangler";
 import type { QuestionRecord } from "../app/lib/record.ts";
 import {
   eligible,
+  isRejected,
   judge,
   readRecords,
   sourceHash,
+  REJECTIONS,
   SUMMARIES,
+  type Rejection,
   type Summaries,
 } from "./summaries.ts";
 
@@ -91,6 +94,7 @@ const targets = opts.sample
   : all;
 const budget = Number(opts.budget);
 const store: Summaries = JSON.parse(readFileSync(SUMMARIES, "utf8"));
+const rejections: Rejection[] = JSON.parse(readFileSync(REJECTIONS, "utf8"));
 
 const { env, dispose } = await getPlatformProxy<{ AI: Ai }>({
   configPath: join(
@@ -102,6 +106,8 @@ let spent = 0;
 let done = 0;
 try {
   for (const r of targets) {
+    // Rejected by a reviewer for this source text: never spend neurons on it again.
+    if (isRejected(rejections, r)) continue;
     const hash = sourceHash(r);
     const have = store.summaries[r.id];
     if (

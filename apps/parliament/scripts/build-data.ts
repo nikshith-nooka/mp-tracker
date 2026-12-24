@@ -11,8 +11,10 @@ import { fileURLToPath } from "node:url";
 import { buildCatalog } from "../app/lib/catalog.ts";
 import {
   readRecords,
+  REJECTIONS,
   SUMMARIES,
   summaryFor,
+  type Rejection,
   type Summaries,
 } from "./summaries.ts";
 
@@ -21,8 +23,9 @@ const app = join(dirname(fileURLToPath(import.meta.url)), "..");
 // AI summaries (issue #4) are kept apart from the ingested data, which stays
 // byte for byte; only a summary that passed its checks reaches a record.
 const store = JSON.parse(readFileSync(SUMMARIES, "utf8")) as Summaries;
+const rejections = JSON.parse(readFileSync(REJECTIONS, "utf8")) as Rejection[];
 const records = readRecords().map((r) => {
-  const summary = summaryFor(store, r);
+  const summary = summaryFor(store, rejections, r);
   return summary ? { ...r, summary } : r;
 });
 
