@@ -5,6 +5,7 @@
  * ones in each record's `summary` slot. Never runs at request time.
  *
  *   npm run summarise -w @mp-tracker/parliament -- --sample 40
+ *   npm run summarise -w @mp-tracker/parliament -- --ids RS-267-U786,RS-267-U3716
  *   npm run summarise -w @mp-tracker/parliament -- --budget 4000   (one day's share)
  *
  * Resumable: an entry is reused while its source hash, model and prompt
@@ -15,12 +16,16 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { getPlatformProxy } from "wrangler";
-import type { QuestionRecord } from "../app/lib/record.ts";
 import {
+  compose,
   eligible,
   isRejected,
   judge,
+  messagesFor,
+  PROMPT_VERSION,
+  questionParts,
   readRecords,
+  sample,
   sourceHash,
   REJECTIONS,
   SUMMARIES,
@@ -28,70 +33,30 @@ import {
   type Summaries,
 } from "./summaries.ts";
 
-const MODEL = "@cf/meta/llama-3.1-8b-instruct-fp8-fast";
-// developers.cloudflare.com/workers-ai/platform/pricing (read 2026-12-24).
-const NEURONS_PER_M = { input: 4119, output: 34868 };
-const PROMPT_VERSION = "en-v3";
-const PROMPT = `You summarise one question asked in India's Rajya Sabha and the government's written answer, for a general reader.
-Reply with exactly three lines, no blank lines, each starting with its label, and nothing else:
-Asked: <one short sentence, at most 30 words, in your own plain words: what the member wanted to know>
-Answered: <one or two short sentences, at most 50 words in all, in plain words: the main facts the government gave>
-Not answered: <one short sentence: which parts of the question the answer does not address, or "Nothing obvious.">
-Do not copy the question or the answer word for word, and do not start with "Will the Minister".
-Rules: use only facts in the text. Copy every number, amount, date and name exactly as written in the text. Do not add names, numbers, dates, places or schemes that are not in the text. Do not give opinions.`;
+// Gemma 4 26B-A4B (a mixture of experts, 4B active): far better than Llama 3.1
+// 8B at telling which parts went unanswered, at about 13 neurons a record
+// (issue #4, PR evidence). Thinking is off: it spends output tokens, and so
+// neurons, without showing in the reply.
+const MODEL = "@cf/google/gemma-4-26b-a4b-it";
+// developers.cloudflare.com/workers-ai/platform/pricing (read 2026-12-24);
+// used only when the response does not report its own neurons.
+const NEURONS_PER_M = { input: 9091, output: 27273 };
 
 const { values: opts } = parseArgs({
   options: {
     sample: { type: "string" },
+    ids: { type: "string" },
     seed: { type: "string", default: "267" },
     budget: { type: "string", default: "2500" },
   },
 });
 
-/** mulberry32: a fixed seed gives the same sample on every machine. */
-function rng(seed: number) {
-  return () => {
-    seed = (seed + 0x6d2b79f5) | 0;
-    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
-/** n records spread over dates and ministries: at most ceil(n/dates) per date, new ministries first. */
-function sample(records: QuestionRecord[], n: number, seed: number) {
-  const rand = rng(seed);
-  const pool = [...records].sort((a, b) => a.id.localeCompare(b.id));
-  for (let i = pool.length - 1; i > 0; i--) {
-    const j = Math.floor(rand() * (i + 1));
-    [pool[i], pool[j]] = [pool[j]!, pool[i]!];
-  }
-  const perDate = Math.ceil(n / new Set(pool.map((r) => r.date)).size);
-  const picked: QuestionRecord[] = [];
-  const dates = new Map<string, number>();
-  const ministries = new Set<string>();
-  for (const fresh of [true, false])
-    for (const r of pool) {
-      if (picked.length === n) break;
-      if (picked.includes(r) || (dates.get(r.date) ?? 0) >= perDate) continue;
-      if (fresh && ministries.has(r.ministry)) continue;
-      picked.push(r);
-      dates.set(r.date, (dates.get(r.date) ?? 0) + 1);
-      ministries.add(r.ministry);
-    }
-  return picked;
-}
-
-const squash = (s: string) =>
-  s
-    .replace(/[ \t]+/g, " ")
-    .replace(/\n\s*\n+/g, "\n")
-    .trim();
-
 const all = readRecords().filter(eligible);
-const targets = opts.sample
-  ? sample(all, Number(opts.sample), Number(opts.seed))
-  : all;
+const targets = opts.ids
+  ? all.filter((r) => opts.ids!.split(",").includes(r.id))
+  : opts.sample
+    ? sample(all, Number(opts.sample), Number(opts.seed))
+    : all;
 const budget = Number(opts.budget);
 const store: Summaries = JSON.parse(readFileSync(SUMMARIES, "utf8"));
 const rejections: Rejection[] = JSON.parse(readFileSync(REJECTIONS, "utf8"));
@@ -131,28 +96,31 @@ try {
       console.log(`budget of ${budget} neurons reached; run again to carry on`);
       break;
     }
-    const text = `Subject: ${r.subject}\nMinistry: ${r.ministry}\n\nQUESTION:\n${squash(r.question_text)}\n\nANSWER:\n${squash(r.answer_text)}`;
-    const out = (await env.AI.run(MODEL, {
-      messages: [
-        { role: "system", content: PROMPT },
-        {
-          role: "user",
-          content: `${text}\n\nNow reply with the three lines, starting with "Asked:".`,
-        },
-      ],
-      max_tokens: 300,
-      temperature: 0,
-    })) as {
-      response?: string;
-      usage?: { prompt_tokens: number; completion_tokens: number };
+    const out = (await env.AI.run(
+      MODEL as keyof AiModels,
+      {
+        messages: messagesFor(r),
+        max_tokens: 400,
+        temperature: 0,
+        chat_template_kwargs: { enable_thinking: false },
+      } as never,
+    )) as {
+      choices?: { message?: { content?: string } }[];
+      usage?: {
+        prompt_tokens: number;
+        completion_tokens: number;
+        neurons?: number;
+      };
     };
     const usage = out.usage ?? { prompt_tokens: 0, completion_tokens: 0 };
     const neurons =
+      usage.neurons ??
       (usage.prompt_tokens * NEURONS_PER_M.input +
         usage.completion_tokens * NEURONS_PER_M.output) /
-      1e6;
+        1e6;
     spent += neurons;
-    const en = (out.response ?? "").trim().replace(/\n\s*\n/g, "\n");
+    const reply = (out.choices?.[0]?.message?.content ?? "").trim();
+    const en = compose(reply, questionParts(r.question_text)) ?? reply;
     const reason = judge(en, r);
     store.summaries[r.id] = {
       model: MODEL,
