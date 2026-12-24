@@ -11,7 +11,7 @@ Part of [Civic Stack](https://github.com/nikshith-nooka/civic-stack). **Not an o
 
 - `packages/ingest`: Python that turns official PDFs into versioned JSON under `data/`. It started as a copy of [civic-stack](https://github.com/nikshith-nooka/civic-stack)'s `packages/ingest` (via medprice) and may drift from it; changes are not synced back.
 - `data/parliament/questions.json` (+ `questions/<date>.json`): Rajya Sabha questions and answers of session 267, verbatim, one credit line each, with flags where the extracted text cannot be trusted. Where they come from and on what terms: [docs/SOURCES.md](docs/SOURCES.md). Rebuild from the repo root with `python -m civic_ingest rajya-sabha --session 267` (needs `curl`; downloads about 2 GB of PDFs into the gitignored `.cache/`, one request a second).
-- `apps/*`: none yet.
+- `apps/parliament`: the site, a React Router v7 app on Cloudflare Workers (not deployed). Docs: [architecture](docs/ARCHITECTURE.md), [security](docs/SECURITY.md), [QA](docs/QA_STRATEGY.md), [tech stack](docs/TECH_STACK.md), [roadmap](docs/IMPLEMENTATION_ROADMAP.md), [data sources](docs/DATA_SOURCES.md).
 
 ```sh
 npm ci && npm run lint && npx prettier --check .

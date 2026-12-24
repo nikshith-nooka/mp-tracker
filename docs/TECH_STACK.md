@@ -1,6 +1,6 @@
 # Tech stack
 
-Versions are the ranges in `package.json`, `apps/parliament/package.json` and `packages/ingest/pyproject.toml` on `main` at 6442f67. "Installed" is from `npm ls --depth=0` after `npm ci`.
+Versions are the ranges in `package.json`, `apps/parliament/package.json` and `packages/ingest/pyproject.toml` on `main` at fd8406b. "Installed" is from `npm ls --depth=0` after `npm ci`.
 
 ## Web app (`apps/parliament`)
 

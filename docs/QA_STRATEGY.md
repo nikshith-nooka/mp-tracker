@@ -1,13 +1,13 @@
 # QA strategy
 
-What is tested, how to run it, and what is not tested. Counts below are from runs on `main` at 6442f67 on 2026-12-24.
+What is tested, how to run it, and what is not tested. Counts below are from runs on `main` at fd8406b on 2026-12-24.
 
 ## Summary
 
 | Suite | Where | Count | Command | In CI |
 | --- | --- | --- | --- | --- |
 | Unit (vitest) | `apps/parliament/app/lib/*.test.ts` | 40 tests in 4 files | `npm test -w @mp-tracker/parliament` | `node` job (via turbo) |
-| Ingest (pytest) | `packages/ingest/tests/` | 27 tests | `cd packages/ingest && pip install -e ".[test]" && pytest` (Python 3.11+) | `python` job |
+| Ingest (pytest) | `packages/ingest/tests/` | 34 tests | `cd packages/ingest && pip install -e ".[test]" && pytest` (Python 3.11+) | `python` job |
 | E2E dev (Playwright + axe) | `e2e/parliament.spec.ts` | 12 tests | `npm run e2e` | `e2e` job |
 | E2E prod headers (Playwright) | `e2e/prod-headers.spec.ts` | 12 tests | `npm run e2e:prod` | `e2e-prod` job |
 | Format, lint, types, build | whole repo | n/a | `npx prettier --check .`, `npm run lint`, `npx turbo run typecheck lint test build` | `node` job |
@@ -28,6 +28,7 @@ CI is `.github/workflows/ci.yml`. It runs on every pull request and on pushes to
 - `test_rajya_sabha.py`: cover parsing (Vol. and No., the one recorded correction), page-number stripping, member and minister splitting, `respace()`, the glued-word detector, the credit format, and `check()` failing on duplicate ids, wrong count or bad credit.
 - Six golden records (`tests/fixtures/rs267/`, ids S14, S151, S361, U237, U344, U4000) are rebuilt from saved page text and must equal the committed record in `data/parliament` exactly, including flags.
 - Checks over all committed data: record count equals the index's `rowsCount`; every credit matches its fields; no record shown as verbatim has glued words; `has_unreliable_text` always comes with `unreliable_reasons`.
+- Ministry (#16): `test_ministry_from_sheet` (parametrised) checks the header and "Will the Minister" rule, and `test_committed_ministry_is_the_sheet_rule_applied_to_the_index_value` checks every committed record against it.
 - `test_members.py`: every alias maps to a member in `members-official.json` who sat in session 267, and committed `member_ids` match the alias table.
 - `test_checks.py`, `test_row_count.py`: row-count and PDF-hash helpers.
 
@@ -54,7 +55,7 @@ This is a local workerd run, not a deployed Worker.
 - `scripts/summarise.ts` (the Workers AI call, sampling, budget) has no automated test. Its output is checked by `judge()` and by hand review.
 - The grounding check cannot tell a wrong meaning built from the right words. Hand review caught 12 of 40 such summaries; there is no automated test for that.
 - "Verified" text is text with no flags raised. It has not been compared line by line with the PDFs beyond the six golden records and the measurements in [TEXT_FIDELITY.md](TEXT_FIDELITY.md).
-- Issue #16 (ministry from the index rather than the answer sheet) has no test yet.
+- Issue #20 (open): no test catches a record whose stored text is another question's answer sheet. On 2025-04-01 such records are shown as verbatim unless another flag already withholds them.
 - No Python linter or type checker in CI. No dev-dependency audit.
 - No performance or CPU-time test for the Workers free plan's 10 ms limit (see [TECH_STACK.md](TECH_STACK.md)).
 - Axe finds a subset of accessibility issues. No screen-reader or manual keyboard pass is recorded.

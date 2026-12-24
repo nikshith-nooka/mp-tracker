@@ -1,6 +1,6 @@
 # Architecture
 
-How MP Tracker gets from the Rajya Sabha's PDFs to a page. Written against `main` at 6442f67. Nothing is deployed.
+How MP Tracker gets from the Rajya Sabha's PDFs to a page. Written against `main` at fd8406b. Nothing is deployed.
 
 ## Overview
 
@@ -27,6 +27,8 @@ Cloudflare Worker (workers/app.ts) + static assets
 - `check()` fails the run unless the record count equals the index's own `rowsCount`, ids are unique, and every credit line matches its source fields.
 - Output is written by `write()` in `__main__.py`. Above 20,000,000 bytes (`MAX_BYTES`) it splits into one file per date and records each shard's `record_count` and `sha256` in `questions.json`.
 
+Ministry (#16, PR #18): each record keeps the Debates index's value as `ministry_index`. `ministry` is the one printed on the answer sheet where its `MINISTRY OF` header and "Will the Minister of" line, both belonging to the record's own question, name the same ministry; otherwise the index value (`ministry_from_sheet()` in `rajya_sabha.py`, re-applied by `python -m civic_ingest ministry`). A `node -e` count over the shards finds 338 records where `ministry` differs from `ministry_index`. PR #18 left 42 records on 2025-04-01 on the index value because their stored text is another question's answer sheet (issue #20).
+
 Current data, from `node -e` over `data/parliament/questions.json` and its shards: 4,371 records in 25 shards, and `meta.index_rows_count` is 4,371.
 
 ## 2. Build step (`apps/parliament/scripts/build-data.ts`)
@@ -35,7 +37,7 @@ Current data, from `node -e` over `data/parliament/questions.json` and its shard
 - It writes two things, both gitignored:
   - `app/generated/catalog.json`: metadata for every question plus an inverted word index (`app/lib/catalog.ts`). Question and answer text are not in it.
   - `public/records/<id>.json`: one full record per question, values as the data holds them, plus a `summary` field when one passed (section 4). An id that is not `[A-Za-z0-9-]+` throws.
-- `npm run data -w @mp-tracker/parliament` printed on this commit: `4371 records, 172 members, 55 ministries, 16168 words indexed, 28 AI summaries`.
+- `npm run data -w @mp-tracker/parliament` printed on this commit: `parliament data: 4371 records, 172 members, 55 ministries, 16168 words indexed, 26 AI summaries`.
 
 ## 3. The Worker (`apps/parliament`)
 
@@ -71,7 +73,7 @@ Built: a 40-record English sample. Not built: the full run, Hindi and Telugu.
 4. A person read the sample against the source. Wrong summaries go in `data/parliament/summary-rejections.json` with the same hash, a reason and a date. A rejection applies only to that exact source text.
 5. `summaryFor()` runs at build time and re-checks all of the above (eligibility, hash, `judge()`, rejections), so a hand-edited `summaries.json` cannot put an ungrounded summary on a page.
 
-On this commit `summaries.json` has 40 entries, all 40 passed `judge()`, 12 are in `summary-rejections.json`, and the build shows 28. That means 12 of 40 summaries that passed the automated checks were still wrong on review.
+`summaries.json` has 40 entries; all 40 passed `judge()` when generated, and a person rejected 12 of them, so 12 of 40 summaries that passed the automated checks were wrong on review. After the ministry fix the build shows 26: the hash includes `ministry`, so RS-267-U3716 and RS-267-U786 no longer match their source and drop out. (Three rejected records, U2509, U1617 and U42, also changed hash; they were not shown before either.) Whether to regenerate or re-key these is open.
 
 On the page, the summary sits in its own section headed "AI summary, may contain errors, read the official text", after the credit line and before the verbatim text. It does not replace the text.
 

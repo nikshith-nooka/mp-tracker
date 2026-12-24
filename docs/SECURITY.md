@@ -1,6 +1,6 @@
 # Security
 
-What protects MP Tracker as the code stands on `main` at 6442f67. Nothing is deployed, so none of this has been checked on a live host.
+What protects MP Tracker as the code stands on `main` at fd8406b. Nothing is deployed, so none of this has been checked on a live host.
 
 ## What the site holds
 
@@ -54,8 +54,9 @@ The main risks are to accuracy and attribution, not to user data.
 
 | Threat | What happens | What the code does now | Gap |
 | --- | --- | --- | --- |
+| Another question's text shown as verbatim (top open risk) | A record shows a different question's answer sheet as its official text. | Nothing specific yet. | Issue #20, open: on 2025-04-01 some records hold another question's answer sheet as their `question_text` and `answer_text`, and the app shows it as verbatim unless another flag already withholds the text. Being fixed separately. |
 | Tampered data | A changed shard puts words in a member's or minister's mouth. | `readRecords()` checks each shard's SHA-256 and count against `questions.json` and stops the build. Each record keeps `source.pdf_sha256` and links to the official PDF. | Someone who can commit can change a shard and its hash together. Review of PRs that touch `data/` is the control. There is no signed or independent hash. |
-| Misattribution | A question shown under the wrong member, ministry or date. | `members` is shown as printed; The data marks weaker cases with `members_from_index` and `members_unmatched` (the page does not show these flags). Member pages group by `member_ids` from a reviewed alias table (#15). The ingest `check()` ties every credit to its page range. | Issue #16: 383 records carry the index's ministry rather than the one printed on the answer sheet. Not fixed on `main`. |
+| Misattribution | A question shown under the wrong member, ministry or date. | `members` is shown as printed; the data marks weaker cases with `members_from_index` and `members_unmatched` (the page does not show these flags). Member pages group by `member_ids` from a reviewed alias table (#15). The ingest `check()` ties every credit to its page range. | #16 is fixed (PR #18): 338 records now take the ministry printed on the answer sheet, with the index value kept as `ministry_index`. 42 records on 2025-04-01 were held back on the index value because of #20. Name matching is still by alias table, not by a source member id. |
 | Garbled text shown as verbatim | Extraction errors presented as the official wording. | `textStatus()` withholds text flagged unreliable or OCR and puts table or empty-page text behind an "unverified" label. `glued_words` flags run-together words. Detail: [TEXT_FIDELITY.md](TEXT_FIDELITY.md). | The detectors are heuristics. Text marked `verified` has not been read against the PDF line by line. |
 | AI summary errors | A summary states something the answer does not say. | Summaries are labelled, shown beside the official text, and only for records with no text flags. The grounding check, source hash and hand-review rejection list are re-applied at build time. | On the 40-record sample, 12 summaries that passed the grounding check were wrong. The check cannot catch wrong meaning made from the right words. The full run waits on a review plan (#4). |
 | Clickjacking, script injection | Page framed or script injected. | `frame-ancestors 'none'`, nonce-only `script-src`, `object-src 'none'`, `base-uri 'none'`. | None known. |
