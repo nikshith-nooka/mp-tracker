@@ -1,0 +1,57 @@
+name: Lighthouse
+
+# Mobile Lighthouse, three runs per page, on the production build served as in
+# playwright.prod.config.ts (vite preview runs the built Worker in workerd).
+# Thresholds are in lighthouserc.json. Reports are kept as a workflow artifact
+# only; nothing goes to public storage or an LHCI server.
+# /search is noindex on purpose, which fails Lighthouse's is-crawlable audit and
+# caps its SEO score at 0.6; lighthouserc.json asserts 0.6 there, so any other
+# SEO failure on that page still fails the job.
+
+on:
+  pull_request:
+    paths:
+      - apps/parliament/**
+      - data/parliament/**
+      - lighthouserc.json
+      - .github/workflows/lighthouse.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lighthouse-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build -w @mp-tracker/parliament
+      - name: Serve the build
+        run: |
+          npm exec -w @mp-tracker/parliament -- vite preview --port 4181 --strictPort > preview.log 2>&1 &
+          for _ in $(seq 60); do curl -sf -o /dev/null http://localhost:4181/ && break; sleep 1; done
+          curl -sf -o /dev/null http://localhost:4181/ || { cat preview.log; exit 1; }
+      - run: npx --yes @lhci/cli@0.18.0 collect
+      - run: npx --yes @lhci/cli@0.18.0 assert
+      - if: always()
+        run: |
+          npx --yes @lhci/cli@0.18.0 upload
+          {
+            echo "| Page | Performance | Accessibility | Best practices | SEO |"
+            echo "|---|---|---|---|---|"
+            jq -r '.[] | select(.isRepresentativeRun) | "| \(.url) | \(.summary.performance) | \(.summary.accessibility) | \(.summary["best-practices"]) | \(.summary.seo) |"' lighthouse-report/manifest.json
+          } >> "$GITHUB_STEP_SUMMARY"
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: lighthouse-report
+          path: lighthouse-report/
+          retention-days: 14

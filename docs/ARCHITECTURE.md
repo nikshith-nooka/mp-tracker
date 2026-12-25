@@ -9,7 +9,7 @@ Rajya Sabha index API + Part-I PDFs
         │  packages/ingest  (python -m civic_ingest rajya-sabha --session 267)
         ▼
 data/parliament/questions.json  +  questions/<date>.json  (25 shards)
-data/parliament/summaries.json, summary-rejections.json, member-aliases.json
+data/parliament/summaries.json, summary-reviews.json, member-aliases.json
         │  apps/parliament/scripts/build-data.ts  (npm run data, runs before build and dev)
         ▼
 app/generated/catalog.json   public/records/<id>.json
@@ -65,15 +65,15 @@ Member names: since #15 each `members` entry also has `member_ids` from `data/pa
 
 ## 5. AI summaries
 
-Built: a 40-record English sample. Not built: the full run, Hindi and Telugu.
+Built: an English sample, shown only where a person approved it. Not built: the full run, Hindi and Telugu.
 
-1. `scripts/summarise.ts` (run by hand, never at request time) picks records that pass `eligible()` (no text flags), sends subject, ministry, question and answer to Workers AI model `@cf/meta/llama-3.1-8b-instruct-fp8-fast` at temperature 0, and stores the result in `data/parliament/summaries.json`. It uses wrangler's login through `getPlatformProxy` and `scripts/summarise.wrangler.jsonc`; no token is read or written by the script.
+1. `scripts/summarise.ts` (run by hand, never at request time) picks records that pass `eligible()` (no text flags), sends subject, ministry, question parts and answer to Workers AI model `@cf/google/gemma-4-26b-a4b-it` at temperature 0, and stores the result in `data/parliament/summaries.json`. It uses wrangler's login through `getPlatformProxy` and `scripts/summarise.wrangler.jsonc`; no token is read or written by the script. It reads `summary-reviews.json` only to skip rejected records and never writes it, so it cannot approve its own output (a unit test checks the script does not write that file).
 2. `judge()` in `scripts/summaries.ts` drops a summary unless it is exactly three lines (`Asked:`, `Answered:`, `Not answered:`), at most 130 words, and passes `checkGrounding()` (`app/lib/grounding.ts`): every number, date, amount-with-unit and capitalised word or acronym must appear in the source text. It is a word-level heuristic, not entity recognition.
 3. Each entry stores `source_sha256`, a hash of exactly the text the model read (`sourceHash()`). If the record changes, the summary no longer matches and is not shown.
-4. A person read the sample against the source. Wrong summaries go in `data/parliament/summary-rejections.json` with the same hash, a reason and a date. A rejection applies only to that exact source text.
-5. `summaryFor()` runs at build time and re-checks all of the above (eligibility, hash, `judge()`, rejections), so a hand-edited `summaries.json` cannot put an ungrounded summary on a page.
+4. **Hand review is an allowlist.** A person reads the summary against the source and records a verdict with `npm run review -w @mp-tracker/parliament -- <id> ok|rejected --rubric <name> [--reason <text>]` (`scripts/review.ts`). It appends `{id, source_sha256, verdict, reason?, rubric, reviewed_on}` to `data/parliament/summary-reviews.json`, keyed to the record's current source hash. Entries are never edited or removed; the latest verdict for an id and hash wins (`verdictFor()`). `ok` is refused unless a passing summary of the current source text is stored.
+5. `summaryFor()` runs at build time and re-checks all of the above: eligibility, hash, `judge()`, and an `ok` review whose `source_sha256` matches. An unreviewed summary, a rejected one, or one approved for older source text is not shown, and a hand-edited `summaries.json` cannot put an ungrounded summary on a page.
 
-`summaries.json` has 40 entries; all 40 passed `judge()` when generated, and a person rejected 12 of them, so 12 of 40 summaries that passed the automated checks were wrong on review. After the ministry fix the build shows 26: the hash includes `ministry`, so RS-267-U3716 and RS-267-U786 no longer match their source and drop out. (Three rejected records, U2509, U1617 and U42, also changed hash; they were not shown before either.) Whether to regenerate or re-key these is open.
+`summary-reviews.json` holds 76 verdicts: 42 `ok` and 34 `rejected`. Rubric `first-v0` is the first review (PR #14, 12 rejections); `strict-v1` is the stricter review in PR #22 (22 rejections, and the 42 summaries it passed). The build shows exactly those 42.
 
 On the page, the summary sits in its own section headed "AI summary, may contain errors, read the official text", after the credit line and before the verbatim text. It does not replace the text.
 

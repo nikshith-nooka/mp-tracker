@@ -10,6 +10,7 @@ What is tested, how to run it, and what is not tested. Counts below are from run
 | Ingest (pytest) | `packages/ingest/tests/` | 34 tests | `cd packages/ingest && pip install -e ".[test]" && pytest` (Python 3.11+) | `python` job |
 | E2E dev (Playwright + axe) | `e2e/parliament.spec.ts` | 12 tests | `npm run e2e` | `e2e` job |
 | E2E prod headers (Playwright) | `e2e/prod-headers.spec.ts` | 12 tests | `npm run e2e:prod` | `e2e-prod` job |
+| Lighthouse (mobile, 3 runs) | `lighthouserc.json` | 4 pages | `npm run build -w @mp-tracker/parliament`, `vite preview --port 4181`, then `npx @lhci/cli@0.18.0 collect && npx @lhci/cli@0.18.0 assert` | `lighthouse` workflow, on PRs touching `apps/parliament`, `data/parliament` or its config |
 | Format, lint, types, build | whole repo | n/a | `npx prettier --check .`, `npm run lint`, `npx turbo run typecheck lint test build` | `node` job |
 
 Counts came from `npm test -w @mp-tracker/parliament`, `pytest -v`, `npx playwright test --list` and `npx playwright test -c playwright.prod.config.ts --list`.
@@ -20,7 +21,7 @@ CI is `.github/workflows/ci.yml`. It runs on every pull request and on pushes to
 
 - `record.test.ts`: `textStatus()` decides withheld, unverified and verified from the flags alone; kind codes; search tokens; member-name keys and which strings count as names.
 - `grounding.test.ts`: `checkGrounding()` passes numbers, dates and words that are in the source (with commas, leading or trailing zeros, Indic digits) and fails numbers, dates, months, amounts with the wrong unit, partial decimals, percentages and names that are not.
-- `summaries.test.ts`: `summaryFor()` shows a passing summary, hides one a reviewer rejected for the same source hash, ignores a rejection of older text or another record, and hides summaries that are ungrounded, stale (source changed) or on a flagged record.
+- `summaries.test.ts`: `summaryFor()` shows a summary only with an `ok` review for its current source hash: unreviewed, rejected, or approved for older text is hidden, the latest verdict wins, and a review of another record does not apply. It also hides summaries that are ungrounded, stale (source changed) or on a flagged record, and checks that `summarise.ts` never writes the reviews file.
 - `search.test.ts`: catalog order, member grouping by `member_ids`, common-word handling, duplicate ids refused, AND search, prefix match, filters and paging.
 
 ## Ingest tests (pytest)
@@ -48,12 +49,16 @@ Accessibility: `@axe-core/playwright` with its default rules runs on 12 pages (h
 
 This is a local workerd run, not a deployed Worker.
 
+## Lighthouse on the production build
+
+`.github/workflows/lighthouse.yml` builds the app, serves it with `vite preview` on port 4181 (the built Worker in workerd, as `playwright.prod.config.ts` does), and runs `@lhci/cli@0.18.0` (Lighthouse 13.9.0, default mobile settings, 3 runs per page). Pages: `/`, `/search?q=railway`, a verified question with an AI summary (`/questions/RS-267-U3716`) and a withheld one (`/questions/RS-267-S1`). Performance, accessibility, best practices and SEO must each be at least 0.95 on the median of the 3 runs. The exception is SEO on `/search`, which is `noindex` on purpose: that fails the `is-crawlable` audit and caps the score at 0.6, so 0.6 is asserted there, and any other SEO failure on that page still fails. Reports go to the `lighthouse-report` workflow artifact only, with no public storage and no LHCI server.
+
 ## Known gaps
 
 - Chromium only. No Firefox or Safari run.
 - No test against a deployed Worker; nothing is deployed.
 - `scripts/summarise.ts` (the Workers AI call, sampling, budget) has no automated test. Its output is checked by `judge()` and by hand review.
-- The grounding check cannot tell a wrong meaning built from the right words. Hand review caught 12 of 40 such summaries; there is no automated test for that.
+- The grounding check cannot tell a wrong meaning built from the right words. Hand review caught 12 of 40 such summaries; there is no automated test for that, which is why a summary is shown only after a person marks it `ok`.
 - "Verified" text is text with no flags raised. It has not been compared line by line with the PDFs beyond the six golden records and the measurements in [TEXT_FIDELITY.md](TEXT_FIDELITY.md).
 - Issue #20 (open): no test catches a record whose stored text is another question's answer sheet. On 2025-04-01 such records are shown as verbatim unless another flag already withholds them.
 - No Python linter or type checker in CI. No dev-dependency audit.

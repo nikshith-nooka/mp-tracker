@@ -4,6 +4,7 @@
  *   app/generated/catalog.json   imported by the Worker (metadata + word index)
  *   public/records/<id>.json     the full record, byte-for-byte values, served as a static asset,
  *                                plus `summary` from data/parliament/summaries.json when one passed
+ *                                and summary-reviews.json marks it ok
  */
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -11,21 +12,22 @@ import { fileURLToPath } from "node:url";
 import { buildCatalog } from "../app/lib/catalog.ts";
 import {
   readRecords,
-  REJECTIONS,
+  REVIEWS,
   SUMMARIES,
   summaryFor,
-  type Rejection,
+  type Review,
   type Summaries,
 } from "./summaries.ts";
 
 const app = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 // AI summaries (issue #4) are kept apart from the ingested data, which stays
-// byte for byte; only a summary that passed its checks reaches a record.
+// byte for byte; only a summary that passed its checks and a person's "ok"
+// review of this exact source text reaches a record.
 const store = JSON.parse(readFileSync(SUMMARIES, "utf8")) as Summaries;
-const rejections = JSON.parse(readFileSync(REJECTIONS, "utf8")) as Rejection[];
+const reviews = JSON.parse(readFileSync(REVIEWS, "utf8")) as Review[];
 const records = readRecords().map((r) => {
-  const summary = summaryFor(store, rejections, r);
+  const summary = summaryFor(store, reviews, r);
   return summary ? { ...r, summary } : r;
 });
 
