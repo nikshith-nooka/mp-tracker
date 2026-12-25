@@ -48,21 +48,23 @@ export const unverified = records.find(
   (r) => !r.has_unreliable_text && !r.has_ocr_text && r.has_unextracted_table,
 )!;
 
-// AI summaries (issue #4): a record with a stored passing summary that no
-// reviewer rejected, a clean record with none, and one a reviewer rejected.
-// build-data.ts re-checks each summary, so the first one is shown.
+// AI summaries (issue #4): a record with a stored summary a reviewer marked
+// ok, a clean record with none, and one a reviewer rejected. build-data.ts
+// re-checks each summary and its review hash, so the first one is shown.
 const summaries = JSON.parse(
   readFileSync(join(dir, "summaries.json"), "utf8"),
 ) as { summaries: Record<string, { en?: string }> };
+const reviews = JSON.parse(
+  readFileSync(join(dir, "summary-reviews.json"), "utf8"),
+) as { id: string; verdict: string }[];
+const okIds = new Set(
+  reviews.filter((x) => x.verdict === "ok").map((x) => x.id),
+);
 const rejectedIds = new Set(
-  (
-    JSON.parse(readFileSync(join(dir, "summary-rejections.json"), "utf8")) as {
-      id: string;
-    }[]
-  ).map((x) => x.id),
+  reviews.filter((x) => x.verdict === "rejected").map((x) => x.id),
 );
 export const summarised = records.find(
-  (r) => !flagged(r) && summaries.summaries[r.id]?.en && !rejectedIds.has(r.id),
+  (r) => !flagged(r) && summaries.summaries[r.id]?.en && okIds.has(r.id),
 )!;
 export const summaryText = summaries.summaries[summarised.id]!.en!;
 export const unsummarised = records.find(
