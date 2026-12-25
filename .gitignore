@@ -17,3 +17,6 @@ playwright-report/
 # Written by apps/parliament/scripts/build-data.ts from data/parliament.
 apps/parliament/app/generated/
 apps/parliament/public/records/
+# Lighthouse CI output (.github/workflows/lighthouse.yml).
+.lighthouseci/
+lighthouse-report/
