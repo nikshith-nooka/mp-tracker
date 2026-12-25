@@ -26,9 +26,19 @@ export function meta(): Route.MetaDescriptors {
 
 export default function Home({ loaderData }: Route.ComponentProps) {
   const { total, dates, ministries } = loaderData;
+  // The session's calendar: sitting days under their month, oldest first.
+  const months = new Map<string, string[]>();
+  for (const d of [...dates].sort()) {
+    const month = longDate(d).slice(longDate(d).indexOf(" ") + 1);
+    months.set(month, [...(months.get(month) ?? []), d]);
+  }
   return (
     <Shell>
       <div className="hero">
+        {/* The mark the Report prints before a starred question's number. */}
+        <span className="hero__star" aria-hidden="true">
+          *
+        </span>
         <h1 className="hero__title" id="find">
           What members asked, and what ministers answered.
         </h1>
@@ -36,19 +46,29 @@ export default function Home({ loaderData }: Route.ComponentProps) {
           {plural(total, "question")} put down in the Rajya Sabha, each with the
           government’s answer as printed in the Official Report. {COVERAGE}.
         </p>
+        <SearchForm
+          headingId="find"
+          filters={{ q: "", ministry: "", member: "", kind: "", date: "" }}
+          options={{ dates, ministries }}
+        />
       </div>
-      <SearchForm
-        headingId="find"
-        filters={{ q: "", ministry: "", member: "", kind: "", date: "" }}
-        options={{ dates, ministries }}
-      />
 
       <section className="browse" aria-labelledby="days">
         <h2 id="days">Questions by sitting day</h2>
-        <ol className="days">
-          {dates.map((d) => (
-            <li key={d}>
-              <Link to={searchHref({ date: d })}>{longDate(d)}</Link>
+        <ol className="months">
+          {[...months].map(([month, days]) => (
+            <li key={month} className="months__month">
+              <h3 className="months__name">{month}</h3>
+              <ol className="days">
+                {days.map((d) => (
+                  <li key={d}>
+                    <Link to={searchHref({ date: d })} className="days__day">
+                      <span aria-hidden="true">{Number(d.slice(8))}</span>
+                      <span className="sr-only">{longDate(d)}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ol>
             </li>
           ))}
         </ol>

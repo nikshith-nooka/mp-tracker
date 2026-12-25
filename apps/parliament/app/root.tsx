@@ -21,6 +21,13 @@ export const links = () => [
     type: "font/woff2",
     crossOrigin: "anonymous",
   },
+  {
+    rel: "preload",
+    href: "/fonts/rozha-one-latin-400-normal.woff2",
+    as: "font",
+    type: "font/woff2",
+    crossOrigin: "anonymous",
+  },
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
@@ -53,6 +60,12 @@ export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
   const missing = isRouteErrorResponse(error) && error.status === 404;
   return (
     <Shell>
+      {missing && (
+        // Hollow, as every number is whose text isn't here.
+        <p className="sheet__no sheet__no--hollow" aria-hidden="true">
+          404
+        </p>
+      )}
       <h1 className="title">
         {missing ? "There’s no page here" : "This page didn’t load"}
       </h1>

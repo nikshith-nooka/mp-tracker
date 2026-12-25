@@ -17,14 +17,22 @@ const NAV = [
 ] as const;
 
 /** Skip link, header and the footer every page carries. */
-export function Shell({ children }: { children: ReactNode }) {
+export function Shell({
+  children,
+  paper,
+}: {
+  children: ReactNode;
+  /** The sheet the page is printed on: pink for a starred question, the
+      other House's green for the Lok Sabha page. White otherwise. */
+  paper?: "starred" | "lok-sabha";
+}) {
   return (
-    <>
+    <div className={paper ? `paper paper--${paper}` : "paper"}>
       <a href="#main" className="skip">
         Skip to content
       </a>
       <header className="masthead">
-        <div className="page masthead__row">
+        <div className="masthead__row">
           <Link to="/" className="wordmark">
             MP Tracker
           </Link>
@@ -39,10 +47,10 @@ export function Shell({ children }: { children: ReactNode }) {
           </nav>
         </div>
       </header>
-      <main id="main" tabIndex={-1} className="page main">
+      <main id="main" tabIndex={-1} className="main">
         {children}
       </main>
-      <footer className="page footer">
+      <footer className="footer">
         <p>
           <strong>
             Not an official website of the Parliament of India or the Rajya
@@ -59,7 +67,7 @@ export function Shell({ children }: { children: ReactNode }) {
           <a href={REPO}>Source code on GitHub</a>
         </p>
       </footer>
-    </>
+    </div>
   );
 }
 
@@ -85,7 +93,14 @@ export function QuestionList({
   return (
     <ol className="qlist">
       {questions.map((q) => (
-        <li key={q.id} className="qlist__item">
+        <li
+          key={q.id}
+          className={
+            q.kind === "unstarred"
+              ? "qlist__item"
+              : "qlist__item qlist__item--starred"
+          }
+        >
           <span className="qlist__no" aria-hidden="true">
             {printedNumber(q.kind, q.number)}
           </span>

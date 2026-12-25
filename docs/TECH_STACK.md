@@ -13,7 +13,7 @@ Versions are the ranges in `package.json`, `apps/parliament/package.json` and `p
 | @cloudflare/vite-plugin | ^1.72.4 | 1.72.4 | Builds the Worker and runs it in workerd for `dev` and `vite preview`. |
 | wrangler | ^4.177.0 | 4.177.0 | Worker config (`wrangler.jsonc`), `wrangler types`, and `getPlatformProxy` for the summary script. |
 | tailwindcss, @tailwindcss/vite | ^4.3.5 | 4.3.5 | Styles (`app/app.css`). |
-| Fonts | self-hosted | n/a | Source Serif 4 and IBM Plex Mono in `public/fonts/` with their OFL licences, so `font-src 'self'` holds. |
+| Fonts | self-hosted | n/a | Rozha One, Source Serif 4 and IBM Plex Mono in `public/fonts/` with their OFL licences, so `font-src 'self'` holds. |
 
 Runtime: Cloudflare Workers, `compatibility_date` 2026-12-17, `nodejs_compat` (`wrangler.jsonc`). Not deployed.
 

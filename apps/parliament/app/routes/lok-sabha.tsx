@@ -10,7 +10,7 @@ export function meta(): Route.MetaDescriptors {
 
 export default function LokSabha() {
   return (
-    <Shell>
+    <Shell paper="lok-sabha">
       <h1 className="title">Lok Sabha questions are on sansad.in</h1>
       <div className="prose">
         <p>
