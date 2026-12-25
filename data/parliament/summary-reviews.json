@@ -1,0 +1,568 @@
+[
+ {
+  "id": "RS-267-U636",
+  "source_sha256": "341ccc8b5b88b176f0a517f70dde94b6d96852045e776a461bc63cc88ba338a0",
+  "verdict": "rejected",
+  "reason": "says 7 PM MITRA parks in Telangana; source: 7 in total, 1 in Telangana",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U345",
+  "source_sha256": "1e08df6c0c0cdebc2f5310f145da2000eb2037cb4dca995da04cfdffb86dea63",
+  "verdict": "rejected",
+  "reason": "'Not answered: Nothing obvious' is wrong: the answer gives no funds allocated (part d)",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1646",
+  "source_sha256": "d40ac54370aacc185b081c82de226f30b0beccf0fa2287bcbd70a9dcbb02ca67",
+  "verdict": "rejected",
+  "reason": "'Not answered' is wrong: the answer says no representation was received, and it does give the rejoinders' dates and papers",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2165",
+  "source_sha256": "530f10f01c3c0181687c62a3d225d763876ee70a83cbede9ce3d94ef23cda100",
+  "verdict": "rejected",
+  "reason": "'Not answered: Nothing obvious' is wrong: the answer does not say whether the delays raised the cost (part d)",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2995",
+  "source_sha256": "a268e43c7d3b34444dae89161f24c8b57a82e983eecfc726da47d9a5e5f3fd94",
+  "verdict": "rejected",
+  "reason": "62.18% is of the vocationally trained population (PLFS 2022-23), not of PMKVY trainees; 'Nothing obvious' is wrong: no count of placed students (part b)",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2509",
+  "source_sha256": "e373c7b2b292f1dd90a8c2982c8d2534a32de45a7b82d6f10cd56b063956f7f5",
+  "verdict": "rejected",
+  "reason": "says the government plans Vande Bharat trains in Tamil Nadu; source states no plan, only 16 operating; Vande metro and fare questions are not answered",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U484",
+  "source_sha256": "a30b681542980e64b2b98da19ede3834daa7d573649bbc93932eb222290ab7ab",
+  "verdict": "rejected",
+  "reason": "'Not answered: Nothing obvious' is wrong: the answer does not say whether the committee has reported (a) or whether MSP legislation is coming (d)",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2105",
+  "source_sha256": "1273fbfcb250a9645c26f0c78c09609747a830559c52122526d85fd2301fb63f",
+  "verdict": "rejected",
+  "reason": "'Not answered: Nothing obvious' is wrong: the answer never says whether Gurukul schools will be introduced",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1617",
+  "source_sha256": "f5184d7ab380191b0027b0360f0215ba5c8d8352c75effe936a9868db0e2aa35",
+  "verdict": "rejected",
+  "reason": "'Not answered: Nothing obvious' is wrong: whether Kalagram will recur (b) and virtual reality (c) are not answered",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2516",
+  "source_sha256": "72baa57ba33bddb53d46ccbc682a4c8dcdb9a503a8bba691a397c2d7b8d6ec37",
+  "verdict": "rejected",
+  "reason": "'Not answered: Nothing obvious' is wrong: affordability (a), empty trains and the 3.5 km gap (b) are not addressed",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3938",
+  "source_sha256": "8862e2ec006faa27992cb859e3c731e123106353d5a0dfeb8f5496d067604ddb",
+  "verdict": "rejected",
+  "reason": "says 'over 1,45,000' publications; source says 'about'; 'Not answered' misstates the gap: the answer names no challenges (part a)",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U42",
+  "source_sha256": "cc59d8c5f16d010c4b6a2d061db07c57160d6323dfb5a96833ef5f1ef3bb79f6",
+  "verdict": "rejected",
+  "reason": "'Not answered' is wrong: the answer gives the reason, no proposal has been received from SCCL",
+  "rubric": "first-v0",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3661",
+  "source_sha256": "dcf79cb05716de7e4d8f856774a1d184df345c408787418347035deb2631a7c5",
+  "verdict": "rejected",
+  "reason": "(a) is answered: the scheme does not specifically promote Nannari cultivation",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U977",
+  "source_sha256": "36c44047a8848e10d169b1f7f29c4d2a5b20879696c9e030ae1e600f6810ccf8",
+  "verdict": "rejected",
+  "reason": "(b) is answered: the RoW rules and GatiShakti portal are how challenges are addressed",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3350",
+  "source_sha256": "d1da70ff61925676f2e44df736f4c7c8a18397c7ad3499f8fe85feb6543be16b",
+  "verdict": "rejected",
+  "reason": "(b) is answered: ELS varieties and the ICAR-CICR ELS project",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1537",
+  "source_sha256": "4c252b14c36e1462bfe105ef5471d513ace71071d4ac7972942fc467c07bc8a7",
+  "verdict": "rejected",
+  "reason": "'Nothing obvious' is wrong: charging stations (a) and measures (b) are not addressed",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U991",
+  "source_sha256": "1a6864a965f7748df4db995c723aa45b7b960417eb8eaacf4f359afa7af6cc98",
+  "verdict": "rejected",
+  "reason": "(b) is answered: no provision for states or universities, no funds allocated",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3205",
+  "source_sha256": "93e2c40645d38fedb48e3c9c84206dc942d1e097fa7b6e1b82884c8c247ad69b",
+  "verdict": "rejected",
+  "reason": "(b) is answered: seed subsidies of 50% and 60%, urea MRP",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U771",
+  "source_sha256": "f0556b477334383059e9dc4ded0cf370a23ed31d951db6ec58f48135041f4f51",
+  "verdict": "rejected",
+  "reason": "(c) is answered: capacity projected to 210.00 MMTPA by 2030",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3399",
+  "source_sha256": "1ae0950bc9a6e9bf37b73338f7764fd46861a701c070f3bf70280cca2d295fa4",
+  "verdict": "rejected",
+  "reason": "(a) is answered: Chana, Moong and Masur",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1846",
+  "source_sha256": "cd066537859770c15181419f0460cacfe9883cd5eaf047bfb72aaa15d06b8e07",
+  "verdict": "rejected",
+  "reason": "misses drinking safety (c): only bathing limits are given",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-S368",
+  "source_sha256": "e9b6904465d0c224a1231ee36daa5f3e1165b93850841b745ec82456dfc08908",
+  "verdict": "rejected",
+  "reason": "says the guidelines require 30 minutes; source: 'may undertake', voluntary compliance; the reason for exemptions is given",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2725",
+  "source_sha256": "0e62bb09260a3d06b06905d6e03509ae6364f741eef09c27d71ed8482f797b3b",
+  "verdict": "rejected",
+  "reason": "(b) is answered: opening yoga centres is the State's call",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2992",
+  "source_sha256": "c097820a475114343d95ea738d6d3a0924d4355fc1536bca1f60dc9cc16f7948",
+  "verdict": "rejected",
+  "reason": "(b) is answered: discounts, monthly passes, an Annual Pass",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U786",
+  "source_sha256": "39f9853941d9e94924a26a9db649beb575496c619457bbe6c90ff317774a50f8",
+  "verdict": "rejected",
+  "reason": "misses (c): the answer is only 'Yes Sir', no steps to raise West Bengal's participation",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U94",
+  "source_sha256": "d773503f00b23a9a891c42ddd47c2506581cbc4f85fb73252c0598076f7c95d0",
+  "verdict": "rejected",
+  "reason": "'Nothing obvious' is wrong: the answer does not say whether Atal Bhujal Yojana will be extended (d); it is a pilot under impact assessment",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U440",
+  "source_sha256": "e370293d684d17151ddb57b1e2dfd6379ae2daa7bf131f44652bec201f7ea08c",
+  "verdict": "rejected",
+  "reason": "misses the reasons vacancies increased (c) and whether ten lakh jobs were given (a): only 'several lakh' letters",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U979",
+  "source_sha256": "2658343bb78065a0cb35f36e899517792f81db3726c84828e80a8caadb092933",
+  "verdict": "rejected",
+  "reason": "'Nothing obvious' is wrong: no survey details or State-wise data (a) are given",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1515",
+  "source_sha256": "f6f9df7f2317de7f24bf12023a1584257fab4b2982c37eaa03b39b6ded19c489",
+  "verdict": "rejected",
+  "reason": "the gap it names (a census date) is not asked; the answer says the census is not declared yet",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1763",
+  "source_sha256": "31324554ee8e2552a04e2b24e46b165040de28d1e115cfa629057c18d29a2950",
+  "verdict": "rejected",
+  "reason": "'Nothing obvious' is wrong: no pending infrastructure developments (c) are named",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1932",
+  "source_sha256": "3eb6df9f8d36ceec7ec3d50ac36d8c8734be6b9a12aa669625151b0eeb606d74",
+  "verdict": "rejected",
+  "reason": "'Nothing obvious' is wrong: no new policy initiative (b) is named, only changes to the training",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2390",
+  "source_sha256": "a50a4d14cdabdb7e1f7b63f42b14b618c29ba329b2231b6c8ffd492a37a17a88",
+  "verdict": "rejected",
+  "reason": "'Nothing obvious' is wrong: no plan to collaborate on AI and robotics skills (b), only summit discussion",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2613",
+  "source_sha256": "ea5eb60a2ddda0a59122637f7ca57534781e0486db10b5e7801aad3c84a20e09",
+  "verdict": "rejected",
+  "reason": "lists the death count as unanswered, but the answer says it is not maintained centrally and no shelter-home deaths occurred",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3340",
+  "source_sha256": "cad0c27e877d0f28c2a3036ab40a8853ffcd9a8c11fdbb70111afeb1252f802c",
+  "verdict": "rejected",
+  "reason": "misses the impact of the tariff (a), which the answer does not give",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-S102",
+  "source_sha256": "cc012eee5e0123463bbd35abc734240e5ab3034a477e7b1cf2a34238e0a25e53",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-S195",
+  "source_sha256": "ff914f3b8014d89277ab6db96ed234190ad31ff87cdf8a922c0299bcb15c7e4d",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-S366",
+  "source_sha256": "d3141dbc288c9457f55b95c33a9d7211619f63312c0395f05aa9c78ddab5d97a",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1",
+  "source_sha256": "0546d98c1bef524798e1c1c819fc128758c0cc01a3f66a94027fe8650e22151d",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U109",
+  "source_sha256": "b478df5cd42216676c262fa5bf952ddbe9ff27b2902fea878270c49797d3ae91",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1151",
+  "source_sha256": "3abd83bf0a9e2468a38ad9a7da719f6d17e0374e0c1eb9786be6eecec2a6dde5",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1162",
+  "source_sha256": "97d05121b67184593ed372eb91a58efe6786bd4c1e0fc3036924a99a82223f08",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1237",
+  "source_sha256": "00cf7ae1041e69de8509ac8ae15137fbd7b7a36bfe1c9f9a229e44c97c5f78bb",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1243",
+  "source_sha256": "b2661db9514e236c6110a8d79663d0cd21d7911c1352c6f4c6a2d9814935f37b",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1284",
+  "source_sha256": "50f2f11463c807cb117aa4d14f1ade9fba96e53722601fbc6a342accedb18e20",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1439",
+  "source_sha256": "8c240029057ffcf99b0ba2a21d6067a75f7dc4768225687f51c7ec1f85a5a0ed",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1502",
+  "source_sha256": "a7aeb5d35ce4fa0bdffa51e7be54bd94f66f8fac6a6c2fe12607a8ade13011a1",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1520",
+  "source_sha256": "8df8787f624e4417d4714eebaba363e33e065825269f6da543b66d9f190b8fcb",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1644",
+  "source_sha256": "dc19e555b57cecf8b43f1761d026eea7c57c8f1981b383c0bd68b3559aea3ac9",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1762",
+  "source_sha256": "f8bc87250014d079995870bd8171da6cf363e1ab2a0c8d58655d1e336524076c",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1894",
+  "source_sha256": "b44dcb94d0ec84fb8250e9a2ae14252f88100745bb5fcb8edb026088adac9ba7",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U1921",
+  "source_sha256": "dbe1264dacff4339fb82a01f002c6a99ed2d0206500901fc6abcb82b0aec0b81",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2076",
+  "source_sha256": "2617e9728cbab9a65341363fb186835bf5be51829e4ced633d6128976646e0b8",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U221",
+  "source_sha256": "43a31982811a008bd0dfafe83be5c15b49e85eb4fd20e51258743cafe3013904",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2241",
+  "source_sha256": "06a3f012106b9edfcee8c8f48ce2e198f114a07eb820db5d5ae435c75e39bd70",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2288",
+  "source_sha256": "305221187c0c3ddb9e0ca511cf4a00959ea597568a22e39479932c433faf0330",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2368",
+  "source_sha256": "cc582fff91efbaf9cdb963bd705b4c07e6a33f57f467ac923e307052904e7f9c",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2448",
+  "source_sha256": "791557e833e11b4a9d0760183852ec4cd150a84ff9bb0d0606da086a33f27003",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2461",
+  "source_sha256": "c62b7504dd5be03bbbf05faf17cb702d6f85241d2baf552f843a46de5735e835",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2539",
+  "source_sha256": "c98260c303228285bb4cc6301c317ebc30abb3242ad723d6dc4d7148dd608e97",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2602",
+  "source_sha256": "2d9f957a645409d313d2662c58c4921193b99aa07dd392187d2056904a31b7bb",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2650",
+  "source_sha256": "1c63f6b70d8d860f57a6340e452e6d1a2d6e32a590f5d193027d04cb94c2c702",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2667",
+  "source_sha256": "22c2453dd1bf76c337a74aeb89dfa5af5962f43962060fd4c932b685d5512415",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2673",
+  "source_sha256": "57ad171de45323ebaad7f62b39cb463adae94f2d8f5472fe460594ab777dc835",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U2755",
+  "source_sha256": "a4c8b6f7ada0fb80c9caee08fcc2b051e1aaebf26f12de0c0db06f20583b3083",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3018",
+  "source_sha256": "5ba237a2303ed6b64c6ab5b6e95a6039b66840a6b00313054d5e5ed810752853",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3325",
+  "source_sha256": "59494340dcf6217e4d77eb34a0fcffb9abc78dc92680751b784577b1e89cd39e",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3446",
+  "source_sha256": "be1d00de28bc13a40ec91a65b2fc0c0f438784b1ca80e69afa043f772827c129",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3716",
+  "source_sha256": "e931e14ebfae37639b773b81f5f55900b38fe8178cd8212a3277b1e11277c28f",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3718",
+  "source_sha256": "ae695e49850a6e86f04980a979cf81801bacbcf32d38ee374be8cc292f8f2c49",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3727",
+  "source_sha256": "814dd39173f545777173c21225a14cbf635306d0db096fa56e15203befecbfeb",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3831",
+  "source_sha256": "88e6b21a6c2f3961fdf1a69d19fc351550e6934566dc57954fb971131ccb8952",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U3945",
+  "source_sha256": "d55a24f0c49be5554e7e862c03c35a9f1cbfd4cbaa9699852f1f2ae5dd829f97",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U699",
+  "source_sha256": "8187a3cf11090867e9734c2a645efb1f3bbb967622f5a58886ca51e8840a69a4",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U787",
+  "source_sha256": "0b206c80245483867bf23362ef546d9ecd031b2e40148908a1c54d602aae6aad",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U794",
+  "source_sha256": "40d234d1f2c67e2d1f50c8576e9fa0ee94bc0b539f32303446a3d5e4050f4a3d",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ },
+ {
+  "id": "RS-267-U997",
+  "source_sha256": "8fa1f5c2d81ff2d11b34f0ce93f9c988b12472ad99e21c1c91092c5cff247b1e",
+  "verdict": "ok",
+  "rubric": "strict-v1",
+  "reviewed_on": "2026-12-24"
+ }
+]

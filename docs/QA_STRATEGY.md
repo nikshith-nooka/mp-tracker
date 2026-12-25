@@ -20,7 +20,7 @@ CI is `.github/workflows/ci.yml`. It runs on every pull request and on pushes to
 
 - `record.test.ts`: `textStatus()` decides withheld, unverified and verified from the flags alone; kind codes; search tokens; member-name keys and which strings count as names.
 - `grounding.test.ts`: `checkGrounding()` passes numbers, dates and words that are in the source (with commas, leading or trailing zeros, Indic digits) and fails numbers, dates, months, amounts with the wrong unit, partial decimals, percentages and names that are not.
-- `summaries.test.ts`: `summaryFor()` shows a passing summary, hides one a reviewer rejected for the same source hash, ignores a rejection of older text or another record, and hides summaries that are ungrounded, stale (source changed) or on a flagged record.
+- `summaries.test.ts`: `summaryFor()` shows a summary only with an `ok` review for its current source hash: unreviewed, rejected, or approved for older text is hidden, the latest verdict wins, and a review of another record does not apply. It also hides summaries that are ungrounded, stale (source changed) or on a flagged record, and checks that `summarise.ts` never writes the reviews file.
 - `search.test.ts`: catalog order, member grouping by `member_ids`, common-word handling, duplicate ids refused, AND search, prefix match, filters and paging.
 
 ## Ingest tests (pytest)
@@ -53,7 +53,7 @@ This is a local workerd run, not a deployed Worker.
 - Chromium only. No Firefox or Safari run.
 - No test against a deployed Worker; nothing is deployed.
 - `scripts/summarise.ts` (the Workers AI call, sampling, budget) has no automated test. Its output is checked by `judge()` and by hand review.
-- The grounding check cannot tell a wrong meaning built from the right words. Hand review caught 12 of 40 such summaries; there is no automated test for that.
+- The grounding check cannot tell a wrong meaning built from the right words. Hand review caught 12 of 40 such summaries; there is no automated test for that, which is why a summary is shown only after a person marks it `ok`.
 - "Verified" text is text with no flags raised. It has not been compared line by line with the PDFs beyond the six golden records and the measurements in [TEXT_FIDELITY.md](TEXT_FIDELITY.md).
 - Issue #20 (open): no test catches a record whose stored text is another question's answer sheet. On 2025-04-01 such records are shown as verbatim unless another flag already withholds them.
 - No Python linter or type checker in CI. No dev-dependency audit.

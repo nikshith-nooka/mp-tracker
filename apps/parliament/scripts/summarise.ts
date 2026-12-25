@@ -2,7 +2,7 @@
  * Issue #4: precompute AI summaries of Rajya Sabha answers with Workers AI
  * (free tier, through wrangler's login; no token is read or written here).
  * Writes data/parliament/summaries.json; scripts/build-data.ts puts the passing
- * ones in each record's `summary` slot. Never runs at request time.
+ * ones that a person marked ok (scripts/review.ts) in each record's `summary` slot. Never runs at request time.
  *
  *   npm run summarise -w @mp-tracker/parliament -- --sample 40
  *   npm run summarise -w @mp-tracker/parliament -- --ids RS-267-U786,RS-267-U3716
@@ -27,9 +27,9 @@ import {
   readRecords,
   sample,
   sourceHash,
-  REJECTIONS,
+  REVIEWS,
   SUMMARIES,
-  type Rejection,
+  type Review,
   type Summaries,
 } from "./summaries.ts";
 
@@ -59,7 +59,8 @@ const targets = opts.ids
     : all;
 const budget = Number(opts.budget);
 const store: Summaries = JSON.parse(readFileSync(SUMMARIES, "utf8"));
-const rejections: Rejection[] = JSON.parse(readFileSync(REJECTIONS, "utf8"));
+// Read only: this script never writes a review, so it can never mark its own output ok.
+const reviews: Review[] = JSON.parse(readFileSync(REVIEWS, "utf8"));
 
 const { env, dispose } = await getPlatformProxy<{ AI: Ai }>({
   configPath: join(
@@ -72,7 +73,7 @@ let done = 0;
 try {
   for (const r of targets) {
     // Rejected by a reviewer for this source text: never spend neurons on it again.
-    if (isRejected(rejections, r)) continue;
+    if (isRejected(reviews, r)) continue;
     const hash = sourceHash(r);
     const have = store.summaries[r.id];
     if (

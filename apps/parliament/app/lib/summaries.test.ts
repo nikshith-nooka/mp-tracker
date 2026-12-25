@@ -1,10 +1,11 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, test } from "vitest";
 import type { QuestionRecord } from "./record.ts";
 import {
   compose,
   isRejected,
   questionParts,
-  type Rejection,
+  type Review,
   sourceHash,
   type Summaries,
   summaryFor,
@@ -32,24 +33,48 @@ const store: Summaries = {
     },
   },
 };
-const reject = (hash: string): Rejection[] => [
-  { id: r.id, source_sha256: hash, reason: "wrong", reviewed: "2026-12-24" },
+const review = (verdict: Review["verdict"], hash = sourceHash(r)): Review[] => [
+  {
+    id: r.id,
+    source_sha256: hash,
+    verdict,
+    rubric: "strict-v1",
+    reviewed_on: "2026-12-24",
+  },
 ];
+const ok = review("ok");
 
-describe("human-review rejections", () => {
-  test("a passing summary is shown when nobody rejected it", () => {
-    expect(summaryFor(store, [], r)).toEqual({ en });
+describe("hand review is an allowlist", () => {
+  test("an unreviewed summary is not shown", () => {
+    expect(summaryFor(store, [], r)).toBeUndefined();
   });
-  test("a rejection for this source text keeps the summary off the page", () => {
-    expect(isRejected(reject(sourceHash(r)), r)).toBe(true);
-    expect(summaryFor(store, reject(sourceHash(r)), r)).toBeUndefined();
+  test("ok for this source text is shown", () => {
+    expect(summaryFor(store, ok, r)).toEqual({ en });
   });
-  test("a rejection of older source text no longer applies", () => {
-    expect(isRejected(reject("0".repeat(64)), r)).toBe(false);
-    expect(summaryFor(store, reject("0".repeat(64)), r)).toEqual({ en });
+  test("ok for older source text (stale hash) is not shown", () => {
+    expect(summaryFor(store, review("ok", "0".repeat(64)), r)).toBeUndefined();
   });
-  test("a rejection of another record does not apply", () => {
-    expect(isRejected(reject(sourceHash(r)), { ...r, id: "RS-2" })).toBe(false);
+  test("rejected is not shown", () => {
+    expect(isRejected(review("rejected"), r)).toBe(true);
+    expect(summaryFor(store, review("rejected"), r)).toBeUndefined();
+  });
+  test("the latest verdict for the same text wins", () => {
+    expect(
+      summaryFor(store, [...ok, ...review("rejected")], r),
+    ).toBeUndefined();
+    expect(summaryFor(store, [...review("rejected"), ...ok], r)).toEqual({
+      en,
+    });
+  });
+  test("a review of another record does not apply", () => {
+    expect(summaryFor(store, ok, { ...r, id: "RS-2" })).toBeUndefined();
+  });
+  test("the generator never writes a review", () => {
+    const src = readFileSync(
+      new URL("../../scripts/summarise.ts", import.meta.url),
+      "utf8",
+    );
+    expect(src).not.toMatch(/writeFileSync\(\s*REVIEWS/);
   });
 });
 
@@ -57,19 +82,19 @@ describe("summaryFor re-checks the stored text", () => {
   test("an ungrounded summary in the store is not shown", () => {
     const bad = structuredClone(store);
     bad.summaries[r.id]!.en = en.replace("7 parks", "8 parks");
-    expect(summaryFor(bad, [], r)).toBeUndefined();
+    expect(summaryFor(bad, ok, r)).toBeUndefined();
   });
   test("a summary of changed source text is not shown", () => {
     expect(
-      summaryFor(store, [], { ...r, answer_text: "changed" }),
+      summaryFor(store, ok, { ...r, answer_text: "changed" }),
     ).toBeUndefined();
   });
   test("a flagged record gets no summary", () => {
-    expect(summaryFor(store, [], { ...r, has_ocr_text: true })).toBeUndefined();
+    expect(summaryFor(store, ok, { ...r, has_ocr_text: true })).toBeUndefined();
   });
   test("a record holding another question's sheet gets no summary (issue #20)", () => {
     expect(
-      summaryFor(store, [], { ...r, has_misaligned_text: true }),
+      summaryFor(store, ok, { ...r, has_misaligned_text: true }),
     ).toBeUndefined();
   });
 });

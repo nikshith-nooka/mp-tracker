@@ -11,7 +11,7 @@ const data = join(
   "../../../data/parliament",
 );
 export const SUMMARIES = join(data, "summaries.json");
-export const REJECTIONS = join(data, "summary-rejections.json");
+export const REVIEWS = join(data, "summary-reviews.json");
 
 /** All records, each shard checked against the sha256 and count in questions.json. */
 export function readRecords(): QuestionRecord[] {
@@ -238,28 +238,39 @@ export function messagesFor(r: QuestionRecord) {
   ];
 }
 
-/** A person read the summary against the source and found it wrong. */
-export type Rejection = {
+/**
+ * A person read the summary against the source. Only "ok" puts a summary on a
+ * page; summarise.ts never writes this file, scripts/review.ts appends to it.
+ */
+export type Review = {
   id: string;
   source_sha256: string;
-  reason: string;
-  reviewed: string;
+  verdict: "ok" | "rejected";
+  reason?: string;
+  rubric: string;
+  reviewed_on: string;
 };
 
-/** Rejected for this exact source text; a changed record may be summarised again. */
-export const isRejected = (rejections: Rejection[], r: QuestionRecord) =>
-  rejections.some((x) => x.id === r.id && x.source_sha256 === sourceHash(r));
+/** The latest verdict for this exact source text, or undefined if nobody reviewed it. */
+export const verdictFor = (reviews: Review[], r: QuestionRecord) =>
+  reviews
+    .filter((x) => x.id === r.id && x.source_sha256 === sourceHash(r))
+    .at(-1)?.verdict;
 
-/** The passing summary for a record, or undefined: flagged, dropped, rejected by review, or generated from other text. */
+/** Rejected for this exact source text; a changed record may be summarised again. */
+export const isRejected = (reviews: Review[], r: QuestionRecord) =>
+  verdictFor(reviews, r) === "rejected";
+
+/** The passing summary for a record, or undefined: flagged, dropped, not reviewed ok, or generated from other text. */
 export function summaryFor(
   store: Summaries,
-  rejections: Rejection[],
+  reviews: Review[],
   r: QuestionRecord,
 ) {
   const s = store.summaries[r.id];
   if (!s?.en || !eligible(r) || s.source_sha256 !== sourceHash(r))
     return undefined;
   // Checked again here, so a hand-edited store cannot put an ungrounded summary on a page.
-  if (judge(s.en, r) || isRejected(rejections, r)) return undefined;
+  if (judge(s.en, r) || verdictFor(reviews, r) !== "ok") return undefined;
   return { en: s.en };
 }
