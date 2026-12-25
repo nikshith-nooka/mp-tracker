@@ -31,6 +31,11 @@ export function meta({ data }: Route.MetaArgs): Route.MetaDescriptors {
         ? `“${q}”: search | MP Tracker`
         : "Search questions | MP Tracker",
     },
+    {
+      name: "description",
+      content:
+        "Search Rajya Sabha questions and answers by word, member, ministry or day.",
+    },
     { name: "robots", content: "noindex" },
   ];
 }

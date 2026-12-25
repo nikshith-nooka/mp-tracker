@@ -10,6 +10,7 @@ What is tested, how to run it, and what is not tested. Counts below are from run
 | Ingest (pytest) | `packages/ingest/tests/` | 34 tests | `cd packages/ingest && pip install -e ".[test]" && pytest` (Python 3.11+) | `python` job |
 | E2E dev (Playwright + axe) | `e2e/parliament.spec.ts` | 12 tests | `npm run e2e` | `e2e` job |
 | E2E prod headers (Playwright) | `e2e/prod-headers.spec.ts` | 12 tests | `npm run e2e:prod` | `e2e-prod` job |
+| Lighthouse (mobile, 3 runs) | `lighthouserc.json` | 4 pages | `npm run build -w @mp-tracker/parliament`, `vite preview --port 4181`, then `npx @lhci/cli@0.18.0 collect && npx @lhci/cli@0.18.0 assert` | `lighthouse` workflow, on PRs touching `apps/parliament`, `data/parliament` or its config |
 | Format, lint, types, build | whole repo | n/a | `npx prettier --check .`, `npm run lint`, `npx turbo run typecheck lint test build` | `node` job |
 
 Counts came from `npm test -w @mp-tracker/parliament`, `pytest -v`, `npx playwright test --list` and `npx playwright test -c playwright.prod.config.ts --list`.
@@ -47,6 +48,10 @@ Accessibility: `@axe-core/playwright` with its default rules runs on 12 pages (h
 `playwright.prod.config.ts` runs `npm run build`, then `vite preview`, which runs the built Worker in workerd. For 10 routes it checks: a nonce in `script-src`, no `'unsafe-inline'`, a different nonce on the next response, `object-src 'none'`, `frame-ancestors 'none'`, the other headers in [SECURITY.md](SECURITY.md), that every `<script>` tag carries the nonce, and that the browser logs no CSP violation. Two static assets (a record JSON and a font) are checked for the `_headers` values.
 
 This is a local workerd run, not a deployed Worker.
+
+## Lighthouse on the production build
+
+`.github/workflows/lighthouse.yml` builds the app, serves it with `vite preview` on port 4181 (the built Worker in workerd, as `playwright.prod.config.ts` does), and runs `@lhci/cli@0.18.0` (Lighthouse 13.9.0, default mobile settings, 3 runs per page). Pages: `/`, `/search?q=railway`, a verified question with an AI summary (`/questions/RS-267-U3716`) and a withheld one (`/questions/RS-267-S1`). Performance, accessibility, best practices and SEO must each be at least 0.95 on the median of the 3 runs. The exception is SEO on `/search`, which is `noindex` on purpose: that fails the `is-crawlable` audit and caps the score at 0.6, so 0.6 is asserted there, and any other SEO failure on that page still fails. Reports go to the `lighthouse-report` workflow artifact only, with no public storage and no LHCI server.
 
 ## Known gaps
 
