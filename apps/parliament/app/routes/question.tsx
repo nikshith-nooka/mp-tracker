@@ -127,10 +127,17 @@ export default function Question({ loaderData }: Route.ComponentProps) {
   );
 
   return (
-    <Shell>
+    <Shell paper={r.kind === "starred" ? "starred" : undefined}>
       <article className="sheet">
         <header className="sheet__head">
-          <p className="sheet__no" aria-hidden="true">
+          <p
+            className={
+              status === "verified"
+                ? "sheet__no"
+                : "sheet__no sheet__no--hollow"
+            }
+            aria-hidden="true"
+          >
             {printedNumber(kind, r.number)}
           </p>
           <p className="sheet__kind">
